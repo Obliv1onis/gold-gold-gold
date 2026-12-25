@@ -47,6 +47,7 @@ export default defineConfig({
     outDir: 'dist',
     sourcemap: true,
     rollupOptions: {
+      input: ['index.html', 'changelog.html'],
       output: {
         // Translations change less often than app code, so cache them separately.
         manualChunks: id => (id.includes('/src/foundation/languages/') ? 'languages' : undefined),

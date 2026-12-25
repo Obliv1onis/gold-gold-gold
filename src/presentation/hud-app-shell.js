@@ -169,6 +169,9 @@ export const HudAppShell = {
               <h3 class="credits-section-title" data-i18n="credits_links">Links</h3>
               <ul class="credits-links">
                 <li>
+                  <a class="credits-link" href="/changelog.html" data-i18n="credits_changelog">Changelog</a>
+                </li>
+                <li>
                   <a class="credits-link" href="https://github.com/Obliv1onis/gold-gold-gold" target="_blank" rel="noopener noreferrer" data-i18n="credits_github">GitHub Repository</a>
                 </li>
                 <li>
