@@ -348,6 +348,8 @@ export const HudAppShell = {
     if (_isAnimating || _currentView === 'home') return;
     if (_currentView === 'reel') this.showBrowser();
     else this.showHome();
+    // Drives the slide-back animation; cleared by the next navigation.
+    _appEl.querySelector('.content-region').dataset.nav = 'back';
   },
 
   /** Navigate to the home screen (4 category tiles). */
@@ -456,6 +458,7 @@ export const HudAppShell = {
 
   /** Fires the "leave" callback for whichever view is currently active. */
   _leaveCurrentView() {
+    delete _appEl.querySelector('.content-region').dataset.nav;
     if (_currentView === 'browser')   _onHideBrowser?.();
     if (_currentView === 'inventory') _onHideInventory?.();
     if (_currentView === 'market')    _onHideMarket?.();

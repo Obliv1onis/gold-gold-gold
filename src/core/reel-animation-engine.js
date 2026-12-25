@@ -8,10 +8,13 @@ export const CARD_WIDTH       = 250;
 const STRIP_LENGTH     = 60;
 const SELECTED_INDEX   = 55;
 export const SPIN_DURATION_MS = 7800;
+/** How long a skipped reel takes to glide to its final position. */
+export const SKIP_GLIDE_MS   = 400;
 export const TICK_PITCH_LOW  = 170;
 export const TICK_PITCH_HIGH = 430;
 const STOP_OFFSET_RANGE = 30; // px — random variance on final landing position
 
+function easeOutCubic(t) { return 1 - Math.pow(1 - t, 3); }
 function easeOutQuint(t) { return 1 - Math.pow(1 - t, 5); }
 
 const TIERS            = ['consumer_grade', 'industrial_grade', 'mil_spec', 'restricted', 'classified', 'covert', 'rare_special'];
@@ -55,7 +58,7 @@ export const ReelAnimationEngine = {
   getState() { return _state; },
 
   /**
-   * Jumps the current spin to its final frame.
+   * Fast-forwards the current spin: the reel glides to its final position.
    * @returns {boolean} false when nothing is spinning
    */
   skip() {
@@ -83,17 +86,25 @@ export const ReelAnimationEngine = {
 
     let startTime    = null;
     let lastTickCard = 0;
+    let lastOffset   = 0;
+    let glide        = null; // { startTime, from } once a skip begins
 
     function frame(now) {
       if (startTime === null) startTime = now;
 
-      const elapsed       = _skipRequested ? SPIN_DURATION_MS : Math.min(now - startTime, SPIN_DURATION_MS);
-      const t             = elapsed / SPIN_DURATION_MS;
-      const currentOffset = easeOutQuint(t) * targetOffset;
+      if (_skipRequested && !glide) glide = { startTime: now, from: lastOffset };
+
+      const t = glide
+        ? Math.min((now - glide.startTime) / SKIP_GLIDE_MS, 1)
+        : Math.min((now - startTime) / SPIN_DURATION_MS, 1);
+      const currentOffset = glide
+        ? glide.from + (targetOffset - glide.from) * easeOutCubic(t)
+        : easeOutQuint(t) * targetOffset;
+      lastOffset = currentOffset;
 
       // Tick detection — fires each time a card boundary is crossed
       const cardsCrossed  = Math.floor(currentOffset / CARD_WIDTH);
-      if (cardsCrossed > lastTickCard && !_skipRequested) {
+      if (cardsCrossed > lastTickCard && !glide) {
         // Match pitch to the easing curve rather than frame-to-frame velocity.
         // This prevents timing jitter from producing audible pitch spikes.
         const speed = Math.pow(1 - t, 4);

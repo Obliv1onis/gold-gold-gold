@@ -16,8 +16,14 @@ function _lookupId(kitName) {
   return _idCache.get(kitName) ?? '';
 }
 
+const CLOSE_MS = 200; // matches the overlay fade in main.css
+
 function _close() {
-  document.querySelector('.music-kit-modal')?.remove();
+  const modal = document.querySelector('.music-kit-modal');
+  if (modal) {
+    modal.classList.add('is-closing');
+    setTimeout(() => modal.remove(), CLOSE_MS);
+  }
   _activeName = null;
   document.querySelectorAll('[data-kit-name]').forEach(c => c.classList.remove('is-playing'));
 }

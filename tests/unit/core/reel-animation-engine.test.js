@@ -9,6 +9,7 @@ import {
   ReelError,
   CARD_WIDTH,
   SPIN_DURATION_MS,
+  SKIP_GLIDE_MS,
   TICK_PITCH_LOW,
   TICK_PITCH_HIGH,
 } from '../../../src/core/reel-animation-engine.js';
@@ -324,14 +325,19 @@ describe('ReelAnimationEngine — stopOffset variance', () => {
 });
 
 describe('ReelAnimationEngine skip', () => {
-  it('jumps to the final frame and completes exactly once', () => {
+  it('glides forward to the final position and completes exactly once', () => {
     setupPool();
     const callbacks = CALLBACKS();
     ReelAnimationEngine.spin('recoil_case', SELECTED, VIEWPORT, callbacks);
     advanceFrame(100);
     expect(ReelAnimationEngine.skip()).toBe(true);
-    advanceFrame(116);
-    advanceFrame(132);
+    for (let time = 116; time < 116 + SKIP_GLIDE_MS; time += 50) advanceFrame(time);
+    expect(callbacks.onComplete).not.toHaveBeenCalled();
+    advanceFrame(116 + SKIP_GLIDE_MS);
+    advanceFrame(132 + SKIP_GLIDE_MS);
+    const offsets = callbacks.onFrame.mock.calls.map(([offset]) => offset);
+    expect(offsets).toEqual([...offsets].sort((a, b) => a - b));
+    expect(offsets.length).toBeGreaterThan(5);
     expect(callbacks.onComplete).toHaveBeenCalledTimes(1);
     expect(callbacks.onTick).not.toHaveBeenCalled();
     expect(callbacks.onFrame.mock.lastCall[0]).toBeGreaterThan(50 * CARD_WIDTH);

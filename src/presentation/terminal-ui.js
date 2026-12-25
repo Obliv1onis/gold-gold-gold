@@ -43,6 +43,7 @@ export const TerminalUI = {
   show(terminalId, entryCost = 0) {
     if (!_overlay) return;
     _overlay.innerHTML = '';
+    _overlay.inert = false;
     _overlay.removeAttribute('hidden');
     TerminalOrchestrator.open(terminalId, entryCost, {
       onOffer:   (skin, num, isFinal) => this._renderOffer(skin, num, isFinal),
@@ -53,7 +54,8 @@ export const TerminalUI = {
 
   hide() {
     if (!_overlay) return;
-    _overlay.innerHTML = '';
+    // The card stays for the fade-out; inert stops a second purchase meanwhile.
+    _overlay.inert = true;
     _overlay.setAttribute('hidden', '');
     _onClosed();
   },
