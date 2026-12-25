@@ -229,11 +229,16 @@ button:disabled { opacity: 0.4; cursor: not-allowed; }
 .content-region { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
 .view { display: none; flex: 1; }
 .view.active { display: flex; flex-direction: column; }
-.content-region[data-nav="back"] > .view.active { animation: view-back-in 0.26s cubic-bezier(0.22, 1, 0.36, 1); }
-@keyframes view-back-in {
-  from { opacity: 0; transform: translateX(-28px); }
+.content-region[data-nav] > .view.active { animation: view-in 0.34s cubic-bezier(0.22, 1, 0.36, 1); }
+.content-region[data-nav="forward"] { --view-shift: 28px; }
+.content-region[data-nav="back"]    { --view-shift: -28px; }
+@keyframes view-in {
+  from { opacity: 0; transform: translateX(var(--view-shift, 28px)); }
   to   { opacity: 1; transform: none; }
 }
+/* These render after their images preload, so they need their own entrance. */
+.case-opening-hero,
+.case-contents-preview { animation: view-in 0.34s cubic-bezier(0.22, 1, 0.36, 1); }
 
 /* Popups fade in and out. `allow-discrete` keeps them displayed until the
    fade ends; browsers without it simply hide them at once. */
@@ -256,13 +261,18 @@ button:disabled { opacity: 0.4; cursor: not-allowed; }
 @starting-style {
   .reveal-overlay:not([hidden]),
   .terminal-overlay:not([hidden]),
-  .reset-modal-overlay:not([hidden]) { opacity: 0; }
+  .reset-modal-overlay:not([hidden]),
+  .music-kit-modal { opacity: 0; }
+  :not([hidden]) > .reveal-card,
+  :not([hidden]) > .terminal-card,
+  :not([hidden]) > .reset-modal { transform: translateY(12px) scale(0.96); }
 }
 .music-kit-modal { transition: opacity 0.2s ease; }
 .music-kit-modal.is-closing { opacity: 0; pointer-events: none; }
 
 @media (prefers-reduced-motion: reduce) {
-  .content-region[data-nav="back"] > .view.active { animation: none; }
+  .content-region[data-nav] > .view.active,
+  .case-opening-hero, .case-contents-preview { animation: none; }
   .reveal-overlay, .terminal-overlay, .reset-modal-overlay, .lang-dropdown,
   .reveal-card, .terminal-card, .reset-modal, .music-kit-modal { transition: none; }
 }

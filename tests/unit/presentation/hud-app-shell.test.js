@@ -388,3 +388,23 @@ describe('HudAppShell — Open button interaction', () => {
     expect(cb).not.toHaveBeenCalled();
   });
 });
+
+describe('HudAppShell page slide direction', () => {
+  it('slides forward when entering a page and back when leaving it', () => {
+    const el = makeApp();
+    HudAppShell.init(el, { onOpenClick: vi.fn() });
+    HudAppShell.showHome();
+    const region = el.querySelector('.content-region');
+    HudAppShell.showBrowser();
+    expect(region.dataset.nav).toBe('forward');
+    HudAppShell.showCaseOpening(TEST_CASE_ID, TEST_CASE_PRICE);
+    expect(region.dataset.nav).toBe('forward');
+    HudAppShell.goBack();
+    expect(region.dataset.nav).toBe('back');
+    el.querySelector('[data-view="market"]').click();
+    expect(region.dataset.nav).toBe('forward');
+    HudAppShell.goBack();
+    expect(region.dataset.nav).toBe('back');
+    teardown(el);
+  });
+});

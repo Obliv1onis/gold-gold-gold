@@ -26,6 +26,7 @@ let _onHideBrowser   = null;
 let _onShowInventory = null;
 let _onHideInventory = null;
 let _onShowMarket    = null;
+let _appliedView     = 'home'; // view currently on screen, for slide direction
 let _onHideMarket    = null;
 let _onShowTradeUp   = null;
 let _onHideTradeUp   = null;
@@ -54,6 +55,8 @@ let _themeBtn       = null;
  * const { caseBrowserContainer, reelContainer, overlayContainer, inventoryContainer }
  *   = HudAppShell.init(appEl, { onOpenClick, onShowInventory, onHideInventory });
  */
+const VIEW_ORDER = ['home', 'browser', 'reel', 'market', 'tradeup', 'inventory', 'credits'];
+
 export const HudAppShell = {
   get isAnimating() { return _isAnimating; },
 
@@ -72,6 +75,7 @@ export const HudAppShell = {
    */
   init(rootEl, { onOpenClick, categories = [], onShowBrowser, onHideBrowser, onShowInventory, onHideInventory, onShowMarket, onHideMarket, onShowTradeUp, onHideTradeUp }) {
     _appEl           = rootEl;
+    _appliedView     = 'home';
     _onShowBrowser   = onShowBrowser   ?? null;
     _onHideBrowser   = onHideBrowser   ?? null;
     _onShowInventory = onShowInventory ?? null;
@@ -348,8 +352,6 @@ export const HudAppShell = {
     if (_isAnimating || _currentView === 'home') return;
     if (_currentView === 'reel') this.showBrowser();
     else this.showHome();
-    // Drives the slide-back animation; cleared by the next navigation.
-    _appEl.querySelector('.content-region').dataset.nav = 'back';
   },
 
   /** Navigate to the home screen (4 category tiles). */
@@ -458,7 +460,6 @@ export const HudAppShell = {
 
   /** Fires the "leave" callback for whichever view is currently active. */
   _leaveCurrentView() {
-    delete _appEl.querySelector('.content-region').dataset.nav;
     if (_currentView === 'browser')   _onHideBrowser?.();
     if (_currentView === 'inventory') _onHideInventory?.();
     if (_currentView === 'market')    _onHideMarket?.();
@@ -468,6 +469,12 @@ export const HudAppShell = {
   /** Syncs all view classes, nav tab states, and opening-mode controls. */
   _applyView() {
     const v = _currentView;
+    // Slide in from the side the page sits on relative to the previous one.
+    if (v !== _appliedView) {
+      const isBack = VIEW_ORDER.indexOf(v) < VIEW_ORDER.indexOf(_appliedView);
+      _appEl.querySelector('.content-region').dataset.nav = isBack ? 'back' : 'forward';
+      _appliedView = v;
+    }
     _appEl.querySelector('#home-view').classList.toggle('active',      v === 'home');
     _appEl.querySelector('#browser-view').classList.toggle('active',   v === 'browser');
     _appEl.querySelector('#reel-view').classList.toggle('active',      v === 'reel');
