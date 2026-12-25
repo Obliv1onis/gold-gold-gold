@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The latest updates to Gold Gold Gold, the CS2 case opening simulator." />
+  <meta name="theme-color" content="#0b0d10" />
+  <title>Changelog — Gold Gold Gold</title>
+  <link rel="icon" type="image/png" href="/icon.png" />
+  <style>
+    :root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #0b0d10; color: #e8e9eb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 50% -20%, rgba(205, 157, 62, .16), transparent 55%), #0b0d10; }
+    a { color: inherit; text-decoration: none; }
+    .shell { width: min(100% - 40px, 920px); margin: 0 auto; }
+    header { height: 76px; border-bottom: 1px solid rgba(255,255,255,.08); display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: flex; align-items: center; gap: 11px; font-weight: 750; letter-spacing: -.03em; }
+    .brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid rgba(232,190,95,.45); border-radius: 10px; color: #e8be5f; font-size: 18px; }
+    .back { color: #c8c9cb; font-size: 13px; padding: 10px 14px; border: 1px solid rgba(255,255,255,.12); border-radius: 8px; transition: border-color .2s, color .2s; }
+    .back:hover { color: #f0c96e; border-color: rgba(232,190,95,.5); }
+    main { padding: 82px 0 100px; }
+    .eyebrow { color: #e8be5f; font-size: 11px; text-transform: uppercase; letter-spacing: .2em; font-weight: 700; }
+    h1 { margin: 15px 0 12px; font-size: clamp(42px, 8vw, 68px); letter-spacing: -.065em; line-height: 1; }
+    .intro { color: #96999e; font-size: 16px; line-height: 1.7; max-width: 520px; margin: 0; }
+    .timeline { margin: 58px 0 0 8px; border-left: 1px solid rgba(255,255,255,.12); }
+    .release { position: relative; padding: 0 0 46px 34px; }
+    .release:last-child { padding-bottom: 0; }
+    .release::before { content: ""; position: absolute; top: 5px; left: -5px; width: 9px; height: 9px; border-radius: 50%; background: #e8be5f; box-shadow: 0 0 16px rgba(232,190,95,.45); }
+    .release-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .date { color: #8d9197; font-size: 12px; letter-spacing: .06em; }
+    .tag { color: #e8be5f; background: rgba(232,190,95,.1); border: 1px solid rgba(232,190,95,.18); padding: 4px 8px; border-radius: 5px; text-transform: uppercase; font-size: 9px; letter-spacing: .1em; font-weight: 700; }
+    h2 { margin: 12px 0 16px; font-size: 23px; letter-spacing: -.035em; }
+    ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 11px; }
+    li { color: #aeb1b6; font-size: 14px; line-height: 1.6; padding-left: 18px; position: relative; }
+    li::before { content: ""; position: absolute; left: 0; top: .65em; width: 5px; height: 5px; background: #595e65; border-radius: 50%; }
+    footer { margin-top: 82px; border-top: 1px solid rgba(255,255,255,.08); padding: 22px 0; color: #686c72; font-size: 12px; display: flex; justify-content: space-between; gap: 16px; }
+    @media (max-width: 560px) { .shell { width: min(100% - 32px, 920px); } main { padding-top: 62px; } .timeline { margin-top: 44px; } .release { padding-left: 25px; } footer { flex-direction: column; } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <a class="brand" href="/" aria-label="Gold Gold Gold home"><span class="brand-mark">G</span><span>GOLD GOLD GOLD</span></a>
+      <a class="back" href="/">← <span lang="zh-CN">返回模拟器</span><span aria-hidden="true"> / Back to simulator</span></a>
+    </header>
+    <main>
+      <div class="eyebrow">Updates &amp; improvements</div>
+      <h1>Changelog<span style="color:#e8be5f">.</span></h1>
+      <p class="intro">A running log of what’s new in Gold Gold Gold. <span lang="zh-CN">Gold Gold Gold 的功能更新与改进记录。</span></p>
+      <section class="timeline" aria-label="Release history">
+        <article class="release">
+          <div class="release-head"><time class="date" datetime="2026-12-24">DEC 24, 2026</time><span class="tag">Feature update</span></div>
+          <h2>Singapore 2026 and Monstercat</h2>
+          <ul>
+            <li>Added 792 PGL Singapore 2026 stickers to the market, including the FURIA champion autographs.</li>
+            <li>Added 8 Monstercat music kits in standard and StatTrak™ versions, with previews.</li>
+            <li>Press Esc to skip the opening animation, close a popup, or go back one page, all with smooth transitions.</li>
+            <li>Reduced the size of catalog downloads.</li>
+            <li>Fixed a sold item’s result window closing the next result too early.</li>
+            <li><span lang="zh-CN">市场新增 792 款 PGL 新加坡 2026 贴纸，包括 FURIA 冠军签名。</span></li>
+            <li><span lang="zh-CN">新增 8 款 Monstercat 音乐盒，含普通版和 StatTrak™ 版，均可试听。</span></li>
+            <li><span lang="zh-CN">按 Esc 可跳过开箱动画、关闭弹窗或返回上一页，并带有平滑过渡。</span></li>
+            <li><span lang="zh-CN">减小了物品数据的下载体积。</span></li>
+            <li><span lang="zh-CN">修复卖出物品后，下一次开箱结果可能被提前关闭的问题。</span></li>
+          </ul>
+        </article>
+        <article class="release">
+          <div class="release-head"><time class="date" datetime="2026-10-06">OCT 06, 2026</time><span class="tag">Feature update</span></div>
+          <h2>More ways to open</h2>
+          <ul>
+            <li>Added Armory collection openings and separated Armory items from weapon cases.</li>
+            <li>Added the Starjunk 95 music kit to the catalog.</li>
+            <li><span lang="zh-CN">新增军械库收藏品开箱，并将军械库物品与武器箱分类展示。</span></li>
+            <li><span lang="zh-CN">新增 Starjunk 95 音乐盒。</span></li>
+          </ul>
+        </article>
+        <article class="release">
+          <div class="release-head"><time class="date" datetime="2026-10-05">OCT 05, 2026</time><span class="tag">Quality</span></div>
+          <h2>Market and trade-up refinements</h2>
+          <ul>
+            <li>Improved handling for unavailable market prices and unsupported wear conditions.</li>
+            <li>Trade-ups now reject skins that have no valid possible outcomes.</li>
+            <li><span lang="zh-CN">优化市场价格不可用、磨损度不受支持时的显示和处理。</span></li>
+            <li><span lang="zh-CN">合约升级会过滤没有有效产出的皮肤。</span></li>
+          </ul>
+        </article>
+        <article class="release">
+          <div class="release-head"><time class="date" datetime="2026-09-20">SEP 20, 2026</time><span class="tag">New name</span></div>
+          <h2>Welcome to Gold Gold Gold</h2>
+          <ul>
+            <li>The simulator got a new name: Gold Gold Gold.</li>
+            <li><span lang="zh-CN">模拟器正式更名为 Gold Gold Gold。</span></li>
+          </ul>
+        </article>
+      </section>
+    </main>
+    <footer><span>GOLD GOLD GOLD · CS2 CASE SIMULATOR</span><span>For entertainment only. No real items or value.</span></footer>
+  </div>
+</body>
+</html>
