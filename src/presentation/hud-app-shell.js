@@ -263,9 +263,7 @@ export const HudAppShell = {
 
     // Back button — browser → home, reel → browser
     _backBtn.addEventListener('click', () => {
-      if (_isAnimating) return;
-      if (_currentView === 'browser') this.showHome();
-      else this.showBrowser();
+      this.goBack();
     });
 
     // Open button
@@ -329,7 +327,28 @@ export const HudAppShell = {
     };
   },
 
+  /** True from the Open click until the opening has fully settled. */
+  get isAnimating() { return _isAnimating; },
+
+  /**
+   * Closes the reset modal or language menu if one is open.
+   * @returns {boolean} whether something was closed
+   */
+  closePopups() {
+    const open = [_resetOverlay, _appEl?.querySelector('.lang-dropdown')]
+      .filter(el => el && !el.hasAttribute('hidden'));
+    open.forEach(el => el.setAttribute('hidden', ''));
+    return open.length > 0;
+  },
+
   // ── View transitions ────────────────────────────────────────────────────────
+
+  /** Go up one page: opening → browser → home; the other tabs → home. */
+  goBack() {
+    if (_isAnimating || _currentView === 'home') return;
+    if (_currentView === 'reel') this.showBrowser();
+    else this.showHome();
+  },
 
   /** Navigate to the home screen (4 category tiles). */
   showHome() {

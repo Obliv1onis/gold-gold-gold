@@ -9,6 +9,7 @@ const SELL_FEEDBACK_DURATION  = 1800; // ms — "Sold!" message display time
 let _overlay   = null;
 let _visible   = false;
 let _onDismiss = null; // callback fired when overlay hides (Keep or post-Sell)
+let _hideTimer = null; // pending post-Sell hide; must not close a later reveal
 
 /**
  * Full-screen overlay shown when a case open completes.
@@ -126,6 +127,7 @@ export const RevealUI = {
   /** Hides the overlay and fires onDismiss. */
   hide() {
     if (!_overlay) return;
+    clearTimeout(_hideTimer);
     _overlay.setAttribute('hidden', '');
     _visible = false;
     _onDismiss?.();
@@ -141,10 +143,10 @@ export const RevealUI = {
 
     if (result) {
       if (feedback) feedback.textContent = i18n.t('sold_for', { price: '$' + net.toFixed(2) });
-      setTimeout(() => this.hide(), SELL_FEEDBACK_DURATION);
+      _hideTimer = setTimeout(() => this.hide(), SELL_FEEDBACK_DURATION);
     } else {
       if (feedback) feedback.textContent = i18n.t('sell_not_found');
-      setTimeout(() => this.hide(), SELL_FEEDBACK_DURATION);
+      _hideTimer = setTimeout(() => this.hide(), SELL_FEEDBACK_DURATION);
     }
   },
 };

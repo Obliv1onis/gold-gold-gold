@@ -15,6 +15,13 @@ let _onClosed = null;
  * TerminalUI.show('terminal_genesis');
  */
 export const TerminalUI = {
+  get isVisible() { return !!_overlay && !_overlay.hasAttribute('hidden'); },
+
+  /** Closes the "blocked" message. A paid offer stays open: leaving would forfeit it. */
+  dismissBlocked() {
+    _overlay?.querySelector('.btn-terminal-close')?.click();
+  },
+
   /**
    * Creates the overlay and appends it (hidden) to container.
    * @param {HTMLElement} container
@@ -167,7 +174,7 @@ export const TerminalUI = {
     msg.className   = 'terminal-skin-name';
     msg.textContent = reason === 'insufficient_funds' ? i18n.t('terminal_blocked') : i18n.t('terminal_err');
     const closeBtn = document.createElement('button');
-    closeBtn.className   = 'btn-terminal-skip';
+    closeBtn.className   = 'btn-terminal-skip btn-terminal-close';
     closeBtn.textContent = i18n.t('close');
     closeBtn.style.marginTop = '12px';
     closeBtn.addEventListener('click', () => this.hide());

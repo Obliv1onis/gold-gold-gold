@@ -46,12 +46,23 @@ function _buildStrip(caseId, selectedItem) {
 }
 
 let _state = 'idle'; // 'idle' | 'spinning'
+let _skipRequested = false;
 
 export const ReelAnimationEngine = {
   CARD_WIDTH,
   SPIN_DURATION_MS,
 
   getState() { return _state; },
+
+  /**
+   * Jumps the current spin to its final frame.
+   * @returns {boolean} false when nothing is spinning
+   */
+  skip() {
+    if (_state !== 'spinning') return false;
+    _skipRequested = true;
+    return true;
+  },
 
   spin(caseId, selectedItem, viewportWidth, callbacks, prebuiltStrip = null) {
     if (_state === 'spinning') throw new ReelError('Animation already in progress');
@@ -66,6 +77,7 @@ export const ReelAnimationEngine = {
                         + stopOffset;
 
     _state = 'spinning';
+    _skipRequested = false;
 
     const { onFrame, onTick, onComplete } = callbacks;
 
@@ -75,13 +87,13 @@ export const ReelAnimationEngine = {
     function frame(now) {
       if (startTime === null) startTime = now;
 
-      const elapsed       = Math.min(now - startTime, SPIN_DURATION_MS);
+      const elapsed       = _skipRequested ? SPIN_DURATION_MS : Math.min(now - startTime, SPIN_DURATION_MS);
       const t             = elapsed / SPIN_DURATION_MS;
       const currentOffset = easeOutQuint(t) * targetOffset;
 
       // Tick detection — fires each time a card boundary is crossed
       const cardsCrossed  = Math.floor(currentOffset / CARD_WIDTH);
-      if (cardsCrossed > lastTickCard) {
+      if (cardsCrossed > lastTickCard && !_skipRequested) {
         // Match pitch to the easing curve rather than frame-to-frame velocity.
         // This prevents timing jitter from producing audible pitch spikes.
         const speed = Math.pow(1 - t, 4);

@@ -322,3 +322,29 @@ describe('ReelAnimationEngine — stopOffset variance', () => {
     expect(unique.size).toBeGreaterThan(1);
   });
 });
+
+describe('ReelAnimationEngine skip', () => {
+  it('jumps to the final frame and completes exactly once', () => {
+    setupPool();
+    const callbacks = CALLBACKS();
+    ReelAnimationEngine.spin('recoil_case', SELECTED, VIEWPORT, callbacks);
+    advanceFrame(100);
+    expect(ReelAnimationEngine.skip()).toBe(true);
+    advanceFrame(116);
+    advanceFrame(132);
+    expect(callbacks.onComplete).toHaveBeenCalledTimes(1);
+    expect(callbacks.onTick).not.toHaveBeenCalled();
+    expect(callbacks.onFrame.mock.lastCall[0]).toBeGreaterThan(50 * CARD_WIDTH);
+    expect(ReelAnimationEngine.getState()).toBe('idle');
+  });
+
+  it('does nothing while idle and does not affect the next spin', () => {
+    setupPool();
+    expect(ReelAnimationEngine.skip()).toBe(false);
+    const callbacks = CALLBACKS();
+    ReelAnimationEngine.spin('recoil_case', SELECTED, VIEWPORT, callbacks);
+    advanceFrame(100);
+    advanceFrame(200);
+    expect(callbacks.onComplete).not.toHaveBeenCalled();
+  });
+});

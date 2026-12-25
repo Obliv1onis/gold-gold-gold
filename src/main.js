@@ -16,6 +16,7 @@ import { MarketUI }                from './presentation/market-ui.js';
 import { PriceAPILayer }          from './feature/price-api-layer.js';
 import { TradeUpUI }               from './presentation/trade-up-ui.js';
 import { TerminalUI }              from './presentation/terminal-ui.js';
+import { EscapeKey }               from './presentation/escape-key.js';
 import { initDevConsole }          from './dev/console.js';
 import { Theme }                   from './foundation/theme.js';
 
@@ -72,8 +73,7 @@ async function main() {
         if (CaseDataStore.getCase(itemId)?.type === 'terminal') {
           TerminalUI.show(itemId, price);
         } else if (category === 'sticker_capsule' || category === 'other') {
-          await CapsuleReelUI.transitionToRoll();
-          CapsuleOpeningOrchestrator.open(itemId, price, CapsuleReelUI.viewportWidth, {
+          await EscapeKey.runOpening(() => CapsuleReelUI.transitionToRoll(), () => CapsuleOpeningOrchestrator.open(itemId, price, CapsuleReelUI.viewportWidth, {
             onFrame:   (offset, strip) => CapsuleReelUI.render(offset, strip),
             onReveal:  (entry)         => {
               CapsuleRevealUI.show(entry);
@@ -81,10 +81,9 @@ async function main() {
             },
             onBlocked: (reason)        => { CapsuleReelUI.returnToPreview(); HudAppShell.onBlocked(reason); },
             onReady:   ()              => { CapsuleReelUI.resetSpin(); CapsuleReelUI.returnToPreview(); HudAppShell.onReady(); },
-          });
+          }));
         } else {
-          await ReelUI.transitionToRoll();
-          CaseOpeningOrchestrator.open(itemId, price, ReelUI.viewportWidth, {
+          await EscapeKey.runOpening(() => ReelUI.transitionToRoll(), () => CaseOpeningOrchestrator.open(itemId, price, ReelUI.viewportWidth, {
             onFrame:   (offset, strip) => ReelUI.render(offset, strip),
             onReveal:  (entry)         => {
               if (entry.item?.rarity === 'rare_special') ReelUI.revealRareCard(entry.item);
@@ -93,7 +92,7 @@ async function main() {
             },
             onBlocked: (reason)        => { ReelUI.returnToPreview(); HudAppShell.onBlocked(reason); },
             onReady:   ()              => { ReelUI.resetSpin(); ReelUI.returnToPreview(); HudAppShell.onReady(); },
-          });
+          }));
         }
       },
     });
@@ -128,7 +127,10 @@ async function main() {
   TradeUpUI.init(tradeUpContainer);
   InventoryUI.init(inventoryContainer);
 
-  // 7. Dev console — exposes window.game in all environments
+  // 7. Escape: skip animation / close popup / go back
+  EscapeKey.init();
+
+  // 8. Dev console — exposes window.game in all environments
   initDevConsole();
 }
 

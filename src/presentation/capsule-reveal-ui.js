@@ -10,6 +10,7 @@ const SELL_FEEDBACK_DURATION = 1800;
 let _overlay   = null;
 let _visible   = false;
 let _onDismiss = null;
+let _hideTimer = null; // pending post-Sell hide; must not close a later reveal
 
 export const CapsuleRevealUI = {
   get isVisible() { return _visible; },
@@ -111,6 +112,7 @@ export const CapsuleRevealUI = {
 
   hide() {
     if (!_overlay) return;
+    clearTimeout(_hideTimer);
     _overlay.setAttribute('hidden', '');
     _visible = false;
     _onDismiss?.();
@@ -128,7 +130,7 @@ export const CapsuleRevealUI = {
     } else {
       if (fb) fb.textContent = i18n.t('sell_not_found');
     }
-    setTimeout(() => this.hide(), SELL_FEEDBACK_DURATION);
+    _hideTimer = setTimeout(() => this.hide(), SELL_FEEDBACK_DURATION);
   },
 };
 
