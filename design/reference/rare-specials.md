@@ -7,1574 +7,1574 @@ Complete priced simulator contents for 43 containers.
 
 | Container | Container type | Release date | Container price | Rarity | Drop weight | Item | Item price | Price source |
 | --- | --- | --- | ---: | --- | ---: | --- | ---: | --- |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Brocade Crane | $240.33 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Brocade Flowers | $190.05 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Dragon Fists | $148.29 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Garden | $276.42 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Hand Sweaters | $151.05 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Plum Quill | $150.83 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Seigaiha | $117.95 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Wave Chaser | $232.05 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Specialist Gloves \| Lime Polycam | $360.39 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Specialist Gloves \| Cloud Chaser | $656.60 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Specialist Gloves \| Blackbook | $365.47 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Specialist Gloves \| Chocolate Chesterfield | $118.75 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Specialist Gloves \| Pillow Punchers | $520.14 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Specialist Gloves \| Sunburst | $249.45 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Specialist Gloves \| Big Swell | $286.97 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Sport Gloves \| Violet Beadwork | $322.71 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Sport Gloves \| Frosty | $260.47 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Sport Gloves \| Blaze | $174.27 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Sport Gloves \| Creme Pinstripe | $121.32 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Sport Gloves \| Red Racer | $195.51 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Sport Gloves \| Ultra Violent | $1329.86 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Sport Gloves \| Occult | $660.78 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Survival Knife | $66.71 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Survival Knife \| Rust Coat | $67.68 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Survival Knife \| Doppler | $264.12 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Survival Knife \| Damascus Steel | $70.04 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Survival Knife \| Marble Fade | $170.84 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Survival Knife \| Ultraviolet | $78.36 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Survival Knife \| Tiger Tooth | $147.77 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Nomad Knife | $186.02 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Nomad Knife \| Rust Coat | $133.43 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Nomad Knife \| Doppler | $558.99 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Nomad Knife \| Damascus Steel | $160.04 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Nomad Knife \| Marble Fade | $300.50 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Nomad Knife \| Ultraviolet | $167.64 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Nomad Knife \| Tiger Tooth | $263.48 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Paracord Knife | $69.60 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Paracord Knife \| Rust Coat | $68.05 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Paracord Knife \| Doppler | $270.25 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Paracord Knife \| Damascus Steel | $76.42 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Paracord Knife \| Marble Fade | $173.49 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Paracord Knife \| Ultraviolet | $80.06 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Paracord Knife \| Tiger Tooth | $145.03 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Skeleton Knife | $322.06 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Skeleton Knife \| Rust Coat | $213.48 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Skeleton Knife \| Doppler | $828.13 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Skeleton Knife \| Damascus Steel | $277.03 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Skeleton Knife \| Marble Fade | $555.18 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Skeleton Knife \| Ultraviolet | $266.34 | Steam Community Market |
-| Fever Case | Weapon Case | 2025-03-31 | $0.93 | Rare Special | 0.26% | ★ Skeleton Knife \| Tiger Tooth | $446.33 | Steam Community Market |
-| Gallery Case | Weapon Case | 2024-10-02 | $0.99 | Rare Special | 0.26% | ★ Kukri Knife | $120.08 | Steam Community Market |
-| Gallery Case | Weapon Case | 2024-10-02 | $0.99 | Rare Special | 0.26% | ★ Kukri Knife \| Fade | $226.60 | Steam Community Market |
-| Gallery Case | Weapon Case | 2024-10-02 | $0.99 | Rare Special | 0.26% | ★ Kukri Knife \| Slaughter | $169.06 | Steam Community Market |
-| Gallery Case | Weapon Case | 2024-10-02 | $0.99 | Rare Special | 0.26% | ★ Kukri Knife \| Blue Steel | $99.22 | Steam Community Market |
-| Gallery Case | Weapon Case | 2024-10-02 | $0.99 | Rare Special | 0.26% | ★ Kukri Knife \| Stained | $77.94 | Steam Community Market |
-| Gallery Case | Weapon Case | 2024-10-02 | $0.99 | Rare Special | 0.26% | ★ Kukri Knife \| Case Hardened | $120.66 | Steam Community Market |
-| Gallery Case | Weapon Case | 2024-10-02 | $0.99 | Rare Special | 0.26% | ★ Kukri Knife \| Forest DDPAT | $56.85 | Steam Community Market |
-| Gallery Case | Weapon Case | 2024-10-02 | $0.99 | Rare Special | 0.26% | ★ Kukri Knife \| Boreal Forest | $55.20 | Steam Community Market |
-| Gallery Case | Weapon Case | 2024-10-02 | $0.99 | Rare Special | 0.26% | ★ Kukri Knife \| Crimson Web | $118.34 | Steam Community Market |
-| Gallery Case | Weapon Case | 2024-10-02 | $0.99 | Rare Special | 0.26% | ★ Kukri Knife \| Scorched | $56.99 | Steam Community Market |
-| Gallery Case | Weapon Case | 2024-10-02 | $0.99 | Rare Special | 0.26% | ★ Kukri Knife \| Safari Mesh | $54.06 | Steam Community Market |
-| Gallery Case | Weapon Case | 2024-10-02 | $0.99 | Rare Special | 0.26% | ★ Kukri Knife \| Night Stripe | $60.10 | Steam Community Market |
-| Gallery Case | Weapon Case | 2024-10-02 | $0.99 | Rare Special | 0.26% | ★ Kukri Knife \| Urban Masked | $63.74 | Steam Community Market |
-| Kilowatt Case | Weapon Case | 2024-02-06 | $0.18 | Rare Special | 0.26% | ★ Kukri Knife | $120.08 | Steam Community Market |
-| Kilowatt Case | Weapon Case | 2024-02-06 | $0.18 | Rare Special | 0.26% | ★ Kukri Knife \| Stained | $77.94 | Steam Community Market |
-| Kilowatt Case | Weapon Case | 2024-02-06 | $0.18 | Rare Special | 0.26% | ★ Kukri Knife \| Boreal Forest | $55.20 | Steam Community Market |
-| Kilowatt Case | Weapon Case | 2024-02-06 | $0.18 | Rare Special | 0.26% | ★ Kukri Knife \| Night Stripe | $60.10 | Steam Community Market |
-| Kilowatt Case | Weapon Case | 2024-02-06 | $0.18 | Rare Special | 0.26% | ★ Kukri Knife \| Slaughter | $169.06 | Steam Community Market |
-| Kilowatt Case | Weapon Case | 2024-02-06 | $0.18 | Rare Special | 0.26% | ★ Kukri Knife \| Scorched | $56.99 | Steam Community Market |
-| Kilowatt Case | Weapon Case | 2024-02-06 | $0.18 | Rare Special | 0.26% | ★ Kukri Knife \| Forest DDPAT | $56.85 | Steam Community Market |
-| Kilowatt Case | Weapon Case | 2024-02-06 | $0.18 | Rare Special | 0.26% | ★ Kukri Knife \| Crimson Web | $118.34 | Steam Community Market |
-| Kilowatt Case | Weapon Case | 2024-02-06 | $0.18 | Rare Special | 0.26% | ★ Kukri Knife \| Fade | $226.60 | Steam Community Market |
-| Kilowatt Case | Weapon Case | 2024-02-06 | $0.18 | Rare Special | 0.26% | ★ Kukri Knife \| Safari Mesh | $54.06 | Steam Community Market |
-| Kilowatt Case | Weapon Case | 2024-02-06 | $0.18 | Rare Special | 0.26% | ★ Kukri Knife \| Blue Steel | $99.22 | Steam Community Market |
-| Kilowatt Case | Weapon Case | 2024-02-06 | $0.18 | Rare Special | 0.26% | ★ Kukri Knife \| Case Hardened | $120.66 | Steam Community Market |
-| Kilowatt Case | Weapon Case | 2024-02-06 | $0.18 | Rare Special | 0.26% | ★ Kukri Knife \| Urban Masked | $63.74 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Specialist Gloves \| Mogul | $147.24 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Specialist Gloves \| Crimson Web | $185.64 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Specialist Gloves \| Fade | $250.06 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Specialist Gloves \| Buckshot | $63.03 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Hydra Gloves \| Rattler | $41.77 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Hydra Gloves \| Mangrove | $40.03 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Hydra Gloves \| Emerald | $50.38 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Hydra Gloves \| Case Hardened | $80.43 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Moto Gloves \| Transport | $50.89 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Moto Gloves \| POW! | $112.02 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Moto Gloves \| Polygon | $147.60 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Moto Gloves \| Turtle | $84.70 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Hand Wraps \| Overprint | $143.23 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Hand Wraps \| Arboreal | $58.72 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Hand Wraps \| Cobalt Skulls | $286.26 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Hand Wraps \| Duct Tape | $59.86 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Sport Gloves \| Amphibious | $400.09 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Sport Gloves \| Omega | $266.79 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Sport Gloves \| Vice | $590.91 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Sport Gloves \| Bronze Morph | $113.77 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Driver Gloves \| Racing Green | $41.77 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Driver Gloves \| King Snake | $189.06 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Driver Gloves \| Imperial Plaid | $196.98 | Steam Community Market |
-| Revolution Case | Weapon Case | 2023-02-09 | $0.29 | Rare Special | 0.26% | ★ Driver Gloves \| Overtake | $61.65 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Specialist Gloves \| Field Agent | $175.54 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Specialist Gloves \| Marble Fade | $180.59 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Specialist Gloves \| Tiger Strike | $213.25 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Specialist Gloves \| Lt. Commander | $146.05 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Moto Gloves \| Smoke Out | $158.95 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Moto Gloves \| 3rd Commando Company | $56.32 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Moto Gloves \| Finish Line | $116.15 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Moto Gloves \| Blood Pressure | $172.86 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Unhinged | $74.02 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Jade | $98.02 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Needle Point | $59.17 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Yellow-banded | $67.03 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Hand Wraps \| Desert Shamagh | $55.32 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Hand Wraps \| Constrictor | $61.02 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Hand Wraps \| CAUTION! | $176.29 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Hand Wraps \| Giraffe | $60.46 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Sport Gloves \| Nocts | $799.19 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Sport Gloves \| Big Game | $201.26 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Sport Gloves \| Slingshot | $493.45 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Sport Gloves \| Scarlet Shamagh | $252.93 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Driver Gloves \| Rezan the Red | $80.87 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Driver Gloves \| Queen Jaguar | $67.28 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Driver Gloves \| Black Tie | $160.11 | Steam Community Market |
-| Recoil Case | Weapon Case | 2022-07-01 | $0.40 | Rare Special | 0.26% | ★ Driver Gloves \| Snow Leopard | $354.51 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Falchion Knife \| Lore | $129.98 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Falchion Knife \| Gamma Doppler | $277.40 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Falchion Knife \| Bright Water | $91.70 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Falchion Knife \| Autotronic | $131.42 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Falchion Knife \| Freehand | $110.05 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Falchion Knife \| Black Laminate | $86.02 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Shadow Daggers \| Lore | $66.71 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Shadow Daggers \| Gamma Doppler | $133.99 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Shadow Daggers \| Bright Water | $49.32 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Shadow Daggers \| Autotronic | $64.81 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Shadow Daggers \| Freehand | $57.58 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Shadow Daggers \| Black Laminate | $49.45 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Huntsman Knife \| Lore | $128.03 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Bowie Knife \| Gamma Doppler | $237.74 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Bowie Knife \| Lore | $118.16 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Bowie Knife \| Autotronic | $114.93 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Bowie Knife \| Black Laminate | $63.21 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Bowie Knife \| Freehand | $88.50 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Bowie Knife \| Bright Water | $70.26 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Butterfly Knife \| Gamma Doppler | $1708.35 | CS2.io |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Butterfly Knife \| Lore | $951.39 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Butterfly Knife \| Autotronic | $1150.28 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Butterfly Knife \| Black Laminate | $850.22 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Butterfly Knife \| Freehand | $799.41 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Butterfly Knife \| Bright Water | $747.66 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Huntsman Knife \| Gamma Doppler | $294.78 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Huntsman Knife \| Autotronic | $133.43 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Huntsman Knife \| Black Laminate | $84.70 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Huntsman Knife \| Freehand | $91.47 | Steam Community Market |
-| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $1.63 | Rare Special | 0.26% | ★ Huntsman Knife \| Bright Water | $70.63 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Falchion Knife \| Lore | $129.98 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Falchion Knife \| Gamma Doppler | $277.40 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Falchion Knife \| Bright Water | $91.70 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Falchion Knife \| Autotronic | $131.42 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Falchion Knife \| Freehand | $110.05 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Falchion Knife \| Black Laminate | $86.02 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Shadow Daggers \| Lore | $66.71 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Shadow Daggers \| Gamma Doppler | $133.99 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Shadow Daggers \| Bright Water | $49.32 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Shadow Daggers \| Autotronic | $64.81 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Shadow Daggers \| Freehand | $57.58 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Shadow Daggers \| Black Laminate | $49.45 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Huntsman Knife \| Lore | $128.03 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Bowie Knife \| Gamma Doppler | $237.74 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Bowie Knife \| Lore | $118.16 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Bowie Knife \| Autotronic | $114.93 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Bowie Knife \| Black Laminate | $63.21 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Bowie Knife \| Freehand | $88.50 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Bowie Knife \| Bright Water | $70.26 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Butterfly Knife \| Gamma Doppler | $1708.35 | CS2.io |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Butterfly Knife \| Lore | $951.39 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Butterfly Knife \| Autotronic | $1150.28 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Butterfly Knife \| Black Laminate | $850.22 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Butterfly Knife \| Freehand | $799.41 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Butterfly Knife \| Bright Water | $747.66 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Huntsman Knife \| Gamma Doppler | $294.78 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Huntsman Knife \| Autotronic | $133.43 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Huntsman Knife \| Black Laminate | $84.70 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Huntsman Knife \| Freehand | $91.47 | Steam Community Market |
-| Operation Riptide Case | Weapon Case | 2021-09-21 | $12.14 | Rare Special | 0.26% | ★ Huntsman Knife \| Bright Water | $70.63 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Specialist Gloves \| Field Agent | $175.54 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Specialist Gloves \| Marble Fade | $180.59 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Specialist Gloves \| Tiger Strike | $213.25 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Specialist Gloves \| Lt. Commander | $146.05 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Moto Gloves \| Smoke Out | $158.95 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Moto Gloves \| 3rd Commando Company | $56.32 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Moto Gloves \| Finish Line | $116.15 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Moto Gloves \| Blood Pressure | $172.86 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Unhinged | $74.02 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Jade | $98.02 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Needle Point | $59.17 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Yellow-banded | $67.03 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Hand Wraps \| Desert Shamagh | $55.32 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Hand Wraps \| Constrictor | $61.02 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Hand Wraps \| CAUTION! | $176.29 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Hand Wraps \| Giraffe | $60.46 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Sport Gloves \| Nocts | $799.19 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Sport Gloves \| Big Game | $201.26 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Sport Gloves \| Slingshot | $493.45 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Sport Gloves \| Scarlet Shamagh | $252.93 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Driver Gloves \| Rezan the Red | $80.87 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Driver Gloves \| Queen Jaguar | $67.28 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Driver Gloves \| Black Tie | $160.11 | Steam Community Market |
-| Snakebite Case | Weapon Case | 2021-05-03 | $0.57 | Rare Special | 0.26% | ★ Driver Gloves \| Snow Leopard | $354.51 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Specialist Gloves \| Field Agent | $175.54 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Specialist Gloves \| Marble Fade | $180.59 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Specialist Gloves \| Tiger Strike | $213.25 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Specialist Gloves \| Lt. Commander | $146.05 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Moto Gloves \| Smoke Out | $158.95 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Moto Gloves \| 3rd Commando Company | $56.32 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Moto Gloves \| Finish Line | $116.15 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Moto Gloves \| Blood Pressure | $172.86 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Unhinged | $74.02 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Jade | $98.02 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Needle Point | $59.17 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Yellow-banded | $67.03 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Hand Wraps \| Desert Shamagh | $55.32 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Hand Wraps \| Constrictor | $61.02 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Hand Wraps \| CAUTION! | $176.29 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Hand Wraps \| Giraffe | $60.46 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Sport Gloves \| Nocts | $799.19 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Sport Gloves \| Big Game | $201.26 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Sport Gloves \| Slingshot | $493.45 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Sport Gloves \| Scarlet Shamagh | $252.93 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Driver Gloves \| Rezan the Red | $80.87 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Driver Gloves \| Queen Jaguar | $67.28 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Driver Gloves \| Black Tie | $160.11 | Steam Community Market |
-| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $8.43 | Rare Special | 0.26% | ★ Driver Gloves \| Snow Leopard | $354.51 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Paracord Knife | $69.60 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Survival Knife | $66.71 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Nomad Knife | $186.02 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Skeleton Knife | $322.06 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Nomad Knife \| Fade | $399.91 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Nomad Knife \| Crimson Web | $214.21 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Nomad Knife \| Slaughter | $339.94 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Nomad Knife \| Case Hardened | $213.41 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Nomad Knife \| Urban Masked | $139.03 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Nomad Knife \| Blue Steel | $187.24 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Nomad Knife \| Night Stripe | $121.08 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Nomad Knife \| Stained | $169.68 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Nomad Knife \| Forest DDPAT | $107.90 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Nomad Knife \| Boreal Forest | $109.64 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Nomad Knife \| Scorched | $118.75 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Nomad Knife \| Safari Mesh | $96.94 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Paracord Knife \| Fade | $196.32 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Paracord Knife \| Crimson Web | $122.89 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Paracord Knife \| Slaughter | $176.12 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Paracord Knife \| Case Hardened | $126.53 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Paracord Knife \| Urban Masked | $64.71 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Paracord Knife \| Blue Steel | $95.02 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Paracord Knife \| Night Stripe | $65.08 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Paracord Knife \| Stained | $70.72 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Paracord Knife \| Forest DDPAT | $54.54 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Paracord Knife \| Boreal Forest | $61.69 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Paracord Knife \| Scorched | $59.87 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Paracord Knife \| Safari Mesh | $55.02 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Skeleton Knife \| Fade | $760.57 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Skeleton Knife \| Crimson Web | $381.60 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Skeleton Knife \| Slaughter | $598.68 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Skeleton Knife \| Case Hardened | $354.13 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Skeleton Knife \| Urban Masked | $182.85 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Skeleton Knife \| Blue Steel | $320.06 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Skeleton Knife \| Night Stripe | $207.03 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Skeleton Knife \| Stained | $254.84 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Skeleton Knife \| Forest DDPAT | $163.59 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Skeleton Knife \| Boreal Forest | $155.05 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Skeleton Knife \| Scorched | $181.37 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Skeleton Knife \| Safari Mesh | $159.66 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Survival Knife \| Fade | $179.39 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Survival Knife \| Crimson Web | $127.63 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Survival Knife \| Slaughter | $170.25 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Survival Knife \| Case Hardened | $125.04 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Survival Knife \| Urban Masked | $61.45 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Survival Knife \| Blue Steel | $88.50 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Survival Knife \| Night Stripe | $61.96 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Survival Knife \| Stained | $73.67 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Survival Knife \| Forest DDPAT | $57.07 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Survival Knife \| Boreal Forest | $55.99 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Survival Knife \| Scorched | $61.96 | Steam Community Market |
-| Fracture Case | Weapon Case | 2020-07-01 | $0.71 | Rare Special | 0.26% | ★ Survival Knife \| Safari Mesh | $53.43 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Navaja Knife | $54.59 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Navaja Knife \| Rust Coat | $64.35 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Navaja Knife \| Doppler | $147.52 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Navaja Knife \| Damascus Steel | $57.03 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Navaja Knife \| Marble Fade | $123.94 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Navaja Knife \| Ultraviolet | $59.88 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Navaja Knife \| Tiger Tooth | $91.44 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Ursus Knife | $103.99 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Ursus Knife \| Rust Coat | $103.50 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Ursus Knife \| Doppler | $314.71 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Ursus Knife \| Damascus Steel | $98.62 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Ursus Knife \| Marble Fade | $214.34 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Ursus Knife \| Ultraviolet | $123.22 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Ursus Knife \| Tiger Tooth | $179.00 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Stiletto Knife | $263.21 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Stiletto Knife \| Rust Coat | $215.27 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Stiletto Knife \| Doppler | $677.77 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Stiletto Knife \| Damascus Steel | $244.13 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Stiletto Knife \| Marble Fade | $420.10 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Stiletto Knife \| Ultraviolet | $230.06 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Stiletto Knife \| Tiger Tooth | $360.25 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Talon Knife | $434.61 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Talon Knife \| Rust Coat | $400.09 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Talon Knife \| Doppler | $1189.00 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Talon Knife \| Damascus Steel | $455.95 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Talon Knife \| Marble Fade | $816.54 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Talon Knife \| Ultraviolet | $371.51 | Steam Community Market |
-| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.68 | Rare Special | 0.26% | ★ Talon Knife \| Tiger Tooth | $666.63 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Survival Knife | $66.71 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Survival Knife \| Stained | $73.67 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Survival Knife \| Boreal Forest | $55.99 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Survival Knife \| Night Stripe | $61.96 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Survival Knife \| Slaughter | $170.25 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Survival Knife \| Scorched | $61.96 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Survival Knife \| Forest DDPAT | $57.07 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Survival Knife \| Crimson Web | $127.63 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Survival Knife \| Fade | $179.39 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Survival Knife \| Safari Mesh | $53.43 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Survival Knife \| Blue Steel | $88.50 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Survival Knife \| Case Hardened | $125.04 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Survival Knife \| Urban Masked | $61.45 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Nomad Knife | $186.02 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Nomad Knife \| Stained | $169.68 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Nomad Knife \| Boreal Forest | $109.64 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Nomad Knife \| Night Stripe | $121.08 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Nomad Knife \| Slaughter | $339.94 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Nomad Knife \| Scorched | $118.75 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Nomad Knife \| Forest DDPAT | $107.90 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Nomad Knife \| Crimson Web | $214.21 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Nomad Knife \| Fade | $399.91 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Nomad Knife \| Safari Mesh | $96.94 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Nomad Knife \| Case Hardened | $213.41 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Nomad Knife \| Urban Masked | $139.03 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Nomad Knife \| Blue Steel | $187.24 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Paracord Knife | $69.60 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Paracord Knife \| Fade | $196.32 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Paracord Knife \| Crimson Web | $122.89 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Paracord Knife \| Slaughter | $176.12 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Paracord Knife \| Case Hardened | $126.53 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Paracord Knife \| Urban Masked | $64.71 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Paracord Knife \| Blue Steel | $95.02 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Paracord Knife \| Night Stripe | $65.08 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Paracord Knife \| Stained | $70.72 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Paracord Knife \| Forest DDPAT | $54.54 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Paracord Knife \| Boreal Forest | $61.69 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Paracord Knife \| Scorched | $59.87 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Paracord Knife \| Safari Mesh | $55.02 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Skeleton Knife | $322.06 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Skeleton Knife \| Fade | $760.57 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Skeleton Knife \| Crimson Web | $381.60 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Skeleton Knife \| Slaughter | $598.68 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Skeleton Knife \| Case Hardened | $354.13 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Skeleton Knife \| Urban Masked | $182.85 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Skeleton Knife \| Blue Steel | $320.06 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Skeleton Knife \| Night Stripe | $207.03 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Skeleton Knife \| Stained | $254.84 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Skeleton Knife \| Forest DDPAT | $163.59 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Skeleton Knife \| Boreal Forest | $155.05 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Skeleton Knife \| Scorched | $181.37 | Steam Community Market |
-| Shattered Web Case | Weapon Case | 2019-11-18 | $6.34 | Rare Special | 0.26% | ★ Skeleton Knife \| Safari Mesh | $159.66 | Steam Community Market |
-| CS20 Case | Weapon Case | 2019-10-18 | $1.23 | Rare Special | 0.26% | ★ Classic Knife | $274.09 | Steam Community Market |
-| CS20 Case | Weapon Case | 2019-10-18 | $1.23 | Rare Special | 0.26% | ★ Classic Knife \| Fade | $368.87 | Steam Community Market |
-| CS20 Case | Weapon Case | 2019-10-18 | $1.23 | Rare Special | 0.26% | ★ Classic Knife \| Crimson Web | $197.23 | Steam Community Market |
-| CS20 Case | Weapon Case | 2019-10-18 | $1.23 | Rare Special | 0.26% | ★ Classic Knife \| Slaughter | $252.37 | Steam Community Market |
-| CS20 Case | Weapon Case | 2019-10-18 | $1.23 | Rare Special | 0.26% | ★ Classic Knife \| Case Hardened | $180.72 | Steam Community Market |
-| CS20 Case | Weapon Case | 2019-10-18 | $1.23 | Rare Special | 0.26% | ★ Classic Knife \| Urban Masked | $125.44 | Steam Community Market |
-| CS20 Case | Weapon Case | 2019-10-18 | $1.23 | Rare Special | 0.26% | ★ Classic Knife \| Blue Steel | $157.14 | Steam Community Market |
-| CS20 Case | Weapon Case | 2019-10-18 | $1.23 | Rare Special | 0.26% | ★ Classic Knife \| Night Stripe | $133.43 | Steam Community Market |
-| CS20 Case | Weapon Case | 2019-10-18 | $1.23 | Rare Special | 0.26% | ★ Classic Knife \| Stained | $143.58 | Steam Community Market |
-| CS20 Case | Weapon Case | 2019-10-18 | $1.23 | Rare Special | 0.26% | ★ Classic Knife \| Forest DDPAT | $98.75 | Steam Community Market |
-| CS20 Case | Weapon Case | 2019-10-18 | $1.23 | Rare Special | 0.26% | ★ Classic Knife \| Boreal Forest | $89.06 | Steam Community Market |
-| CS20 Case | Weapon Case | 2019-10-18 | $1.23 | Rare Special | 0.26% | ★ Classic Knife \| Scorched | $112.95 | Steam Community Market |
-| CS20 Case | Weapon Case | 2019-10-18 | $1.23 | Rare Special | 0.26% | ★ Classic Knife \| Safari Mesh | $88.79 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Navaja Knife | $54.59 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Navaja Knife \| Rust Coat | $64.35 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Navaja Knife \| Doppler | $147.52 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Navaja Knife \| Damascus Steel | $57.03 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Navaja Knife \| Marble Fade | $123.94 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Navaja Knife \| Ultraviolet | $59.88 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Navaja Knife \| Tiger Tooth | $91.44 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Ursus Knife | $103.99 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Ursus Knife \| Rust Coat | $103.50 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Ursus Knife \| Doppler | $314.71 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Ursus Knife \| Damascus Steel | $98.62 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Ursus Knife \| Marble Fade | $214.34 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Ursus Knife \| Ultraviolet | $123.22 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Ursus Knife \| Tiger Tooth | $179.00 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Stiletto Knife | $263.21 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Stiletto Knife \| Rust Coat | $215.27 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Stiletto Knife \| Doppler | $677.77 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Stiletto Knife \| Damascus Steel | $244.13 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Stiletto Knife \| Marble Fade | $420.10 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Stiletto Knife \| Ultraviolet | $230.06 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Stiletto Knife \| Tiger Tooth | $360.25 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Talon Knife | $434.61 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Talon Knife \| Rust Coat | $400.09 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Talon Knife \| Doppler | $1189.00 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Talon Knife \| Damascus Steel | $455.95 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Talon Knife \| Marble Fade | $816.54 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Talon Knife \| Ultraviolet | $371.51 | Steam Community Market |
-| Prisma Case | Weapon Case | 2019-03-13 | $1.72 | Rare Special | 0.26% | ★ Talon Knife \| Tiger Tooth | $666.63 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife | $54.59 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Stained | $55.68 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Boreal Forest | $49.74 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Night Stripe | $53.81 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Slaughter | $115.98 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Scorched | $53.18 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Forest DDPAT | $52.00 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Crimson Web | $78.72 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Fade | $133.84 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Safari Mesh | $53.30 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Blue Steel | $68.76 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Case Hardened | $102.24 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Urban Masked | $60.34 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife | $103.99 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Stained | $106.64 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Boreal Forest | $72.41 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Night Stripe | $92.70 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Slaughter | $261.79 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Scorched | $86.26 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Forest DDPAT | $76.04 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Crimson Web | $173.01 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Fade | $266.10 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Safari Mesh | $71.10 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Blue Steel | $118.96 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Case Hardened | $148.85 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Urban Masked | $98.31 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife | $263.21 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Stained | $246.26 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Boreal Forest | $172.82 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Night Stripe | $197.24 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Slaughter | $575.14 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Scorched | $199.56 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Forest DDPAT | $181.66 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Crimson Web | $359.13 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Fade | $585.08 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Safari Mesh | $183.06 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Blue Steel | $296.36 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Case Hardened | $337.95 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Urban Masked | $216.48 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Talon Knife | $434.61 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Stained | $447.52 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Boreal Forest | $306.70 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Night Stripe | $346.24 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Slaughter | $770.15 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Scorched | $306.41 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Forest DDPAT | $301.90 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Crimson Web | $520.14 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Fade | $1130.67 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Safari Mesh | $285.61 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Blue Steel | $586.64 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Case Hardened | $630.00 | Steam Community Market |
-| Danger Zone Case | Weapon Case | 2018-12-06 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Urban Masked | $325.48 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Navaja Knife | $54.59 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Navaja Knife \| Stained | $55.68 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Navaja Knife \| Boreal Forest | $49.74 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Navaja Knife \| Night Stripe | $53.81 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Navaja Knife \| Slaughter | $115.98 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Navaja Knife \| Scorched | $53.18 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Navaja Knife \| Forest DDPAT | $52.00 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Navaja Knife \| Crimson Web | $78.72 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Navaja Knife \| Fade | $133.84 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Navaja Knife \| Safari Mesh | $53.30 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Navaja Knife \| Blue Steel | $68.76 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Navaja Knife \| Case Hardened | $102.24 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Navaja Knife \| Urban Masked | $60.34 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Ursus Knife | $103.99 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Ursus Knife \| Stained | $106.64 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Ursus Knife \| Boreal Forest | $72.41 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Ursus Knife \| Night Stripe | $92.70 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Ursus Knife \| Slaughter | $261.79 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Ursus Knife \| Scorched | $86.26 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Ursus Knife \| Forest DDPAT | $76.04 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Ursus Knife \| Crimson Web | $173.01 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Ursus Knife \| Fade | $266.10 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Ursus Knife \| Safari Mesh | $71.10 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Ursus Knife \| Blue Steel | $118.96 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Ursus Knife \| Case Hardened | $148.85 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Ursus Knife \| Urban Masked | $98.31 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Stiletto Knife | $263.21 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Stiletto Knife \| Stained | $246.26 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Stiletto Knife \| Boreal Forest | $172.82 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Stiletto Knife \| Night Stripe | $197.24 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Stiletto Knife \| Slaughter | $575.14 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Stiletto Knife \| Scorched | $199.56 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Stiletto Knife \| Forest DDPAT | $181.66 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Stiletto Knife \| Crimson Web | $359.13 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Stiletto Knife \| Fade | $585.08 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Stiletto Knife \| Safari Mesh | $183.06 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Stiletto Knife \| Blue Steel | $296.36 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Stiletto Knife \| Case Hardened | $337.95 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Stiletto Knife \| Urban Masked | $216.48 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Talon Knife | $434.61 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Talon Knife \| Stained | $447.52 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Talon Knife \| Boreal Forest | $306.70 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Talon Knife \| Night Stripe | $346.24 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Talon Knife \| Slaughter | $770.15 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Talon Knife \| Scorched | $306.41 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Talon Knife \| Forest DDPAT | $301.90 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Talon Knife \| Crimson Web | $520.14 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Talon Knife \| Fade | $1130.67 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Talon Knife \| Safari Mesh | $285.61 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Talon Knife \| Blue Steel | $586.64 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Talon Knife \| Case Hardened | $630.00 | Steam Community Market |
-| Horizon Case | Weapon Case | 2018-08-02 | $2.13 | Rare Special | 0.26% | ★ Talon Knife \| Urban Masked | $325.48 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Specialist Gloves \| Mogul | $147.24 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Specialist Gloves \| Crimson Web | $185.64 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Specialist Gloves \| Fade | $250.06 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Specialist Gloves \| Buckshot | $63.03 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Hydra Gloves \| Rattler | $41.77 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Hydra Gloves \| Mangrove | $40.03 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Hydra Gloves \| Emerald | $50.38 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Hydra Gloves \| Case Hardened | $80.43 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Moto Gloves \| Transport | $50.89 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Moto Gloves \| POW! | $112.02 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Moto Gloves \| Polygon | $147.60 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Moto Gloves \| Turtle | $84.70 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Hand Wraps \| Overprint | $143.23 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Hand Wraps \| Arboreal | $58.72 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Hand Wraps \| Cobalt Skulls | $286.26 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Hand Wraps \| Duct Tape | $59.86 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Sport Gloves \| Amphibious | $400.09 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Sport Gloves \| Omega | $266.79 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Sport Gloves \| Vice | $590.91 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Sport Gloves \| Bronze Morph | $113.77 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Driver Gloves \| Racing Green | $41.77 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Driver Gloves \| King Snake | $189.06 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Driver Gloves \| Imperial Plaid | $196.98 | Steam Community Market |
-| Clutch Case | Weapon Case | 2018-02-15 | $0.78 | Rare Special | 0.26% | ★ Driver Gloves \| Overtake | $61.65 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Falchion Knife \| Rust Coat | $121.82 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Falchion Knife \| Doppler | $391.35 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Falchion Knife \| Damascus Steel | $122.40 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Falchion Knife \| Marble Fade | $252.80 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Falchion Knife \| Ultraviolet | $108.20 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Falchion Knife \| Tiger Tooth | $192.48 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Shadow Daggers \| Rust Coat | $59.19 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Shadow Daggers \| Doppler | $173.71 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Shadow Daggers \| Damascus Steel | $59.17 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Shadow Daggers \| Marble Fade | $121.89 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Shadow Daggers \| Ultraviolet | $57.32 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Shadow Daggers \| Tiger Tooth | $100.07 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Huntsman Knife \| Rust Coat | $80.51 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Huntsman Knife \| Doppler | $381.99 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Huntsman Knife \| Damascus Steel | $113.00 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Huntsman Knife \| Marble Fade | $257.42 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Huntsman Knife \| Ultraviolet | $78.22 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Huntsman Knife \| Tiger Tooth | $190.28 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Butterfly Knife \| Rust Coat | $790.63 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Butterfly Knife \| Doppler | $1981.15 | Pricempire |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Butterfly Knife \| Damascus Steel | $1072.38 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Butterfly Knife \| Marble Fade | $1800.01 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Butterfly Knife \| Ultraviolet | $865.22 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Butterfly Knife \| Tiger Tooth | $1740.43 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Bowie Knife \| Rust Coat | $99.41 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Bowie Knife \| Doppler | $354.20 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Bowie Knife \| Damascus Steel | $103.27 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Bowie Knife \| Marble Fade | $207.17 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Bowie Knife \| Ultraviolet | $76.42 | Steam Community Market |
-| Spectrum 2 Case | Weapon Case | 2017-09-14 | $4.11 | Rare Special | 0.26% | ★ Bowie Knife \| Tiger Tooth | $170.04 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Specialist Gloves \| Foundation | $1601.12 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Specialist Gloves \| Forest DDPAT | $493.04 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Specialist Gloves \| Crimson Kimono | $1648.79 | CSMarketCap |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Specialist Gloves \| Emerald Web | $1005.03 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Moto Gloves \| BOOM! | $500.85 | CSMarketCap |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Moto Gloves \| Eclipse | $984.73 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Moto Gloves \| Cool Mint | $535.12 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Moto Gloves \| Spearmint | $550.13 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Bronzed | $359.67 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Guerrilla | $315.73 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Charred | $337.97 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Snakebite | $291.37 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Hand Wraps \| Spruce DDPAT | $695.15 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Hand Wraps \| Slaughter | $1076.36 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Hand Wraps \| Badlands | $765.75 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Hand Wraps \| Leather | $1008.79 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Sport Gloves \| Arid | $853.03 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Sport Gloves \| Hedge Maze | $4085.89 | CSMarketCap |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Sport Gloves \| Pandora's Box | $3280.00 | CSMarketCap |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Sport Gloves \| Superconductor | $1500.37 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Driver Gloves \| Convoy | $859.99 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Driver Gloves \| Lunar Weave | $1291.63 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Driver Gloves \| Crimson Weave | $464.09 | Steam Community Market |
-| Operation Hydra Case | Weapon Case | 2017-05-23 | $41.92 | Rare Special | 0.26% | ★ Driver Gloves \| Diamondback | $886.98 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Falchion Knife \| Rust Coat | $121.82 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Falchion Knife \| Doppler | $391.35 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Falchion Knife \| Damascus Steel | $122.40 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Falchion Knife \| Marble Fade | $252.80 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Falchion Knife \| Ultraviolet | $108.20 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Falchion Knife \| Tiger Tooth | $192.48 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Shadow Daggers \| Rust Coat | $59.19 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Shadow Daggers \| Doppler | $173.71 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Shadow Daggers \| Damascus Steel | $59.17 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Shadow Daggers \| Marble Fade | $121.89 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Shadow Daggers \| Ultraviolet | $57.32 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Shadow Daggers \| Tiger Tooth | $100.07 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Huntsman Knife \| Rust Coat | $80.51 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Huntsman Knife \| Doppler | $381.99 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Huntsman Knife \| Damascus Steel | $113.00 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Huntsman Knife \| Marble Fade | $257.42 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Huntsman Knife \| Ultraviolet | $78.22 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Huntsman Knife \| Tiger Tooth | $190.28 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Butterfly Knife \| Rust Coat | $790.63 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Butterfly Knife \| Doppler | $1981.15 | Pricempire |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Butterfly Knife \| Damascus Steel | $1072.38 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Butterfly Knife \| Marble Fade | $1800.01 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Butterfly Knife \| Ultraviolet | $865.22 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Butterfly Knife \| Tiger Tooth | $1740.43 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Bowie Knife \| Rust Coat | $99.41 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Bowie Knife \| Doppler | $354.20 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Bowie Knife \| Damascus Steel | $103.27 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Bowie Knife \| Marble Fade | $207.17 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Bowie Knife \| Ultraviolet | $76.42 | Steam Community Market |
-| Spectrum Case | Weapon Case | 2017-03-15 | $5.12 | Rare Special | 0.26% | ★ Bowie Knife \| Tiger Tooth | $170.04 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Specialist Gloves \| Foundation | $1601.12 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Specialist Gloves \| Forest DDPAT | $493.04 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Specialist Gloves \| Crimson Kimono | $1648.79 | CSMarketCap |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Specialist Gloves \| Emerald Web | $1005.03 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Moto Gloves \| BOOM! | $500.85 | CSMarketCap |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Moto Gloves \| Eclipse | $984.73 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Moto Gloves \| Cool Mint | $535.12 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Moto Gloves \| Spearmint | $550.13 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Bronzed | $359.67 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Guerrilla | $315.73 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Charred | $337.97 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Snakebite | $291.37 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Hand Wraps \| Spruce DDPAT | $695.15 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Hand Wraps \| Slaughter | $1076.36 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Hand Wraps \| Badlands | $765.75 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Hand Wraps \| Leather | $1008.79 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Sport Gloves \| Arid | $853.03 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Sport Gloves \| Hedge Maze | $4085.89 | CSMarketCap |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Sport Gloves \| Pandora's Box | $3280.00 | CSMarketCap |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Sport Gloves \| Superconductor | $1500.37 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Driver Gloves \| Convoy | $859.99 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Driver Gloves \| Lunar Weave | $1291.63 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Driver Gloves \| Crimson Weave | $464.09 | Steam Community Market |
-| Glove Case | Weapon Case | 2016-11-28 | $14.08 | Rare Special | 0.26% | ★ Driver Gloves \| Diamondback | $886.98 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Lore | $663.98 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Gamma Doppler | $1813.99 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Bright Water | $498.03 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Autotronic | $1040.48 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Freehand | $521.11 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Black Laminate | $706.63 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Bayonet \| Lore | $333.45 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Bayonet \| Gamma Doppler | $790.00 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Bayonet \| Bright Water | $188.48 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Bayonet \| Autotronic | $385.78 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Bayonet \| Freehand | $222.61 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Bayonet \| Black Laminate | $219.98 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Flip Knife \| Lore | $232.01 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Flip Knife \| Gamma Doppler | $616.74 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Flip Knife \| Bright Water | $193.04 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Flip Knife \| Autotronic | $249.35 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Flip Knife \| Freehand | $179.06 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Flip Knife \| Black Laminate | $185.02 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Karambit \| Lore | $857.98 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Karambit \| Gamma Doppler | $1753.63 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Karambit \| Bright Water | $689.03 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Karambit \| Autotronic | $1250.31 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Karambit \| Freehand | $826.27 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Karambit \| Black Laminate | $960.67 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Gut Knife \| Lore | $102.10 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Gut Knife \| Gamma Doppler | $219.42 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Gut Knife \| Bright Water | $64.67 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Gut Knife \| Autotronic | $127.63 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Gut Knife \| Freehand | $75.48 | Steam Community Market |
-| Gamma 2 Case | Weapon Case | 2016-08-18 | $4.39 | Rare Special | 0.26% | ★ Gut Knife \| Black Laminate | $70.20 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ M9 Bayonet \| Lore | $663.98 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ M9 Bayonet \| Gamma Doppler | $1813.99 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ M9 Bayonet \| Bright Water | $498.03 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ M9 Bayonet \| Autotronic | $1040.48 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ M9 Bayonet \| Freehand | $521.11 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ M9 Bayonet \| Black Laminate | $706.63 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Bayonet \| Lore | $333.45 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Bayonet \| Gamma Doppler | $790.00 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Bayonet \| Bright Water | $188.48 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Bayonet \| Autotronic | $385.78 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Bayonet \| Freehand | $222.61 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Bayonet \| Black Laminate | $219.98 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Flip Knife \| Lore | $232.01 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Flip Knife \| Gamma Doppler | $616.74 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Flip Knife \| Bright Water | $193.04 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Flip Knife \| Autotronic | $249.35 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Flip Knife \| Freehand | $179.06 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Flip Knife \| Black Laminate | $185.02 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Karambit \| Lore | $857.98 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Karambit \| Gamma Doppler | $1753.63 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Karambit \| Bright Water | $689.03 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Karambit \| Autotronic | $1250.31 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Karambit \| Freehand | $826.27 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Karambit \| Black Laminate | $960.67 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Gut Knife \| Lore | $102.10 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Gut Knife \| Gamma Doppler | $219.42 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Gut Knife \| Bright Water | $64.67 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Gut Knife \| Autotronic | $127.63 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Gut Knife \| Freehand | $75.48 | Steam Community Market |
-| Gamma Case | Weapon Case | 2016-06-15 | $4.43 | Rare Special | 0.26% | ★ Gut Knife \| Black Laminate | $70.20 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ M9 Bayonet \| Rust Coat | $697.64 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ M9 Bayonet \| Doppler | $1366.94 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ M9 Bayonet \| Damascus Steel | $635.54 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ M9 Bayonet \| Marble Fade | $1050.25 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ M9 Bayonet \| Ultraviolet | $544.34 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ M9 Bayonet \| Tiger Tooth | $987.36 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Bayonet \| Rust Coat | $225.60 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Bayonet \| Doppler | $539.25 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Bayonet \| Damascus Steel | $219.46 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Bayonet \| Marble Fade | $490.12 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Bayonet \| Ultraviolet | $187.74 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Bayonet \| Tiger Tooth | $368.20 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Flip Knife \| Rust Coat | $197.51 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Flip Knife \| Doppler | $449.00 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Flip Knife \| Damascus Steel | $182.86 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Flip Knife \| Marble Fade | $343.14 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Flip Knife \| Ultraviolet | $172.87 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Flip Knife \| Tiger Tooth | $290.09 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Karambit \| Rust Coat | $638.39 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Karambit \| Doppler | $1729.56 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Karambit \| Damascus Steel | $940.22 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Karambit \| Marble Fade | $1463.11 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Karambit \| Ultraviolet | $820.20 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Karambit \| Tiger Tooth | $1305.32 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Gut Knife \| Rust Coat | $60.04 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Gut Knife \| Doppler | $160.00 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Gut Knife \| Damascus Steel | $76.15 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Gut Knife \| Marble Fade | $162.40 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Gut Knife \| Ultraviolet | $71.57 | Steam Community Market |
-| Chroma 3 Case | Weapon Case | 2016-04-27 | $4.56 | Rare Special | 0.26% | ★ Gut Knife \| Tiger Tooth | $134.12 | Steam Community Market |
-| Operation Wildfire Case | Weapon Case | 2016-02-17 | $4.06 | Rare Special | 0.26% | ★ Bowie Knife | $115.59 | Steam Community Market |
-| Operation Wildfire Case | Weapon Case | 2016-02-17 | $4.06 | Rare Special | 0.26% | ★ Bowie Knife \| Stained | $99.33 | Steam Community Market |
-| Operation Wildfire Case | Weapon Case | 2016-02-17 | $4.06 | Rare Special | 0.26% | ★ Bowie Knife \| Boreal Forest | $60.99 | Steam Community Market |
-| Operation Wildfire Case | Weapon Case | 2016-02-17 | $4.06 | Rare Special | 0.26% | ★ Bowie Knife \| Night | $80.06 | Steam Community Market |
-| Operation Wildfire Case | Weapon Case | 2016-02-17 | $4.06 | Rare Special | 0.26% | ★ Bowie Knife \| Slaughter | $272.06 | Steam Community Market |
-| Operation Wildfire Case | Weapon Case | 2016-02-17 | $4.06 | Rare Special | 0.26% | ★ Bowie Knife \| Scorched | $69.34 | Steam Community Market |
-| Operation Wildfire Case | Weapon Case | 2016-02-17 | $4.06 | Rare Special | 0.26% | ★ Bowie Knife \| Forest DDPAT | $66.71 | Steam Community Market |
-| Operation Wildfire Case | Weapon Case | 2016-02-17 | $4.06 | Rare Special | 0.26% | ★ Bowie Knife \| Crimson Web | $148.81 | Steam Community Market |
-| Operation Wildfire Case | Weapon Case | 2016-02-17 | $4.06 | Rare Special | 0.26% | ★ Bowie Knife \| Fade | $290.51 | Steam Community Market |
-| Operation Wildfire Case | Weapon Case | 2016-02-17 | $4.06 | Rare Special | 0.26% | ★ Bowie Knife \| Safari Mesh | $56.51 | Steam Community Market |
-| Operation Wildfire Case | Weapon Case | 2016-02-17 | $4.06 | Rare Special | 0.26% | ★ Bowie Knife \| Blue Steel | $145.04 | Steam Community Market |
-| Operation Wildfire Case | Weapon Case | 2016-02-17 | $4.06 | Rare Special | 0.26% | ★ Bowie Knife \| Case Hardened | $199.04 | Steam Community Market |
-| Operation Wildfire Case | Weapon Case | 2016-02-17 | $4.06 | Rare Special | 0.26% | ★ Bowie Knife \| Urban Masked | $79.08 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ M9 Bayonet | $1238.74 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $590.15 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $425.39 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $556.89 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1065.07 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $489.27 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $376.49 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $608.33 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1444.41 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $438.80 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $831.87 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $797.40 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $473.37 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Bayonet | $345.09 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Bayonet \| Stained | $225.44 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $177.06 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Bayonet \| Night | $184.48 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $432.16 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $181.83 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $174.05 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $270.41 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Bayonet \| Fade | $508.04 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $175.26 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $298.18 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $353.85 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $177.90 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Flip Knife | $249.53 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $194.91 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $162.43 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Flip Knife \| Night | $180.74 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $436.12 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $160.92 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $162.66 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $269.13 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $450.11 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $163.46 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $219.41 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $200.14 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $172.29 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Karambit | $1620.39 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Karambit \| Stained | $825.19 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $684.45 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Karambit \| Night | $759.93 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1496.08 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Karambit \| Scorched | $683.91 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $670.16 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $938.61 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $555.14 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $1374.42 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $1118.46 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $635.17 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Gut Knife | $76.42 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $74.40 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $59.81 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Gut Knife \| Night | $67.29 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $149.25 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $60.42 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $58.57 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $97.35 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $179.82 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $56.84 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $96.57 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $125.04 | Steam Community Market |
-| Revolver Case | Weapon Case | 2015-12-08 | $4.00 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $62.62 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ M9 Bayonet \| Rust Coat | $697.64 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ M9 Bayonet \| Doppler | $1366.94 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ M9 Bayonet \| Damascus Steel | $635.54 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ M9 Bayonet \| Marble Fade | $1050.25 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ M9 Bayonet \| Ultraviolet | $544.34 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ M9 Bayonet \| Tiger Tooth | $987.36 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Bayonet \| Rust Coat | $225.60 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Bayonet \| Doppler | $539.25 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Bayonet \| Damascus Steel | $219.46 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Bayonet \| Marble Fade | $490.12 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Bayonet \| Ultraviolet | $187.74 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Bayonet \| Tiger Tooth | $368.20 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Flip Knife \| Rust Coat | $197.51 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Flip Knife \| Doppler | $449.00 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Flip Knife \| Damascus Steel | $182.86 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Flip Knife \| Marble Fade | $343.14 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Flip Knife \| Ultraviolet | $172.87 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Flip Knife \| Tiger Tooth | $290.09 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Karambit \| Rust Coat | $638.39 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Karambit \| Doppler | $1729.56 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Karambit \| Damascus Steel | $940.22 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Karambit \| Marble Fade | $1463.11 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Karambit \| Ultraviolet | $820.20 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Karambit \| Tiger Tooth | $1305.32 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Gut Knife \| Rust Coat | $60.04 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Gut Knife \| Doppler | $160.00 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Gut Knife \| Damascus Steel | $76.15 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Gut Knife \| Marble Fade | $162.40 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Gut Knife \| Ultraviolet | $71.57 | Steam Community Market |
-| Chroma 2 Case | Weapon Case | 2015-09-17 | $5.31 | Rare Special | 0.26% | ★ Gut Knife \| Tiger Tooth | $134.12 | Steam Community Market |
-| Shadow Case | Weapon Case | 2015-09-17 | $2.30 | Rare Special | 0.26% | ★ Shadow Daggers | $89.86 | Steam Community Market |
-| Shadow Case | Weapon Case | 2015-09-17 | $2.30 | Rare Special | 0.26% | ★ Shadow Daggers \| Stained | $69.00 | Steam Community Market |
-| Shadow Case | Weapon Case | 2015-09-17 | $2.30 | Rare Special | 0.26% | ★ Shadow Daggers \| Boreal Forest | $50.49 | Steam Community Market |
-| Shadow Case | Weapon Case | 2015-09-17 | $2.30 | Rare Special | 0.26% | ★ Shadow Daggers \| Night | $57.47 | Steam Community Market |
-| Shadow Case | Weapon Case | 2015-09-17 | $2.30 | Rare Special | 0.26% | ★ Shadow Daggers \| Slaughter | $147.30 | Steam Community Market |
-| Shadow Case | Weapon Case | 2015-09-17 | $2.30 | Rare Special | 0.26% | ★ Shadow Daggers \| Scorched | $58.19 | Steam Community Market |
-| Shadow Case | Weapon Case | 2015-09-17 | $2.30 | Rare Special | 0.26% | ★ Shadow Daggers \| Forest DDPAT | $50.52 | Steam Community Market |
-| Shadow Case | Weapon Case | 2015-09-17 | $2.30 | Rare Special | 0.26% | ★ Shadow Daggers \| Crimson Web | $85.49 | Steam Community Market |
-| Shadow Case | Weapon Case | 2015-09-17 | $2.30 | Rare Special | 0.26% | ★ Shadow Daggers \| Fade | $209.05 | Steam Community Market |
-| Shadow Case | Weapon Case | 2015-09-17 | $2.30 | Rare Special | 0.26% | ★ Shadow Daggers \| Safari Mesh | $50.33 | Steam Community Market |
-| Shadow Case | Weapon Case | 2015-09-17 | $2.30 | Rare Special | 0.26% | ★ Shadow Daggers \| Blue Steel | $81.32 | Steam Community Market |
-| Shadow Case | Weapon Case | 2015-09-17 | $2.30 | Rare Special | 0.26% | ★ Shadow Daggers \| Case Hardened | $115.04 | Steam Community Market |
-| Shadow Case | Weapon Case | 2015-09-17 | $2.30 | Rare Special | 0.26% | ★ Shadow Daggers \| Urban Masked | $55.68 | Steam Community Market |
-| Falchion Case | Weapon Case | 2015-05-26 | $2.23 | Rare Special | 0.26% | ★ Falchion Knife | $155.26 | Steam Community Market |
-| Falchion Case | Weapon Case | 2015-05-26 | $2.23 | Rare Special | 0.26% | ★ Falchion Knife \| Stained | $106.42 | Steam Community Market |
-| Falchion Case | Weapon Case | 2015-05-26 | $2.23 | Rare Special | 0.26% | ★ Falchion Knife \| Boreal Forest | $83.44 | Steam Community Market |
-| Falchion Case | Weapon Case | 2015-05-26 | $2.23 | Rare Special | 0.26% | ★ Falchion Knife \| Night | $90.79 | Steam Community Market |
-| Falchion Case | Weapon Case | 2015-05-26 | $2.23 | Rare Special | 0.26% | ★ Falchion Knife \| Slaughter | $268.06 | Steam Community Market |
-| Falchion Case | Weapon Case | 2015-05-26 | $2.23 | Rare Special | 0.26% | ★ Falchion Knife \| Scorched | $80.79 | Steam Community Market |
-| Falchion Case | Weapon Case | 2015-05-26 | $2.23 | Rare Special | 0.26% | ★ Falchion Knife \| Forest DDPAT | $82.02 | Steam Community Market |
-| Falchion Case | Weapon Case | 2015-05-26 | $2.23 | Rare Special | 0.26% | ★ Falchion Knife \| Crimson Web | $146.32 | Steam Community Market |
-| Falchion Case | Weapon Case | 2015-05-26 | $2.23 | Rare Special | 0.26% | ★ Falchion Knife \| Fade | $286.19 | Steam Community Market |
-| Falchion Case | Weapon Case | 2015-05-26 | $2.23 | Rare Special | 0.26% | ★ Falchion Knife \| Safari Mesh | $78.03 | Steam Community Market |
-| Falchion Case | Weapon Case | 2015-05-26 | $2.23 | Rare Special | 0.26% | ★ Falchion Knife \| Blue Steel | $162.78 | Steam Community Market |
-| Falchion Case | Weapon Case | 2015-05-26 | $2.23 | Rare Special | 0.26% | ★ Falchion Knife \| Case Hardened | $242.40 | Steam Community Market |
-| Falchion Case | Weapon Case | 2015-05-26 | $2.23 | Rare Special | 0.26% | ★ Falchion Knife \| Urban Masked | $95.03 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Rust Coat | $697.64 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Doppler | $1366.94 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Damascus Steel | $635.54 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Marble Fade | $1050.25 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Ultraviolet | $544.34 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Tiger Tooth | $987.36 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Bayonet \| Rust Coat | $225.60 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Bayonet \| Doppler | $539.25 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Bayonet \| Damascus Steel | $219.46 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Bayonet \| Marble Fade | $490.12 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Bayonet \| Ultraviolet | $187.74 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Bayonet \| Tiger Tooth | $368.20 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Flip Knife \| Rust Coat | $197.51 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Flip Knife \| Doppler | $449.00 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Flip Knife \| Damascus Steel | $182.86 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Flip Knife \| Marble Fade | $343.14 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Flip Knife \| Ultraviolet | $172.87 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Flip Knife \| Tiger Tooth | $290.09 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Karambit \| Rust Coat | $638.39 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Karambit \| Doppler | $1729.56 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Karambit \| Damascus Steel | $940.22 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Karambit \| Marble Fade | $1463.11 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Karambit \| Ultraviolet | $820.20 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Karambit \| Tiger Tooth | $1305.32 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Gut Knife \| Rust Coat | $60.04 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Gut Knife \| Doppler | $160.00 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Gut Knife \| Damascus Steel | $76.15 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Gut Knife \| Marble Fade | $162.40 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Gut Knife \| Ultraviolet | $71.57 | Steam Community Market |
-| Chroma Case | Weapon Case | 2015-02-09 | $6.59 | Rare Special | 0.26% | ★ Gut Knife \| Tiger Tooth | $134.12 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ M9 Bayonet | $1238.74 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $590.15 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $425.39 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $556.89 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1065.07 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $489.27 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $376.49 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $608.33 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1444.41 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $438.80 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $831.87 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $797.40 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $473.37 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Bayonet | $345.09 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Bayonet \| Stained | $225.44 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $177.06 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Bayonet \| Night | $184.48 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $432.16 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $181.83 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $174.05 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $270.41 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Bayonet \| Fade | $508.04 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $175.26 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $298.18 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $353.85 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $177.90 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Flip Knife | $249.53 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $194.91 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $162.43 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Flip Knife \| Night | $180.74 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $436.12 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $160.92 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $162.66 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $269.13 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $450.11 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $163.46 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $219.41 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $200.14 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $172.29 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Karambit | $1620.39 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Karambit \| Stained | $825.19 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $684.45 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Karambit \| Night | $759.93 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1496.08 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Karambit \| Scorched | $683.91 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $670.16 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $938.61 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $555.14 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $1374.42 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $1118.46 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $635.17 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Gut Knife | $76.42 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $74.40 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $59.81 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Gut Knife \| Night | $67.29 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $149.25 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $60.42 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $58.57 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $97.35 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $179.82 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $56.84 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $96.57 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $125.04 | Steam Community Market |
-| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $17.76 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $62.62 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ M9 Bayonet | $1238.74 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $590.15 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $425.39 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $556.89 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1065.07 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $489.27 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $376.49 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $608.33 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1444.41 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $438.80 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $831.87 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $797.40 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $473.37 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Bayonet | $345.09 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Bayonet \| Stained | $225.44 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $177.06 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Bayonet \| Night | $184.48 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $432.16 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $181.83 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $174.05 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $270.41 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Bayonet \| Fade | $508.04 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $175.26 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $298.18 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $353.85 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $177.90 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Flip Knife | $249.53 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $194.91 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $162.43 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Flip Knife \| Night | $180.74 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $436.12 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $160.92 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $162.66 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $269.13 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $450.11 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $163.46 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $219.41 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $200.14 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $172.29 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Karambit | $1620.39 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Karambit \| Stained | $825.19 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $684.45 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Karambit \| Night | $759.93 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1496.08 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Karambit \| Scorched | $683.91 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $670.16 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $938.61 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $555.14 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $1374.42 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $1118.46 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $635.17 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Gut Knife | $76.42 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $74.40 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $59.81 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Gut Knife \| Night | $67.29 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $149.25 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $60.42 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $58.57 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $97.35 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $179.82 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $56.84 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $96.57 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $125.04 | Steam Community Market |
-| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $13.91 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $62.62 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ M9 Bayonet | $1238.74 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $590.15 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $425.39 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $556.89 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1065.07 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $489.27 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $376.49 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $608.33 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1444.41 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $438.80 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $831.87 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $797.40 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $473.37 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Bayonet | $345.09 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Bayonet \| Stained | $225.44 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $177.06 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Bayonet \| Night | $184.48 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $432.16 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $181.83 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $174.05 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $270.41 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Bayonet \| Fade | $508.04 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $175.26 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $298.18 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $353.85 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $177.90 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Flip Knife | $249.53 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $194.91 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $162.43 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Flip Knife \| Night | $180.74 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $436.12 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $160.92 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $162.66 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $269.13 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $450.11 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $163.46 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $219.41 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $200.14 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $172.29 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Karambit | $1620.39 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Karambit \| Stained | $825.19 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $684.45 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Karambit \| Night | $759.93 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1496.08 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Karambit \| Scorched | $683.91 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $670.16 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $938.61 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $555.14 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $1374.42 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $1118.46 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $635.17 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Gut Knife | $76.42 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $74.40 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $59.81 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Gut Knife \| Night | $67.29 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $149.25 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $60.42 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $58.57 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $97.35 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $179.82 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $56.84 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $96.57 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $125.04 | Steam Community Market |
-| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $6.74 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $62.62 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ M9 Bayonet | $1238.74 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $590.15 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $425.39 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $556.89 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1065.07 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $489.27 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $376.49 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $608.33 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1444.41 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $438.80 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $831.87 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $797.40 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $473.37 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Bayonet | $345.09 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Bayonet \| Stained | $225.44 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $177.06 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Bayonet \| Night | $184.48 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $432.16 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $181.83 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $174.05 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $270.41 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Bayonet \| Fade | $508.04 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $175.26 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $298.18 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $353.85 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $177.90 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Flip Knife | $249.53 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $194.91 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $162.43 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Flip Knife \| Night | $180.74 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $436.12 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $160.92 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $162.66 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $269.13 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $450.11 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $163.46 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $219.41 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $200.14 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $172.29 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Karambit | $1620.39 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Karambit \| Stained | $825.19 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $684.45 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Karambit \| Night | $759.93 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1496.08 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Karambit \| Scorched | $683.91 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $670.16 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $938.61 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $555.14 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $1374.42 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $1118.46 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $635.17 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Gut Knife | $76.42 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $74.40 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $59.81 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Gut Knife \| Night | $67.29 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $149.25 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $60.42 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $58.57 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $97.35 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $179.82 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $56.84 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $96.57 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $125.04 | Steam Community Market |
-| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $17.36 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $62.62 | Steam Community Market |
-| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $11.16 | Rare Special | 0.26% | ★ Butterfly Knife | $1559.29 | Steam Community Market |
-| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $11.16 | Rare Special | 0.26% | ★ Butterfly Knife \| Stained | $917.25 | Steam Community Market |
-| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $11.16 | Rare Special | 0.26% | ★ Butterfly Knife \| Boreal Forest | $643.58 | Steam Community Market |
-| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $11.16 | Rare Special | 0.26% | ★ Butterfly Knife \| Night | $741.92 | Steam Community Market |
-| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $11.16 | Rare Special | 0.26% | ★ Butterfly Knife \| Slaughter | $1800.00 | Steam Community Market |
-| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $11.16 | Rare Special | 0.26% | ★ Butterfly Knife \| Scorched | $661.33 | Steam Community Market |
-| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $11.16 | Rare Special | 0.26% | ★ Butterfly Knife \| Forest DDPAT | $680.16 | Steam Community Market |
-| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $11.16 | Rare Special | 0.26% | ★ Butterfly Knife \| Crimson Web | $1084.82 | Steam Community Market |
-| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $11.16 | Rare Special | 0.26% | ★ Butterfly Knife \| Fade | $2168.00 | CS2.io |
-| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $11.16 | Rare Special | 0.26% | ★ Butterfly Knife \| Safari Mesh | $633.78 | Steam Community Market |
-| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $11.16 | Rare Special | 0.26% | ★ Butterfly Knife \| Blue Steel | $1236.54 | Steam Community Market |
-| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $11.16 | Rare Special | 0.26% | ★ Butterfly Knife \| Case Hardened | $1041.42 | Steam Community Market |
-| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $11.16 | Rare Special | 0.26% | ★ Butterfly Knife \| Urban Masked | $741.18 | Steam Community Market |
-| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $10.88 | Rare Special | 0.26% | ★ Huntsman Knife | $179.15 | Steam Community Market |
-| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $10.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Stained | $127.93 | Steam Community Market |
-| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $10.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Boreal Forest | $73.08 | Steam Community Market |
-| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $10.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Night | $84.82 | Steam Community Market |
-| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $10.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Slaughter | $324.33 | Steam Community Market |
-| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $10.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Scorched | $75.41 | Steam Community Market |
-| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $10.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Forest DDPAT | $71.12 | Steam Community Market |
-| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $10.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Crimson Web | $146.26 | Steam Community Market |
-| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $10.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Fade | $319.38 | Steam Community Market |
-| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $10.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Safari Mesh | $71.25 | Steam Community Market |
-| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $10.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Blue Steel | $188.43 | Steam Community Market |
-| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $10.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Case Hardened | $215.58 | Steam Community Market |
-| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $10.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Urban Masked | $75.28 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ M9 Bayonet | $1238.74 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $590.15 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $425.39 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $556.89 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1065.07 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $489.27 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $376.49 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $608.33 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1444.41 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $438.80 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $831.87 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $797.40 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $473.37 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Bayonet | $345.09 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Bayonet \| Stained | $225.44 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $177.06 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Bayonet \| Night | $184.48 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $432.16 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $181.83 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $174.05 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $270.41 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Bayonet \| Fade | $508.04 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $175.26 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $298.18 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $353.85 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $177.90 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Flip Knife | $249.53 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $194.91 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $162.43 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Flip Knife \| Night | $180.74 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $436.12 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $160.92 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $162.66 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $269.13 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $450.11 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $163.46 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $219.41 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $200.14 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $172.29 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Karambit | $1620.39 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Karambit \| Stained | $825.19 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $684.45 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Karambit \| Night | $759.93 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1496.08 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Karambit \| Scorched | $683.91 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $670.16 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $938.61 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $555.14 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $1374.42 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $1118.46 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $635.17 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Gut Knife | $76.42 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $74.40 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $59.81 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Gut Knife \| Night | $67.29 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $149.25 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $60.42 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $58.57 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $97.35 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $179.82 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $56.84 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $96.57 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $125.04 | Steam Community Market |
-| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.85 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $62.62 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ M9 Bayonet | $1238.74 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $590.15 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $425.39 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $556.89 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1065.07 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $489.27 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $376.49 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $608.33 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1444.41 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $438.80 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $831.87 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $797.40 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $473.37 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Bayonet | $345.09 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Bayonet \| Stained | $225.44 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $177.06 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Bayonet \| Night | $184.48 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $432.16 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $181.83 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $174.05 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $270.41 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Bayonet \| Fade | $508.04 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $175.26 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $298.18 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $353.85 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $177.90 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Flip Knife | $249.53 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $194.91 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $162.43 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Flip Knife \| Night | $180.74 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $436.12 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $160.92 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $162.66 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $269.13 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $450.11 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $163.46 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $219.41 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $200.14 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $172.29 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Karambit | $1620.39 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Karambit \| Stained | $825.19 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $684.45 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Karambit \| Night | $759.93 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1496.08 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Karambit \| Scorched | $683.91 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $670.16 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $938.61 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $555.14 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $1374.42 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $1118.46 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $635.17 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Gut Knife | $76.42 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $74.40 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $59.81 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Gut Knife \| Night | $67.29 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $149.25 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $60.42 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $58.57 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $97.35 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $179.82 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $56.84 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $96.57 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $125.04 | Steam Community Market |
-| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $18.06 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $62.62 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ M9 Bayonet | $1238.74 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $590.15 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $425.39 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $556.89 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1065.07 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $489.27 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $376.49 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $608.33 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1444.41 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $438.80 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $831.87 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $797.40 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $473.37 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Bayonet | $345.09 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Bayonet \| Stained | $225.44 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $177.06 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Bayonet \| Night | $184.48 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $432.16 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $181.83 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $174.05 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $270.41 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Bayonet \| Fade | $508.04 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $175.26 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $298.18 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $353.85 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $177.90 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Flip Knife | $249.53 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $194.91 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $162.43 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Flip Knife \| Night | $180.74 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $436.12 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $160.92 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $162.66 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $269.13 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $450.11 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $163.46 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $219.41 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $200.14 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $172.29 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Karambit | $1620.39 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Karambit \| Stained | $825.19 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $684.45 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Karambit \| Night | $759.93 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1496.08 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Karambit \| Scorched | $683.91 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $670.16 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $938.61 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $555.14 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $1374.42 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $1118.46 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $635.17 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Gut Knife | $76.42 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $74.40 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $59.81 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Gut Knife \| Night | $67.29 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $149.25 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $60.42 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $58.57 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $97.35 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $179.82 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $56.84 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $96.57 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $125.04 | Steam Community Market |
-| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $28.29 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $62.62 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ M9 Bayonet | $1238.74 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $590.15 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $425.39 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $556.89 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1065.07 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $489.27 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $376.49 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $608.33 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1444.41 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $438.80 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $831.87 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $797.40 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $473.37 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Bayonet | $345.09 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Bayonet \| Stained | $225.44 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $177.06 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Bayonet \| Night | $184.48 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $432.16 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $181.83 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $174.05 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $270.41 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Bayonet \| Fade | $508.04 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $175.26 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $298.18 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $353.85 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $177.90 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Flip Knife | $249.53 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $194.91 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $162.43 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Flip Knife \| Night | $180.74 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $436.12 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $160.92 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $162.66 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $269.13 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $450.11 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $163.46 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $219.41 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $200.14 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $172.29 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Karambit | $1620.39 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Karambit \| Stained | $825.19 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $684.45 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Karambit \| Night | $759.93 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1496.08 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Karambit \| Scorched | $683.91 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $670.16 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $938.61 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $555.14 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $1374.42 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $1118.46 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $635.17 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Gut Knife | $76.42 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $74.40 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $59.81 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Gut Knife \| Night | $67.29 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $149.25 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $60.42 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $58.57 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $97.35 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $179.82 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $56.84 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $96.57 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $125.04 | Steam Community Market |
-| eSports 2013 Case | Weapon Case | 2013-10-09 | $65.59 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $62.62 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ M9 Bayonet | $1238.74 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $590.15 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $425.39 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $556.89 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1065.07 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $489.27 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $376.49 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $608.33 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1444.41 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $438.80 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $831.87 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $797.40 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $473.37 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Bayonet | $345.09 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Bayonet \| Stained | $225.44 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $177.06 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Bayonet \| Night | $184.48 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $432.16 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $181.83 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $174.05 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $270.41 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Bayonet \| Fade | $508.04 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $175.26 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $298.18 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $353.85 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $177.90 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Flip Knife | $249.53 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $194.91 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $162.43 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Flip Knife \| Night | $180.74 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $436.12 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $160.92 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $162.66 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $269.13 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $450.11 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $163.46 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $219.41 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $200.14 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $172.29 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Karambit | $1620.39 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Karambit \| Stained | $825.19 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $684.45 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Karambit \| Night | $759.93 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1496.08 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Karambit \| Scorched | $683.91 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $670.16 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $938.61 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $555.14 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $1374.42 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $1118.46 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $635.17 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Gut Knife | $76.42 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $74.40 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $59.81 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Gut Knife \| Night | $67.29 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $149.25 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $60.42 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $58.57 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $97.35 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $179.82 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $56.84 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $96.57 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $125.04 | Steam Community Market |
-| Operation Bravo Case | Weapon Case | 2013-09-19 | $80.00 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $62.62 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ M9 Bayonet | $1238.74 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $590.15 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $425.39 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $556.89 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1065.07 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $489.27 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $376.49 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $608.33 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1444.41 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $438.80 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $831.87 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $797.40 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $473.37 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Bayonet | $345.09 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Bayonet \| Stained | $225.44 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $177.06 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Bayonet \| Night | $184.48 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $432.16 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $181.83 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $174.05 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $270.41 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Bayonet \| Fade | $508.04 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $175.26 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $298.18 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $353.85 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $177.90 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Flip Knife | $249.53 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $194.91 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $162.43 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Flip Knife \| Night | $180.74 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $436.12 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $160.92 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $162.66 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $269.13 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $450.11 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $163.46 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $219.41 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $200.14 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $172.29 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Karambit | $1620.39 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Karambit \| Stained | $825.19 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $684.45 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Karambit \| Night | $759.93 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1496.08 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Karambit \| Scorched | $683.91 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $670.16 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $938.61 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $555.14 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $1374.42 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $1118.46 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $635.17 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Gut Knife | $76.42 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $74.40 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $59.81 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Gut Knife \| Night | $67.29 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $149.25 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $60.42 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $58.57 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $97.35 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $179.82 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $56.84 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $96.57 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $125.04 | Steam Community Market |
-| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $154.99 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $62.62 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Brocade Crane | $203.36 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Brocade Flowers | $175.62 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Dragon Fists | $107.03 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Garden | $206.50 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Hand Sweaters | $133.41 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Plum Quill | $118.91 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Seigaiha | $93.39 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Wave Chaser | $203.36 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Specialist Gloves \| Lime Polycam | $305.60 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Specialist Gloves \| Cloud Chaser | $494.13 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Specialist Gloves \| Blackbook | $320.55 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Specialist Gloves \| Chocolate Chesterfield | $96.04 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Specialist Gloves \| Pillow Punchers | $600.00 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Specialist Gloves \| Sunburst | $190.78 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Specialist Gloves \| Big Swell | $205.52 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Sport Gloves \| Violet Beadwork | $264.61 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Sport Gloves \| Frosty | $176.60 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Sport Gloves \| Blaze | $138.32 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Sport Gloves \| Creme Pinstripe | $96.00 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Sport Gloves \| Red Racer | $153.43 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Sport Gloves \| Ultra Violent | $1059.58 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Sport Gloves \| Occult | $524.59 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Survival Knife | $54.85 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Survival Knife \| Rust Coat | $51.53 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Survival Knife \| Doppler | $191.72 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Survival Knife \| Damascus Steel | $61.01 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Survival Knife \| Marble Fade | $137.31 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Survival Knife \| Ultraviolet | $64.09 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Survival Knife \| Tiger Tooth | $112.06 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Nomad Knife | $126.01 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Nomad Knife \| Rust Coat | $104.77 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Nomad Knife \| Doppler | $391.04 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Nomad Knife \| Damascus Steel | $132.94 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Nomad Knife \| Marble Fade | $264.50 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Nomad Knife \| Ultraviolet | $120.20 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Nomad Knife \| Tiger Tooth | $213.00 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Paracord Knife | $56.41 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Paracord Knife \| Rust Coat | $55.75 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Paracord Knife \| Doppler | $221.55 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Paracord Knife \| Damascus Steel | $60.44 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Paracord Knife \| Marble Fade | $152.92 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Paracord Knife \| Ultraviolet | $68.44 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Paracord Knife \| Tiger Tooth | $115.64 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Skeleton Knife | $241.69 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Skeleton Knife \| Rust Coat | $145.53 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Skeleton Knife \| Doppler | $620.00 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Skeleton Knife \| Damascus Steel | $214.06 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Skeleton Knife \| Marble Fade | $390.38 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Skeleton Knife \| Ultraviolet | $187.50 | Steam Community Market |
+| Fever Case | Weapon Case | 2025-03-31 | $0.72 | Rare Special | 0.26% | ★ Skeleton Knife \| Tiger Tooth | $331.22 | Steam Community Market |
+| Gallery Case | Weapon Case | 2024-10-02 | $0.66 | Rare Special | 0.26% | ★ Kukri Knife | $90.00 | Steam Community Market |
+| Gallery Case | Weapon Case | 2024-10-02 | $0.66 | Rare Special | 0.26% | ★ Kukri Knife \| Fade | $172.50 | Steam Community Market |
+| Gallery Case | Weapon Case | 2024-10-02 | $0.66 | Rare Special | 0.26% | ★ Kukri Knife \| Slaughter | $129.38 | Steam Community Market |
+| Gallery Case | Weapon Case | 2024-10-02 | $0.66 | Rare Special | 0.26% | ★ Kukri Knife \| Blue Steel | $77.77 | Steam Community Market |
+| Gallery Case | Weapon Case | 2024-10-02 | $0.66 | Rare Special | 0.26% | ★ Kukri Knife \| Stained | $67.00 | Steam Community Market |
+| Gallery Case | Weapon Case | 2024-10-02 | $0.66 | Rare Special | 0.26% | ★ Kukri Knife \| Case Hardened | $101.68 | Steam Community Market |
+| Gallery Case | Weapon Case | 2024-10-02 | $0.66 | Rare Special | 0.26% | ★ Kukri Knife \| Forest DDPAT | $42.64 | Steam Community Market |
+| Gallery Case | Weapon Case | 2024-10-02 | $0.66 | Rare Special | 0.26% | ★ Kukri Knife \| Boreal Forest | $45.97 | Steam Community Market |
+| Gallery Case | Weapon Case | 2024-10-02 | $0.66 | Rare Special | 0.26% | ★ Kukri Knife \| Crimson Web | $90.00 | Steam Community Market |
+| Gallery Case | Weapon Case | 2024-10-02 | $0.66 | Rare Special | 0.26% | ★ Kukri Knife \| Scorched | $47.21 | Steam Community Market |
+| Gallery Case | Weapon Case | 2024-10-02 | $0.66 | Rare Special | 0.26% | ★ Kukri Knife \| Safari Mesh | $41.52 | Steam Community Market |
+| Gallery Case | Weapon Case | 2024-10-02 | $0.66 | Rare Special | 0.26% | ★ Kukri Knife \| Night Stripe | $51.13 | Steam Community Market |
+| Gallery Case | Weapon Case | 2024-10-02 | $0.66 | Rare Special | 0.26% | ★ Kukri Knife \| Urban Masked | $48.12 | Steam Community Market |
+| Kilowatt Case | Weapon Case | 2024-02-06 | $0.12 | Rare Special | 0.26% | ★ Kukri Knife | $90.00 | Steam Community Market |
+| Kilowatt Case | Weapon Case | 2024-02-06 | $0.12 | Rare Special | 0.26% | ★ Kukri Knife \| Stained | $67.00 | Steam Community Market |
+| Kilowatt Case | Weapon Case | 2024-02-06 | $0.12 | Rare Special | 0.26% | ★ Kukri Knife \| Boreal Forest | $45.97 | Steam Community Market |
+| Kilowatt Case | Weapon Case | 2024-02-06 | $0.12 | Rare Special | 0.26% | ★ Kukri Knife \| Night Stripe | $51.13 | Steam Community Market |
+| Kilowatt Case | Weapon Case | 2024-02-06 | $0.12 | Rare Special | 0.26% | ★ Kukri Knife \| Slaughter | $129.38 | Steam Community Market |
+| Kilowatt Case | Weapon Case | 2024-02-06 | $0.12 | Rare Special | 0.26% | ★ Kukri Knife \| Scorched | $47.21 | Steam Community Market |
+| Kilowatt Case | Weapon Case | 2024-02-06 | $0.12 | Rare Special | 0.26% | ★ Kukri Knife \| Forest DDPAT | $42.64 | Steam Community Market |
+| Kilowatt Case | Weapon Case | 2024-02-06 | $0.12 | Rare Special | 0.26% | ★ Kukri Knife \| Crimson Web | $90.00 | Steam Community Market |
+| Kilowatt Case | Weapon Case | 2024-02-06 | $0.12 | Rare Special | 0.26% | ★ Kukri Knife \| Fade | $172.50 | Steam Community Market |
+| Kilowatt Case | Weapon Case | 2024-02-06 | $0.12 | Rare Special | 0.26% | ★ Kukri Knife \| Safari Mesh | $41.52 | Steam Community Market |
+| Kilowatt Case | Weapon Case | 2024-02-06 | $0.12 | Rare Special | 0.26% | ★ Kukri Knife \| Blue Steel | $77.77 | Steam Community Market |
+| Kilowatt Case | Weapon Case | 2024-02-06 | $0.12 | Rare Special | 0.26% | ★ Kukri Knife \| Case Hardened | $101.68 | Steam Community Market |
+| Kilowatt Case | Weapon Case | 2024-02-06 | $0.12 | Rare Special | 0.26% | ★ Kukri Knife \| Urban Masked | $48.12 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Specialist Gloves \| Mogul | $99.56 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Specialist Gloves \| Crimson Web | $137.82 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Specialist Gloves \| Fade | $197.57 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Specialist Gloves \| Buckshot | $49.85 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Hydra Gloves \| Rattler | $34.50 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Hydra Gloves \| Mangrove | $33.63 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Hydra Gloves \| Emerald | $39.90 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Hydra Gloves \| Case Hardened | $64.23 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Moto Gloves \| Transport | $36.66 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Moto Gloves \| POW! | $71.55 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Moto Gloves \| Polygon | $108.44 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Moto Gloves \| Turtle | $69.85 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Hand Wraps \| Overprint | $97.00 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Hand Wraps \| Arboreal | $40.25 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Hand Wraps \| Cobalt Skulls | $217.44 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Hand Wraps \| Duct Tape | $50.06 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Sport Gloves \| Amphibious | $302.84 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Sport Gloves \| Omega | $211.23 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Sport Gloves \| Vice | $460.00 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Sport Gloves \| Bronze Morph | $84.83 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Driver Gloves \| Racing Green | $33.13 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Driver Gloves \| King Snake | $149.30 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Driver Gloves \| Imperial Plaid | $156.26 | Steam Community Market |
+| Revolution Case | Weapon Case | 2023-02-09 | $0.17 | Rare Special | 0.26% | ★ Driver Gloves \| Overtake | $49.24 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Specialist Gloves \| Field Agent | $117.07 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Specialist Gloves \| Marble Fade | $144.49 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Specialist Gloves \| Tiger Strike | $150.00 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Specialist Gloves \| Lt. Commander | $89.87 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Moto Gloves \| Smoke Out | $123.08 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Moto Gloves \| 3rd Commando Company | $43.16 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Moto Gloves \| Finish Line | $74.98 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Moto Gloves \| Blood Pressure | $127.14 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Unhinged | $55.49 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Jade | $78.82 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Needle Point | $50.00 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Yellow-banded | $47.81 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Hand Wraps \| Desert Shamagh | $39.90 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Hand Wraps \| Constrictor | $48.00 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Hand Wraps \| CAUTION! | $134.15 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Hand Wraps \| Giraffe | $48.89 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Sport Gloves \| Nocts | $614.99 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Sport Gloves \| Big Game | $133.78 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Sport Gloves \| Slingshot | $364.28 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Sport Gloves \| Scarlet Shamagh | $193.70 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Driver Gloves \| Rezan the Red | $69.43 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Driver Gloves \| Queen Jaguar | $57.61 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Driver Gloves \| Black Tie | $130.00 | Steam Community Market |
+| Recoil Case | Weapon Case | 2022-07-01 | $0.26 | Rare Special | 0.26% | ★ Driver Gloves \| Snow Leopard | $288.99 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Falchion Knife \| Lore | $95.00 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Falchion Knife \| Gamma Doppler | $225.00 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Falchion Knife \| Bright Water | $73.09 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Falchion Knife \| Autotronic | $95.51 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Falchion Knife \| Freehand | $80.68 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Falchion Knife \| Black Laminate | $69.72 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Shadow Daggers \| Lore | $55.86 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Shadow Daggers \| Gamma Doppler | $108.35 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Shadow Daggers \| Bright Water | $39.94 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Shadow Daggers \| Autotronic | $53.94 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Shadow Daggers \| Freehand | $51.56 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Shadow Daggers \| Black Laminate | $39.95 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Huntsman Knife \| Lore | $97.59 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Bowie Knife \| Gamma Doppler | $195.50 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Bowie Knife \| Lore | $87.44 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Bowie Knife \| Autotronic | $85.64 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Bowie Knife \| Black Laminate | $55.98 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Bowie Knife \| Freehand | $71.26 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Bowie Knife \| Bright Water | $53.52 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Butterfly Knife \| Gamma Doppler | $1708.35 | CS2.io |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Butterfly Knife \| Lore | $684.43 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Butterfly Knife \| Autotronic | $790.00 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Butterfly Knife \| Black Laminate | $641.10 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Butterfly Knife \| Freehand | $644.36 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Butterfly Knife \| Bright Water | $552.00 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Huntsman Knife \| Gamma Doppler | $220.00 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Huntsman Knife \| Autotronic | $101.56 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Huntsman Knife \| Black Laminate | $67.09 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Huntsman Knife \| Freehand | $67.80 | Steam Community Market |
+| Dreams & Nightmares Case | Weapon Case | 2022-01-20 | $0.97 | Rare Special | 0.26% | ★ Huntsman Knife \| Bright Water | $59.01 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Falchion Knife \| Lore | $95.00 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Falchion Knife \| Gamma Doppler | $225.00 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Falchion Knife \| Bright Water | $73.09 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Falchion Knife \| Autotronic | $95.51 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Falchion Knife \| Freehand | $80.68 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Falchion Knife \| Black Laminate | $69.72 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Shadow Daggers \| Lore | $55.86 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Shadow Daggers \| Gamma Doppler | $108.35 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Shadow Daggers \| Bright Water | $39.94 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Shadow Daggers \| Autotronic | $53.94 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Shadow Daggers \| Freehand | $51.56 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Shadow Daggers \| Black Laminate | $39.95 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Lore | $97.59 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Bowie Knife \| Gamma Doppler | $195.50 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Bowie Knife \| Lore | $87.44 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Bowie Knife \| Autotronic | $85.64 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Bowie Knife \| Black Laminate | $55.98 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Bowie Knife \| Freehand | $71.26 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Bowie Knife \| Bright Water | $53.52 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Butterfly Knife \| Gamma Doppler | $1708.35 | CS2.io |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Butterfly Knife \| Lore | $684.43 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Butterfly Knife \| Autotronic | $790.00 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Butterfly Knife \| Black Laminate | $641.10 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Butterfly Knife \| Freehand | $644.36 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Butterfly Knife \| Bright Water | $552.00 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Gamma Doppler | $220.00 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Autotronic | $101.56 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Black Laminate | $67.09 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Freehand | $67.80 | Steam Community Market |
+| Operation Riptide Case | Weapon Case | 2021-09-21 | $8.88 | Rare Special | 0.26% | ★ Huntsman Knife \| Bright Water | $59.01 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Specialist Gloves \| Field Agent | $117.07 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Specialist Gloves \| Marble Fade | $144.49 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Specialist Gloves \| Tiger Strike | $150.00 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Specialist Gloves \| Lt. Commander | $89.87 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Moto Gloves \| Smoke Out | $123.08 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Moto Gloves \| 3rd Commando Company | $43.16 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Moto Gloves \| Finish Line | $74.98 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Moto Gloves \| Blood Pressure | $127.14 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Unhinged | $55.49 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Jade | $78.82 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Needle Point | $50.00 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Yellow-banded | $47.81 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Hand Wraps \| Desert Shamagh | $39.90 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Hand Wraps \| Constrictor | $48.00 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Hand Wraps \| CAUTION! | $134.15 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Hand Wraps \| Giraffe | $48.89 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Sport Gloves \| Nocts | $614.99 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Sport Gloves \| Big Game | $133.78 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Sport Gloves \| Slingshot | $364.28 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Sport Gloves \| Scarlet Shamagh | $193.70 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Driver Gloves \| Rezan the Red | $69.43 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Driver Gloves \| Queen Jaguar | $57.61 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Driver Gloves \| Black Tie | $130.00 | Steam Community Market |
+| Snakebite Case | Weapon Case | 2021-05-03 | $0.38 | Rare Special | 0.26% | ★ Driver Gloves \| Snow Leopard | $288.99 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Specialist Gloves \| Field Agent | $117.07 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Specialist Gloves \| Marble Fade | $144.49 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Specialist Gloves \| Tiger Strike | $150.00 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Specialist Gloves \| Lt. Commander | $89.87 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Moto Gloves \| Smoke Out | $123.08 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Moto Gloves \| 3rd Commando Company | $43.16 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Moto Gloves \| Finish Line | $74.98 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Moto Gloves \| Blood Pressure | $127.14 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Unhinged | $55.49 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Jade | $78.82 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Needle Point | $50.00 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Broken Fang Gloves \| Yellow-banded | $47.81 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Hand Wraps \| Desert Shamagh | $39.90 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Hand Wraps \| Constrictor | $48.00 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Hand Wraps \| CAUTION! | $134.15 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Hand Wraps \| Giraffe | $48.89 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Sport Gloves \| Nocts | $614.99 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Sport Gloves \| Big Game | $133.78 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Sport Gloves \| Slingshot | $364.28 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Sport Gloves \| Scarlet Shamagh | $193.70 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Driver Gloves \| Rezan the Red | $69.43 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Driver Gloves \| Queen Jaguar | $57.61 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Driver Gloves \| Black Tie | $130.00 | Steam Community Market |
+| Operation Broken Fang Case | Weapon Case | 2020-12-03 | $6.71 | Rare Special | 0.26% | ★ Driver Gloves \| Snow Leopard | $288.99 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Paracord Knife | $56.41 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Survival Knife | $54.85 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Nomad Knife | $126.01 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Skeleton Knife | $241.69 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Nomad Knife \| Fade | $282.99 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Nomad Knife \| Crimson Web | $192.99 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Nomad Knife \| Slaughter | $245.21 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Nomad Knife \| Case Hardened | $140.15 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Nomad Knife \| Urban Masked | $101.05 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Nomad Knife \| Blue Steel | $144.15 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Nomad Knife \| Night Stripe | $98.50 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Nomad Knife \| Stained | $124.43 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Nomad Knife \| Forest DDPAT | $77.83 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Nomad Knife \| Boreal Forest | $86.45 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Nomad Knife \| Scorched | $88.60 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Nomad Knife \| Safari Mesh | $76.15 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Paracord Knife \| Fade | $158.40 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Paracord Knife \| Crimson Web | $94.65 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Paracord Knife \| Slaughter | $120.45 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Paracord Knife \| Case Hardened | $106.06 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Paracord Knife \| Urban Masked | $52.70 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Paracord Knife \| Blue Steel | $77.37 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Paracord Knife \| Night Stripe | $53.19 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Paracord Knife \| Stained | $57.81 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Paracord Knife \| Forest DDPAT | $44.02 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Paracord Knife \| Boreal Forest | $50.00 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Paracord Knife \| Scorched | $50.20 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Paracord Knife \| Safari Mesh | $43.18 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Skeleton Knife \| Fade | $581.33 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Skeleton Knife \| Crimson Web | $287.99 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Skeleton Knife \| Slaughter | $398.40 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Skeleton Knife \| Case Hardened | $259.67 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Skeleton Knife \| Urban Masked | $146.35 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Skeleton Knife \| Blue Steel | $235.75 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Skeleton Knife \| Night Stripe | $151.23 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Skeleton Knife \| Stained | $192.09 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Skeleton Knife \| Forest DDPAT | $116.52 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Skeleton Knife \| Boreal Forest | $122.50 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Skeleton Knife \| Scorched | $140.00 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Skeleton Knife \| Safari Mesh | $119.87 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Survival Knife \| Fade | $141.53 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Survival Knife \| Crimson Web | $97.46 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Survival Knife \| Slaughter | $137.85 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Survival Knife \| Case Hardened | $95.04 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Survival Knife \| Urban Masked | $54.06 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Survival Knife \| Blue Steel | $75.00 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Survival Knife \| Night Stripe | $54.01 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Survival Knife \| Stained | $64.40 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Survival Knife \| Forest DDPAT | $48.18 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Survival Knife \| Boreal Forest | $47.00 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Survival Knife \| Scorched | $51.75 | Steam Community Market |
+| Fracture Case | Weapon Case | 2020-07-01 | $0.42 | Rare Special | 0.26% | ★ Survival Knife \| Safari Mesh | $43.88 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife | $44.31 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Rust Coat | $49.04 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Doppler | $118.85 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Damascus Steel | $48.00 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Marble Fade | $96.25 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Ultraviolet | $51.82 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Tiger Tooth | $75.00 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife | $85.64 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Rust Coat | $70.00 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Doppler | $235.46 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Damascus Steel | $75.52 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Marble Fade | $170.57 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Ultraviolet | $87.65 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Tiger Tooth | $146.75 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife | $207.28 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Rust Coat | $170.57 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Doppler | $508.38 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Damascus Steel | $193.77 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Marble Fade | $356.99 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Ultraviolet | $185.15 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Tiger Tooth | $339.09 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Talon Knife | $344.61 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Rust Coat | $305.60 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Doppler | $790.00 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Damascus Steel | $332.77 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Marble Fade | $622.99 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Ultraviolet | $300.35 | Steam Community Market |
+| Prisma 2 Case | Weapon Case | 2020-03-31 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Tiger Tooth | $533.63 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Survival Knife | $54.85 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Survival Knife \| Stained | $64.40 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Survival Knife \| Boreal Forest | $47.00 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Survival Knife \| Night Stripe | $54.01 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Survival Knife \| Slaughter | $137.85 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Survival Knife \| Scorched | $51.75 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Survival Knife \| Forest DDPAT | $48.18 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Survival Knife \| Crimson Web | $97.46 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Survival Knife \| Fade | $141.53 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Survival Knife \| Safari Mesh | $43.88 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Survival Knife \| Blue Steel | $75.00 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Survival Knife \| Case Hardened | $95.04 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Survival Knife \| Urban Masked | $54.06 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Nomad Knife | $126.01 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Nomad Knife \| Stained | $124.43 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Nomad Knife \| Boreal Forest | $86.45 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Nomad Knife \| Night Stripe | $98.50 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Nomad Knife \| Slaughter | $245.21 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Nomad Knife \| Scorched | $88.60 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Nomad Knife \| Forest DDPAT | $77.83 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Nomad Knife \| Crimson Web | $192.99 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Nomad Knife \| Fade | $282.99 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Nomad Knife \| Safari Mesh | $76.15 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Nomad Knife \| Case Hardened | $140.15 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Nomad Knife \| Urban Masked | $101.05 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Nomad Knife \| Blue Steel | $144.15 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Paracord Knife | $56.41 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Paracord Knife \| Fade | $158.40 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Paracord Knife \| Crimson Web | $94.65 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Paracord Knife \| Slaughter | $120.45 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Paracord Knife \| Case Hardened | $106.06 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Paracord Knife \| Urban Masked | $52.70 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Paracord Knife \| Blue Steel | $77.37 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Paracord Knife \| Night Stripe | $53.19 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Paracord Knife \| Stained | $57.81 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Paracord Knife \| Forest DDPAT | $44.02 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Paracord Knife \| Boreal Forest | $50.00 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Paracord Knife \| Scorched | $50.20 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Paracord Knife \| Safari Mesh | $43.18 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Skeleton Knife | $241.69 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Skeleton Knife \| Fade | $581.33 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Skeleton Knife \| Crimson Web | $287.99 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Skeleton Knife \| Slaughter | $398.40 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Skeleton Knife \| Case Hardened | $259.67 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Skeleton Knife \| Urban Masked | $146.35 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Skeleton Knife \| Blue Steel | $235.75 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Skeleton Knife \| Night Stripe | $151.23 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Skeleton Knife \| Stained | $192.09 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Skeleton Knife \| Forest DDPAT | $116.52 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Skeleton Knife \| Boreal Forest | $122.50 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Skeleton Knife \| Scorched | $140.00 | Steam Community Market |
+| Shattered Web Case | Weapon Case | 2019-11-18 | $4.76 | Rare Special | 0.26% | ★ Skeleton Knife \| Safari Mesh | $119.87 | Steam Community Market |
+| CS20 Case | Weapon Case | 2019-10-18 | $0.89 | Rare Special | 0.26% | ★ Classic Knife | $212.38 | Steam Community Market |
+| CS20 Case | Weapon Case | 2019-10-18 | $0.89 | Rare Special | 0.26% | ★ Classic Knife \| Fade | $277.00 | Steam Community Market |
+| CS20 Case | Weapon Case | 2019-10-18 | $0.89 | Rare Special | 0.26% | ★ Classic Knife \| Crimson Web | $151.00 | Steam Community Market |
+| CS20 Case | Weapon Case | 2019-10-18 | $0.89 | Rare Special | 0.26% | ★ Classic Knife \| Slaughter | $207.12 | Steam Community Market |
+| CS20 Case | Weapon Case | 2019-10-18 | $0.89 | Rare Special | 0.26% | ★ Classic Knife \| Case Hardened | $137.88 | Steam Community Market |
+| CS20 Case | Weapon Case | 2019-10-18 | $0.89 | Rare Special | 0.26% | ★ Classic Knife \| Urban Masked | $82.42 | Steam Community Market |
+| CS20 Case | Weapon Case | 2019-10-18 | $0.89 | Rare Special | 0.26% | ★ Classic Knife \| Blue Steel | $115.94 | Steam Community Market |
+| CS20 Case | Weapon Case | 2019-10-18 | $0.89 | Rare Special | 0.26% | ★ Classic Knife \| Night Stripe | $83.38 | Steam Community Market |
+| CS20 Case | Weapon Case | 2019-10-18 | $0.89 | Rare Special | 0.26% | ★ Classic Knife \| Stained | $92.37 | Steam Community Market |
+| CS20 Case | Weapon Case | 2019-10-18 | $0.89 | Rare Special | 0.26% | ★ Classic Knife \| Forest DDPAT | $64.23 | Steam Community Market |
+| CS20 Case | Weapon Case | 2019-10-18 | $0.89 | Rare Special | 0.26% | ★ Classic Knife \| Boreal Forest | $69.31 | Steam Community Market |
+| CS20 Case | Weapon Case | 2019-10-18 | $0.89 | Rare Special | 0.26% | ★ Classic Knife \| Scorched | $79.69 | Steam Community Market |
+| CS20 Case | Weapon Case | 2019-10-18 | $0.89 | Rare Special | 0.26% | ★ Classic Knife \| Safari Mesh | $63.96 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Navaja Knife | $44.31 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Navaja Knife \| Rust Coat | $49.04 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Navaja Knife \| Doppler | $118.85 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Navaja Knife \| Damascus Steel | $48.00 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Navaja Knife \| Marble Fade | $96.25 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Navaja Knife \| Ultraviolet | $51.82 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Navaja Knife \| Tiger Tooth | $75.00 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Ursus Knife | $85.64 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Ursus Knife \| Rust Coat | $70.00 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Ursus Knife \| Doppler | $235.46 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Ursus Knife \| Damascus Steel | $75.52 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Ursus Knife \| Marble Fade | $170.57 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Ursus Knife \| Ultraviolet | $87.65 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Ursus Knife \| Tiger Tooth | $146.75 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Stiletto Knife | $207.28 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Stiletto Knife \| Rust Coat | $170.57 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Stiletto Knife \| Doppler | $508.38 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Stiletto Knife \| Damascus Steel | $193.77 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Stiletto Knife \| Marble Fade | $356.99 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Stiletto Knife \| Ultraviolet | $185.15 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Stiletto Knife \| Tiger Tooth | $339.09 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Talon Knife | $344.61 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Talon Knife \| Rust Coat | $305.60 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Talon Knife \| Doppler | $790.00 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Talon Knife \| Damascus Steel | $332.77 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Talon Knife \| Marble Fade | $622.99 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Talon Knife \| Ultraviolet | $300.35 | Steam Community Market |
+| Prisma Case | Weapon Case | 2019-03-13 | $1.28 | Rare Special | 0.26% | ★ Talon Knife \| Tiger Tooth | $533.63 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife | $44.31 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Stained | $47.69 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Boreal Forest | $40.63 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Night Stripe | $41.43 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Slaughter | $107.04 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Scorched | $42.62 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Forest DDPAT | $40.49 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Crimson Web | $65.59 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Fade | $102.75 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Safari Mesh | $39.34 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Blue Steel | $53.30 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Case Hardened | $79.77 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Navaja Knife \| Urban Masked | $45.60 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife | $85.64 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Stained | $79.60 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Boreal Forest | $58.88 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Night Stripe | $73.85 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Slaughter | $176.21 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Scorched | $64.57 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Forest DDPAT | $58.48 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Crimson Web | $142.14 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Fade | $227.07 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Safari Mesh | $55.78 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Blue Steel | $107.03 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Case Hardened | $118.81 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Ursus Knife \| Urban Masked | $74.53 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife | $207.28 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Stained | $202.57 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Boreal Forest | $130.42 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Night Stripe | $170.57 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Slaughter | $400.00 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Scorched | $154.13 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Forest DDPAT | $136.00 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Crimson Web | $291.84 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Fade | $450.19 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Safari Mesh | $139.15 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Blue Steel | $231.93 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Case Hardened | $253.87 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Stiletto Knife \| Urban Masked | $164.40 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Talon Knife | $344.61 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Stained | $342.13 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Boreal Forest | $227.97 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Night Stripe | $259.99 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Slaughter | $675.00 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Scorched | $250.98 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Forest DDPAT | $230.58 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Crimson Web | $412.05 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Fade | $989.27 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Safari Mesh | $227.97 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Blue Steel | $435.56 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Case Hardened | $420.00 | Steam Community Market |
+| Danger Zone Case | Weapon Case | 2018-12-06 | $1.21 | Rare Special | 0.26% | ★ Talon Knife \| Urban Masked | $269.99 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife | $44.31 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Stained | $47.69 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Boreal Forest | $40.63 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Night Stripe | $41.43 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Slaughter | $107.04 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Scorched | $42.62 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Forest DDPAT | $40.49 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Crimson Web | $65.59 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Fade | $102.75 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Safari Mesh | $39.34 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Blue Steel | $53.30 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Case Hardened | $79.77 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Navaja Knife \| Urban Masked | $45.60 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife | $85.64 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Stained | $79.60 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Boreal Forest | $58.88 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Night Stripe | $73.85 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Slaughter | $176.21 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Scorched | $64.57 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Forest DDPAT | $58.48 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Crimson Web | $142.14 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Fade | $227.07 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Safari Mesh | $55.78 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Blue Steel | $107.03 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Case Hardened | $118.81 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Ursus Knife \| Urban Masked | $74.53 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife | $207.28 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Stained | $202.57 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Boreal Forest | $130.42 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Night Stripe | $170.57 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Slaughter | $400.00 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Scorched | $154.13 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Forest DDPAT | $136.00 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Crimson Web | $291.84 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Fade | $450.19 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Safari Mesh | $139.15 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Blue Steel | $231.93 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Case Hardened | $253.87 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Stiletto Knife \| Urban Masked | $164.40 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Talon Knife | $344.61 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Stained | $342.13 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Boreal Forest | $227.97 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Night Stripe | $259.99 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Slaughter | $675.00 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Scorched | $250.98 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Forest DDPAT | $230.58 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Crimson Web | $412.05 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Fade | $989.27 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Safari Mesh | $227.97 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Blue Steel | $435.56 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Case Hardened | $420.00 | Steam Community Market |
+| Horizon Case | Weapon Case | 2018-08-02 | $1.62 | Rare Special | 0.26% | ★ Talon Knife \| Urban Masked | $269.99 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Specialist Gloves \| Mogul | $99.56 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Specialist Gloves \| Crimson Web | $137.82 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Specialist Gloves \| Fade | $197.57 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Specialist Gloves \| Buckshot | $49.85 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Hydra Gloves \| Rattler | $34.50 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Hydra Gloves \| Mangrove | $33.63 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Hydra Gloves \| Emerald | $39.90 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Hydra Gloves \| Case Hardened | $64.23 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Moto Gloves \| Transport | $36.66 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Moto Gloves \| POW! | $71.55 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Moto Gloves \| Polygon | $108.44 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Moto Gloves \| Turtle | $69.85 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Hand Wraps \| Overprint | $97.00 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Hand Wraps \| Arboreal | $40.25 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Hand Wraps \| Cobalt Skulls | $217.44 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Hand Wraps \| Duct Tape | $50.06 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Sport Gloves \| Amphibious | $302.84 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Sport Gloves \| Omega | $211.23 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Sport Gloves \| Vice | $460.00 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Sport Gloves \| Bronze Morph | $84.83 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Driver Gloves \| Racing Green | $33.13 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Driver Gloves \| King Snake | $149.30 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Driver Gloves \| Imperial Plaid | $156.26 | Steam Community Market |
+| Clutch Case | Weapon Case | 2018-02-15 | $0.50 | Rare Special | 0.26% | ★ Driver Gloves \| Overtake | $49.24 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Falchion Knife \| Rust Coat | $85.10 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Falchion Knife \| Doppler | $293.64 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Falchion Knife \| Damascus Steel | $91.09 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Falchion Knife \| Marble Fade | $198.00 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Falchion Knife \| Ultraviolet | $76.75 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Falchion Knife \| Tiger Tooth | $155.86 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Shadow Daggers \| Rust Coat | $51.42 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Shadow Daggers \| Doppler | $124.15 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Shadow Daggers \| Damascus Steel | $53.45 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Shadow Daggers \| Marble Fade | $92.00 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Shadow Daggers \| Ultraviolet | $50.31 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Shadow Daggers \| Tiger Tooth | $75.00 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Huntsman Knife \| Rust Coat | $58.00 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Huntsman Knife \| Doppler | $285.00 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Huntsman Knife \| Damascus Steel | $82.26 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Huntsman Knife \| Marble Fade | $186.41 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Huntsman Knife \| Ultraviolet | $63.91 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Huntsman Knife \| Tiger Tooth | $149.85 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Butterfly Knife \| Rust Coat | $838.27 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Butterfly Knife \| Doppler | $1981.15 | Pricempire |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Butterfly Knife \| Damascus Steel | $749.19 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Butterfly Knife \| Marble Fade | $1367.83 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Butterfly Knife \| Ultraviolet | $624.70 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Butterfly Knife \| Tiger Tooth | $1214.90 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Bowie Knife \| Rust Coat | $62.21 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Bowie Knife \| Doppler | $245.61 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Bowie Knife \| Damascus Steel | $82.15 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Bowie Knife \| Marble Fade | $179.87 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Bowie Knife \| Ultraviolet | $64.14 | Steam Community Market |
+| Spectrum 2 Case | Weapon Case | 2017-09-14 | $3.23 | Rare Special | 0.26% | ★ Bowie Knife \| Tiger Tooth | $140.24 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Specialist Gloves \| Foundation | $1026.19 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Specialist Gloves \| Forest DDPAT | $394.95 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Specialist Gloves \| Crimson Kimono | $1399.00 | CSMarketCap |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Specialist Gloves \| Emerald Web | $1511.63 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Moto Gloves \| BOOM! | $500.85 | CSMarketCap |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Moto Gloves \| Eclipse | $652.93 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Moto Gloves \| Cool Mint | $1700.69 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Moto Gloves \| Spearmint | $1740.87 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Bronzed | $222.76 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Guerrilla | $225.00 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Charred | $226.82 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Snakebite | $364.98 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Hand Wraps \| Spruce DDPAT | $499.00 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Hand Wraps \| Slaughter | $775.95 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Hand Wraps \| Badlands | $600.00 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Hand Wraps \| Leather | $685.68 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Sport Gloves \| Arid | $1349.31 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Sport Gloves \| Hedge Maze | $4085.89 | CSMarketCap |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Sport Gloves \| Pandora's Box | $3280.00 | CSMarketCap |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Sport Gloves \| Superconductor | $863.02 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Driver Gloves \| Convoy | $627.17 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Driver Gloves \| Lunar Weave | $1074.99 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Driver Gloves \| Crimson Weave | $1476.98 | Steam Community Market |
+| Operation Hydra Case | Weapon Case | 2017-05-23 | $34.13 | Rare Special | 0.26% | ★ Driver Gloves \| Diamondback | $580.00 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Falchion Knife \| Rust Coat | $85.10 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Falchion Knife \| Doppler | $293.64 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Falchion Knife \| Damascus Steel | $91.09 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Falchion Knife \| Marble Fade | $198.00 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Falchion Knife \| Ultraviolet | $76.75 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Falchion Knife \| Tiger Tooth | $155.86 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Shadow Daggers \| Rust Coat | $51.42 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Shadow Daggers \| Doppler | $124.15 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Shadow Daggers \| Damascus Steel | $53.45 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Shadow Daggers \| Marble Fade | $92.00 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Shadow Daggers \| Ultraviolet | $50.31 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Shadow Daggers \| Tiger Tooth | $75.00 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Huntsman Knife \| Rust Coat | $58.00 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Huntsman Knife \| Doppler | $285.00 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Huntsman Knife \| Damascus Steel | $82.26 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Huntsman Knife \| Marble Fade | $186.41 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Huntsman Knife \| Ultraviolet | $63.91 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Huntsman Knife \| Tiger Tooth | $149.85 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Butterfly Knife \| Rust Coat | $838.27 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Butterfly Knife \| Doppler | $1981.15 | Pricempire |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Butterfly Knife \| Damascus Steel | $749.19 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Butterfly Knife \| Marble Fade | $1367.83 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Butterfly Knife \| Ultraviolet | $624.70 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Butterfly Knife \| Tiger Tooth | $1214.90 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Bowie Knife \| Rust Coat | $62.21 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Bowie Knife \| Doppler | $245.61 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Bowie Knife \| Damascus Steel | $82.15 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Bowie Knife \| Marble Fade | $179.87 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Bowie Knife \| Ultraviolet | $64.14 | Steam Community Market |
+| Spectrum Case | Weapon Case | 2017-03-15 | $3.91 | Rare Special | 0.26% | ★ Bowie Knife \| Tiger Tooth | $140.24 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Specialist Gloves \| Foundation | $1026.19 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Specialist Gloves \| Forest DDPAT | $394.95 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Specialist Gloves \| Crimson Kimono | $1399.00 | CSMarketCap |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Specialist Gloves \| Emerald Web | $1511.63 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Moto Gloves \| BOOM! | $500.85 | CSMarketCap |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Moto Gloves \| Eclipse | $652.93 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Moto Gloves \| Cool Mint | $1700.69 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Moto Gloves \| Spearmint | $1740.87 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Bronzed | $222.76 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Guerrilla | $225.00 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Charred | $226.82 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Bloodhound Gloves \| Snakebite | $364.98 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Hand Wraps \| Spruce DDPAT | $499.00 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Hand Wraps \| Slaughter | $775.95 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Hand Wraps \| Badlands | $600.00 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Hand Wraps \| Leather | $685.68 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Sport Gloves \| Arid | $1349.31 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Sport Gloves \| Hedge Maze | $4085.89 | CSMarketCap |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Sport Gloves \| Pandora's Box | $3280.00 | CSMarketCap |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Sport Gloves \| Superconductor | $863.02 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Driver Gloves \| Convoy | $627.17 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Driver Gloves \| Lunar Weave | $1074.99 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Driver Gloves \| Crimson Weave | $1476.98 | Steam Community Market |
+| Glove Case | Weapon Case | 2016-11-28 | $11.51 | Rare Special | 0.26% | ★ Driver Gloves \| Diamondback | $580.00 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ M9 Bayonet \| Lore | $496.82 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ M9 Bayonet \| Gamma Doppler | $1252.23 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ M9 Bayonet \| Bright Water | $411.40 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ M9 Bayonet \| Autotronic | $674.41 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ M9 Bayonet \| Freehand | $390.04 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ M9 Bayonet \| Black Laminate | $449.00 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Bayonet \| Lore | $252.00 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Bayonet \| Gamma Doppler | $542.37 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Bayonet \| Bright Water | $152.30 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Bayonet \| Autotronic | $285.00 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Bayonet \| Freehand | $160.97 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Bayonet \| Black Laminate | $159.90 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Flip Knife \| Lore | $184.62 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Flip Knife \| Gamma Doppler | $415.00 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Flip Knife \| Bright Water | $138.62 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Flip Knife \| Autotronic | $181.85 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Flip Knife \| Freehand | $133.90 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Flip Knife \| Black Laminate | $137.26 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Karambit \| Lore | $644.32 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Karambit \| Gamma Doppler | $1753.63 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Karambit \| Bright Water | $577.96 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Karambit \| Autotronic | $895.58 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Karambit \| Freehand | $610.73 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Karambit \| Black Laminate | $695.13 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Gut Knife \| Lore | $84.77 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Gut Knife \| Gamma Doppler | $150.00 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Gut Knife \| Bright Water | $54.57 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Gut Knife \| Autotronic | $93.65 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Gut Knife \| Freehand | $58.42 | Steam Community Market |
+| Gamma 2 Case | Weapon Case | 2016-08-18 | $3.31 | Rare Special | 0.26% | ★ Gut Knife \| Black Laminate | $57.80 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ M9 Bayonet \| Lore | $496.82 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ M9 Bayonet \| Gamma Doppler | $1252.23 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ M9 Bayonet \| Bright Water | $411.40 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ M9 Bayonet \| Autotronic | $674.41 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ M9 Bayonet \| Freehand | $390.04 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ M9 Bayonet \| Black Laminate | $449.00 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Bayonet \| Lore | $252.00 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Bayonet \| Gamma Doppler | $542.37 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Bayonet \| Bright Water | $152.30 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Bayonet \| Autotronic | $285.00 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Bayonet \| Freehand | $160.97 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Bayonet \| Black Laminate | $159.90 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Flip Knife \| Lore | $184.62 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Flip Knife \| Gamma Doppler | $415.00 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Flip Knife \| Bright Water | $138.62 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Flip Knife \| Autotronic | $181.85 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Flip Knife \| Freehand | $133.90 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Flip Knife \| Black Laminate | $137.26 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Karambit \| Lore | $644.32 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Karambit \| Gamma Doppler | $1753.63 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Karambit \| Bright Water | $577.96 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Karambit \| Autotronic | $895.58 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Karambit \| Freehand | $610.73 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Karambit \| Black Laminate | $695.13 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Gut Knife \| Lore | $84.77 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Gut Knife \| Gamma Doppler | $150.00 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Gut Knife \| Bright Water | $54.57 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Gut Knife \| Autotronic | $93.65 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Gut Knife \| Freehand | $58.42 | Steam Community Market |
+| Gamma Case | Weapon Case | 2016-06-15 | $3.50 | Rare Special | 0.26% | ★ Gut Knife \| Black Laminate | $57.80 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ M9 Bayonet \| Rust Coat | $386.66 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ M9 Bayonet \| Doppler | $1017.43 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ M9 Bayonet \| Damascus Steel | $464.95 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ M9 Bayonet \| Marble Fade | $931.47 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ M9 Bayonet \| Ultraviolet | $353.20 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ M9 Bayonet \| Tiger Tooth | $779.75 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Bayonet \| Rust Coat | $179.99 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Bayonet \| Doppler | $408.64 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Bayonet \| Damascus Steel | $187.11 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Bayonet \| Marble Fade | $373.44 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Bayonet \| Ultraviolet | $139.84 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Bayonet \| Tiger Tooth | $310.40 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Flip Knife \| Rust Coat | $134.05 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Flip Knife \| Doppler | $341.46 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Flip Knife \| Damascus Steel | $135.58 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Flip Knife \| Marble Fade | $299.70 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Flip Knife \| Ultraviolet | $131.05 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Flip Knife \| Tiger Tooth | $239.29 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Karambit \| Rust Coat | $469.33 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Karambit \| Doppler | $1495.00 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Karambit \| Damascus Steel | $593.02 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Karambit \| Marble Fade | $1138.00 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Karambit \| Ultraviolet | $535.14 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Karambit \| Tiger Tooth | $1005.04 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Gut Knife \| Rust Coat | $70.00 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Gut Knife \| Doppler | $126.80 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Gut Knife \| Damascus Steel | $61.50 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Gut Knife \| Marble Fade | $114.51 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Gut Knife \| Ultraviolet | $54.46 | Steam Community Market |
+| Chroma 3 Case | Weapon Case | 2016-04-27 | $3.35 | Rare Special | 0.26% | ★ Gut Knife \| Tiger Tooth | $95.00 | Steam Community Market |
+| Operation Wildfire Case | Weapon Case | 2016-02-17 | $3.48 | Rare Special | 0.26% | ★ Bowie Knife | $87.74 | Steam Community Market |
+| Operation Wildfire Case | Weapon Case | 2016-02-17 | $3.48 | Rare Special | 0.26% | ★ Bowie Knife \| Stained | $72.98 | Steam Community Market |
+| Operation Wildfire Case | Weapon Case | 2016-02-17 | $3.48 | Rare Special | 0.26% | ★ Bowie Knife \| Boreal Forest | $54.57 | Steam Community Market |
+| Operation Wildfire Case | Weapon Case | 2016-02-17 | $3.48 | Rare Special | 0.26% | ★ Bowie Knife \| Night | $57.79 | Steam Community Market |
+| Operation Wildfire Case | Weapon Case | 2016-02-17 | $3.48 | Rare Special | 0.26% | ★ Bowie Knife \| Slaughter | $224.76 | Steam Community Market |
+| Operation Wildfire Case | Weapon Case | 2016-02-17 | $3.48 | Rare Special | 0.26% | ★ Bowie Knife \| Scorched | $53.30 | Steam Community Market |
+| Operation Wildfire Case | Weapon Case | 2016-02-17 | $3.48 | Rare Special | 0.26% | ★ Bowie Knife \| Forest DDPAT | $57.00 | Steam Community Market |
+| Operation Wildfire Case | Weapon Case | 2016-02-17 | $3.48 | Rare Special | 0.26% | ★ Bowie Knife \| Crimson Web | $115.00 | Steam Community Market |
+| Operation Wildfire Case | Weapon Case | 2016-02-17 | $3.48 | Rare Special | 0.26% | ★ Bowie Knife \| Fade | $214.40 | Steam Community Market |
+| Operation Wildfire Case | Weapon Case | 2016-02-17 | $3.48 | Rare Special | 0.26% | ★ Bowie Knife \| Safari Mesh | $49.22 | Steam Community Market |
+| Operation Wildfire Case | Weapon Case | 2016-02-17 | $3.48 | Rare Special | 0.26% | ★ Bowie Knife \| Blue Steel | $105.00 | Steam Community Market |
+| Operation Wildfire Case | Weapon Case | 2016-02-17 | $3.48 | Rare Special | 0.26% | ★ Bowie Knife \| Case Hardened | $199.90 | Steam Community Market |
+| Operation Wildfire Case | Weapon Case | 2016-02-17 | $3.48 | Rare Special | 0.26% | ★ Bowie Knife \| Urban Masked | $55.38 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ M9 Bayonet | $725.00 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $415.00 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $402.06 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $345.00 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1027.58 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $308.82 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $311.46 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $488.99 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1096.53 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $310.74 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $529.83 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $577.96 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $339.51 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Bayonet | $231.47 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Bayonet \| Stained | $165.28 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $133.41 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Bayonet \| Night | $138.00 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $307.52 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $132.28 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $137.17 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $184.15 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Bayonet \| Fade | $379.77 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $120.19 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $246.15 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $240.49 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $140.00 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Flip Knife | $187.51 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $132.66 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $109.09 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Flip Knife \| Night | $119.62 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $268.77 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $129.62 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $108.57 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $194.94 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $320.00 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $107.57 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $202.00 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $169.99 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $123.08 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Karambit | $1115.22 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Karambit \| Stained | $645.30 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $439.92 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Karambit \| Night | $591.04 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1087.80 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Karambit \| Scorched | $476.28 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $402.06 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $745.00 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $462.96 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $819.67 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $828.60 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $497.68 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Gut Knife | $65.00 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $53.36 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $47.15 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Gut Knife \| Night | $44.46 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $114.51 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $48.68 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $39.90 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $64.11 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $134.98 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $44.00 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $71.11 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $103.56 | Steam Community Market |
+| Revolver Case | Weapon Case | 2015-12-08 | $2.73 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $49.34 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ M9 Bayonet \| Rust Coat | $386.66 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ M9 Bayonet \| Doppler | $1017.43 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ M9 Bayonet \| Damascus Steel | $464.95 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ M9 Bayonet \| Marble Fade | $931.47 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ M9 Bayonet \| Ultraviolet | $353.20 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ M9 Bayonet \| Tiger Tooth | $779.75 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Bayonet \| Rust Coat | $179.99 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Bayonet \| Doppler | $408.64 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Bayonet \| Damascus Steel | $187.11 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Bayonet \| Marble Fade | $373.44 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Bayonet \| Ultraviolet | $139.84 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Bayonet \| Tiger Tooth | $310.40 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Flip Knife \| Rust Coat | $134.05 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Flip Knife \| Doppler | $341.46 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Flip Knife \| Damascus Steel | $135.58 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Flip Knife \| Marble Fade | $299.70 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Flip Knife \| Ultraviolet | $131.05 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Flip Knife \| Tiger Tooth | $239.29 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Karambit \| Rust Coat | $469.33 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Karambit \| Doppler | $1495.00 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Karambit \| Damascus Steel | $593.02 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Karambit \| Marble Fade | $1138.00 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Karambit \| Ultraviolet | $535.14 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Karambit \| Tiger Tooth | $1005.04 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Gut Knife \| Rust Coat | $70.00 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Gut Knife \| Doppler | $126.80 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Gut Knife \| Damascus Steel | $61.50 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Gut Knife \| Marble Fade | $114.51 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Gut Knife \| Ultraviolet | $54.46 | Steam Community Market |
+| Chroma 2 Case | Weapon Case | 2015-09-17 | $3.94 | Rare Special | 0.26% | ★ Gut Knife \| Tiger Tooth | $95.00 | Steam Community Market |
+| Shadow Case | Weapon Case | 2015-09-17 | $1.89 | Rare Special | 0.26% | ★ Shadow Daggers | $73.85 | Steam Community Market |
+| Shadow Case | Weapon Case | 2015-09-17 | $1.89 | Rare Special | 0.26% | ★ Shadow Daggers \| Stained | $52.90 | Steam Community Market |
+| Shadow Case | Weapon Case | 2015-09-17 | $1.89 | Rare Special | 0.26% | ★ Shadow Daggers \| Boreal Forest | $40.55 | Steam Community Market |
+| Shadow Case | Weapon Case | 2015-09-17 | $1.89 | Rare Special | 0.26% | ★ Shadow Daggers \| Night | $48.12 | Steam Community Market |
+| Shadow Case | Weapon Case | 2015-09-17 | $1.89 | Rare Special | 0.26% | ★ Shadow Daggers \| Slaughter | $101.40 | Steam Community Market |
+| Shadow Case | Weapon Case | 2015-09-17 | $1.89 | Rare Special | 0.26% | ★ Shadow Daggers \| Scorched | $43.49 | Steam Community Market |
+| Shadow Case | Weapon Case | 2015-09-17 | $1.89 | Rare Special | 0.26% | ★ Shadow Daggers \| Forest DDPAT | $40.14 | Steam Community Market |
+| Shadow Case | Weapon Case | 2015-09-17 | $1.89 | Rare Special | 0.26% | ★ Shadow Daggers \| Crimson Web | $66.36 | Steam Community Market |
+| Shadow Case | Weapon Case | 2015-09-17 | $1.89 | Rare Special | 0.26% | ★ Shadow Daggers \| Fade | $146.48 | Steam Community Market |
+| Shadow Case | Weapon Case | 2015-09-17 | $1.89 | Rare Special | 0.26% | ★ Shadow Daggers \| Safari Mesh | $38.99 | Steam Community Market |
+| Shadow Case | Weapon Case | 2015-09-17 | $1.89 | Rare Special | 0.26% | ★ Shadow Daggers \| Blue Steel | $58.92 | Steam Community Market |
+| Shadow Case | Weapon Case | 2015-09-17 | $1.89 | Rare Special | 0.26% | ★ Shadow Daggers \| Case Hardened | $86.51 | Steam Community Market |
+| Shadow Case | Weapon Case | 2015-09-17 | $1.89 | Rare Special | 0.26% | ★ Shadow Daggers \| Urban Masked | $42.55 | Steam Community Market |
+| Falchion Case | Weapon Case | 2015-05-26 | $1.50 | Rare Special | 0.26% | ★ Falchion Knife | $117.15 | Steam Community Market |
+| Falchion Case | Weapon Case | 2015-05-26 | $1.50 | Rare Special | 0.26% | ★ Falchion Knife \| Stained | $81.70 | Steam Community Market |
+| Falchion Case | Weapon Case | 2015-05-26 | $1.50 | Rare Special | 0.26% | ★ Falchion Knife \| Boreal Forest | $68.97 | Steam Community Market |
+| Falchion Case | Weapon Case | 2015-05-26 | $1.50 | Rare Special | 0.26% | ★ Falchion Knife \| Night | $73.26 | Steam Community Market |
+| Falchion Case | Weapon Case | 2015-05-26 | $1.50 | Rare Special | 0.26% | ★ Falchion Knife \| Slaughter | $224.76 | Steam Community Market |
+| Falchion Case | Weapon Case | 2015-05-26 | $1.50 | Rare Special | 0.26% | ★ Falchion Knife \| Scorched | $69.00 | Steam Community Market |
+| Falchion Case | Weapon Case | 2015-05-26 | $1.50 | Rare Special | 0.26% | ★ Falchion Knife \| Forest DDPAT | $60.80 | Steam Community Market |
+| Falchion Case | Weapon Case | 2015-05-26 | $1.50 | Rare Special | 0.26% | ★ Falchion Knife \| Crimson Web | $132.87 | Steam Community Market |
+| Falchion Case | Weapon Case | 2015-05-26 | $1.50 | Rare Special | 0.26% | ★ Falchion Knife \| Fade | $243.15 | Steam Community Market |
+| Falchion Case | Weapon Case | 2015-05-26 | $1.50 | Rare Special | 0.26% | ★ Falchion Knife \| Safari Mesh | $60.95 | Steam Community Market |
+| Falchion Case | Weapon Case | 2015-05-26 | $1.50 | Rare Special | 0.26% | ★ Falchion Knife \| Blue Steel | $138.00 | Steam Community Market |
+| Falchion Case | Weapon Case | 2015-05-26 | $1.50 | Rare Special | 0.26% | ★ Falchion Knife \| Case Hardened | $166.83 | Steam Community Market |
+| Falchion Case | Weapon Case | 2015-05-26 | $1.50 | Rare Special | 0.26% | ★ Falchion Knife \| Urban Masked | $67.97 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ M9 Bayonet \| Rust Coat | $386.66 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ M9 Bayonet \| Doppler | $1017.43 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ M9 Bayonet \| Damascus Steel | $464.95 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ M9 Bayonet \| Marble Fade | $931.47 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ M9 Bayonet \| Ultraviolet | $353.20 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ M9 Bayonet \| Tiger Tooth | $779.75 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Bayonet \| Rust Coat | $179.99 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Bayonet \| Doppler | $408.64 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Bayonet \| Damascus Steel | $187.11 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Bayonet \| Marble Fade | $373.44 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Bayonet \| Ultraviolet | $139.84 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Bayonet \| Tiger Tooth | $310.40 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Flip Knife \| Rust Coat | $134.05 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Flip Knife \| Doppler | $341.46 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Flip Knife \| Damascus Steel | $135.58 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Flip Knife \| Marble Fade | $299.70 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Flip Knife \| Ultraviolet | $131.05 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Flip Knife \| Tiger Tooth | $239.29 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Karambit \| Rust Coat | $469.33 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Karambit \| Doppler | $1495.00 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Karambit \| Damascus Steel | $593.02 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Karambit \| Marble Fade | $1138.00 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Karambit \| Ultraviolet | $535.14 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Karambit \| Tiger Tooth | $1005.04 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Gut Knife \| Rust Coat | $70.00 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Gut Knife \| Doppler | $126.80 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Gut Knife \| Damascus Steel | $61.50 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Gut Knife \| Marble Fade | $114.51 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Gut Knife \| Ultraviolet | $54.46 | Steam Community Market |
+| Chroma Case | Weapon Case | 2015-02-09 | $4.69 | Rare Special | 0.26% | ★ Gut Knife \| Tiger Tooth | $95.00 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ M9 Bayonet | $725.00 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $415.00 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $402.06 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $345.00 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1027.58 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $308.82 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $311.46 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $488.99 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1096.53 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $310.74 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $529.83 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $577.96 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $339.51 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Bayonet | $231.47 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Bayonet \| Stained | $165.28 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $133.41 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Bayonet \| Night | $138.00 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $307.52 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $132.28 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $137.17 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $184.15 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Bayonet \| Fade | $379.77 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $120.19 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $246.15 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $240.49 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $140.00 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Flip Knife | $187.51 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $132.66 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $109.09 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Flip Knife \| Night | $119.62 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $268.77 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $129.62 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $108.57 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $194.94 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $320.00 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $107.57 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $202.00 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $169.99 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $123.08 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Karambit | $1115.22 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Karambit \| Stained | $645.30 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $439.92 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Karambit \| Night | $591.04 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1087.80 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Karambit \| Scorched | $476.28 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $402.06 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $745.00 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $462.96 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $819.67 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $828.60 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $497.68 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Gut Knife | $65.00 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $53.36 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $47.15 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Gut Knife \| Night | $44.46 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $114.51 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $48.68 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $39.90 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $64.11 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $134.98 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $44.00 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $71.11 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $103.56 | Steam Community Market |
+| CS:GO Weapon Case 3 | Weapon Case | 2015-01-08 | $15.18 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $49.34 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ M9 Bayonet | $725.00 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $415.00 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $402.06 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $345.00 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1027.58 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $308.82 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $311.46 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $488.99 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1096.53 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $310.74 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $529.83 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $577.96 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $339.51 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Bayonet | $231.47 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Bayonet \| Stained | $165.28 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $133.41 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Bayonet \| Night | $138.00 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $307.52 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $132.28 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $137.17 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $184.15 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Bayonet \| Fade | $379.77 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $120.19 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $246.15 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $240.49 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $140.00 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Flip Knife | $187.51 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $132.66 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $109.09 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Flip Knife \| Night | $119.62 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $268.77 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $129.62 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $108.57 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $194.94 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $320.00 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $107.57 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $202.00 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $169.99 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $123.08 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Karambit | $1115.22 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Karambit \| Stained | $645.30 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $439.92 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Karambit \| Night | $591.04 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1087.80 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Karambit \| Scorched | $476.28 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $402.06 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $745.00 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $462.96 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $819.67 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $828.60 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $497.68 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Gut Knife | $65.00 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $53.36 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $47.15 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Gut Knife \| Night | $44.46 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $114.51 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $48.68 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $39.90 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $64.11 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $134.98 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $44.00 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $71.11 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $103.56 | Steam Community Market |
+| Winter Offensive Weapon Case | Weapon Case | 2014-12-18 | $11.51 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $49.34 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ M9 Bayonet | $725.00 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $415.00 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $402.06 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $345.00 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1027.58 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $308.82 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $311.46 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $488.99 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1096.53 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $310.74 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $529.83 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $577.96 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $339.51 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Bayonet | $231.47 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Bayonet \| Stained | $165.28 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $133.41 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Bayonet \| Night | $138.00 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $307.52 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $132.28 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $137.17 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $184.15 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Bayonet \| Fade | $379.77 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $120.19 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $246.15 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $240.49 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $140.00 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Flip Knife | $187.51 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $132.66 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $109.09 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Flip Knife \| Night | $119.62 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $268.77 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $129.62 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $108.57 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $194.94 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $320.00 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $107.57 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $202.00 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $169.99 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $123.08 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Karambit | $1115.22 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Karambit \| Stained | $645.30 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $439.92 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Karambit \| Night | $591.04 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1087.80 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Karambit \| Scorched | $476.28 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $402.06 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $745.00 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $462.96 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $819.67 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $828.60 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $497.68 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Gut Knife | $65.00 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $53.36 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $47.15 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Gut Knife \| Night | $44.46 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $114.51 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $48.68 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $39.90 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $64.11 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $134.98 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $44.00 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $71.11 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $103.56 | Steam Community Market |
+| Operation Vanguard Weapon Case | Weapon Case | 2014-11-11 | $5.70 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $49.34 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ M9 Bayonet | $725.00 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $415.00 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $402.06 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $345.00 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1027.58 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $308.82 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $311.46 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $488.99 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1096.53 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $310.74 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $529.83 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $577.96 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $339.51 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Bayonet | $231.47 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Bayonet \| Stained | $165.28 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $133.41 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Bayonet \| Night | $138.00 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $307.52 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $132.28 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $137.17 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $184.15 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Bayonet \| Fade | $379.77 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $120.19 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $246.15 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $240.49 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $140.00 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Flip Knife | $187.51 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $132.66 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $109.09 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Flip Knife \| Night | $119.62 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $268.77 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $129.62 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $108.57 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $194.94 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $320.00 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $107.57 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $202.00 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $169.99 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $123.08 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Karambit | $1115.22 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Karambit \| Stained | $645.30 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $439.92 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Karambit \| Night | $591.04 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1087.80 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Karambit \| Scorched | $476.28 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $402.06 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $745.00 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $462.96 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $819.67 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $828.60 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $497.68 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Gut Knife | $65.00 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $53.36 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $47.15 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Gut Knife \| Night | $44.46 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $114.51 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $48.68 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $39.90 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $64.11 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $134.98 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $44.00 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $71.11 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $103.56 | Steam Community Market |
+| eSports 2014 Summer Case | Weapon Case | 2014-07-10 | $13.57 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $49.34 | Steam Community Market |
+| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $9.69 | Rare Special | 0.26% | ★ Butterfly Knife | $1300.00 | Steam Community Market |
+| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $9.69 | Rare Special | 0.26% | ★ Butterfly Knife \| Stained | $663.41 | Steam Community Market |
+| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $9.69 | Rare Special | 0.26% | ★ Butterfly Knife \| Boreal Forest | $506.94 | Steam Community Market |
+| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $9.69 | Rare Special | 0.26% | ★ Butterfly Knife \| Night | $560.80 | Steam Community Market |
+| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $9.69 | Rare Special | 0.26% | ★ Butterfly Knife \| Slaughter | $1474.65 | Steam Community Market |
+| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $9.69 | Rare Special | 0.26% | ★ Butterfly Knife \| Scorched | $465.06 | Steam Community Market |
+| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $9.69 | Rare Special | 0.26% | ★ Butterfly Knife \| Forest DDPAT | $490.39 | Steam Community Market |
+| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $9.69 | Rare Special | 0.26% | ★ Butterfly Knife \| Crimson Web | $729.99 | Steam Community Market |
+| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $9.69 | Rare Special | 0.26% | ★ Butterfly Knife \| Fade | $2168.00 | CS2.io |
+| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $9.69 | Rare Special | 0.26% | ★ Butterfly Knife \| Safari Mesh | $471.45 | Steam Community Market |
+| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $9.69 | Rare Special | 0.26% | ★ Butterfly Knife \| Blue Steel | $899.64 | Steam Community Market |
+| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $9.69 | Rare Special | 0.26% | ★ Butterfly Knife \| Case Hardened | $822.71 | Steam Community Market |
+| Operation Breakout Weapon Case | Weapon Case | 2014-07-01 | $9.69 | Rare Special | 0.26% | ★ Butterfly Knife \| Urban Masked | $511.41 | Steam Community Market |
+| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $9.02 | Rare Special | 0.26% | ★ Huntsman Knife | $115.99 | Steam Community Market |
+| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $9.02 | Rare Special | 0.26% | ★ Huntsman Knife \| Stained | $85.64 | Steam Community Market |
+| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $9.02 | Rare Special | 0.26% | ★ Huntsman Knife \| Boreal Forest | $58.84 | Steam Community Market |
+| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $9.02 | Rare Special | 0.26% | ★ Huntsman Knife \| Night | $70.66 | Steam Community Market |
+| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $9.02 | Rare Special | 0.26% | ★ Huntsman Knife \| Slaughter | $205.52 | Steam Community Market |
+| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $9.02 | Rare Special | 0.26% | ★ Huntsman Knife \| Scorched | $57.81 | Steam Community Market |
+| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $9.02 | Rare Special | 0.26% | ★ Huntsman Knife \| Forest DDPAT | $59.22 | Steam Community Market |
+| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $9.02 | Rare Special | 0.26% | ★ Huntsman Knife \| Crimson Web | $115.04 | Steam Community Market |
+| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $9.02 | Rare Special | 0.26% | ★ Huntsman Knife \| Fade | $252.96 | Steam Community Market |
+| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $9.02 | Rare Special | 0.26% | ★ Huntsman Knife \| Safari Mesh | $54.57 | Steam Community Market |
+| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $9.02 | Rare Special | 0.26% | ★ Huntsman Knife \| Blue Steel | $134.00 | Steam Community Market |
+| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $9.02 | Rare Special | 0.26% | ★ Huntsman Knife \| Case Hardened | $198.50 | Steam Community Market |
+| Huntsman Weapon Case | Weapon Case | 2014-05-01 | $9.02 | Rare Special | 0.26% | ★ Huntsman Knife \| Urban Masked | $59.00 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ M9 Bayonet | $725.00 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $415.00 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $402.06 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $345.00 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1027.58 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $308.82 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $311.46 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $488.99 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1096.53 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $310.74 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $529.83 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $577.96 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $339.51 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Bayonet | $231.47 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Bayonet \| Stained | $165.28 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $133.41 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Bayonet \| Night | $138.00 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $307.52 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $132.28 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $137.17 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $184.15 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Bayonet \| Fade | $379.77 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $120.19 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $246.15 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $240.49 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $140.00 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Flip Knife | $187.51 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $132.66 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $109.09 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Flip Knife \| Night | $119.62 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $268.77 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $129.62 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $108.57 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $194.94 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $320.00 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $107.57 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $202.00 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $169.99 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $123.08 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Karambit | $1115.22 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Karambit \| Stained | $645.30 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $439.92 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Karambit \| Night | $591.04 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1087.80 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Karambit \| Scorched | $476.28 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $402.06 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $745.00 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $462.96 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $819.67 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $828.60 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $497.68 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Gut Knife | $65.00 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $53.36 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $47.15 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Gut Knife \| Night | $44.46 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $114.51 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $48.68 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $39.90 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $64.11 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $134.98 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $44.00 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $71.11 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $103.56 | Steam Community Market |
+| Operation Phoenix Weapon Case | Weapon Case | 2014-02-20 | $4.28 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $49.34 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ M9 Bayonet | $725.00 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $415.00 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $402.06 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $345.00 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1027.58 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $308.82 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $311.46 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $488.99 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1096.53 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $310.74 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $529.83 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $577.96 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $339.51 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Bayonet | $231.47 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Bayonet \| Stained | $165.28 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $133.41 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Bayonet \| Night | $138.00 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $307.52 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $132.28 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $137.17 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $184.15 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Bayonet \| Fade | $379.77 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $120.19 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $246.15 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $240.49 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $140.00 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Flip Knife | $187.51 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $132.66 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $109.09 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Flip Knife \| Night | $119.62 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $268.77 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $129.62 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $108.57 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $194.94 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $320.00 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $107.57 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $202.00 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $169.99 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $123.08 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Karambit | $1115.22 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Karambit \| Stained | $645.30 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $439.92 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Karambit \| Night | $591.04 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1087.80 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Karambit \| Scorched | $476.28 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $402.06 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $745.00 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $462.96 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $819.67 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $828.60 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $497.68 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Gut Knife | $65.00 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $53.36 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $47.15 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Gut Knife \| Night | $44.46 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $114.51 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $48.68 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $39.90 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $64.11 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $134.98 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $44.00 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $71.11 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $103.56 | Steam Community Market |
+| eSports 2013 Winter Case | Weapon Case | 2013-12-18 | $12.74 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $49.34 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ M9 Bayonet | $725.00 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $415.00 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $402.06 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $345.00 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1027.58 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $308.82 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $311.46 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $488.99 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1096.53 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $310.74 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $529.83 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $577.96 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $339.51 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Bayonet | $231.47 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Bayonet \| Stained | $165.28 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $133.41 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Bayonet \| Night | $138.00 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $307.52 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $132.28 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $137.17 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $184.15 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Bayonet \| Fade | $379.77 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $120.19 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $246.15 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $240.49 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $140.00 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Flip Knife | $187.51 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $132.66 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $109.09 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Flip Knife \| Night | $119.62 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $268.77 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $129.62 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $108.57 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $194.94 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $320.00 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $107.57 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $202.00 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $169.99 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $123.08 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Karambit | $1115.22 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Karambit \| Stained | $645.30 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $439.92 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Karambit \| Night | $591.04 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1087.80 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Karambit \| Scorched | $476.28 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $402.06 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $745.00 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $462.96 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $819.67 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $828.60 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $497.68 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Gut Knife | $65.00 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $53.36 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $47.15 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Gut Knife \| Night | $44.46 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $114.51 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $48.68 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $39.90 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $64.11 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $134.98 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $44.00 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $71.11 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $103.56 | Steam Community Market |
+| CS:GO Weapon Case 2 | Weapon Case | 2013-11-08 | $20.39 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $49.34 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ M9 Bayonet | $725.00 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $415.00 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $402.06 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $345.00 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1027.58 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $308.82 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $311.46 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $488.99 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1096.53 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $310.74 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $529.83 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $577.96 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $339.51 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Bayonet | $231.47 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Bayonet \| Stained | $165.28 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $133.41 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Bayonet \| Night | $138.00 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $307.52 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $132.28 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $137.17 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $184.15 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Bayonet \| Fade | $379.77 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $120.19 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $246.15 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $240.49 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $140.00 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Flip Knife | $187.51 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $132.66 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $109.09 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Flip Knife \| Night | $119.62 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $268.77 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $129.62 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $108.57 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $194.94 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $320.00 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $107.57 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $202.00 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $169.99 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $123.08 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Karambit | $1115.22 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Karambit \| Stained | $645.30 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $439.92 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Karambit \| Night | $591.04 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1087.80 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Karambit \| Scorched | $476.28 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $402.06 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $745.00 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $462.96 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $819.67 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $828.60 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $497.68 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Gut Knife | $65.00 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $53.36 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $47.15 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Gut Knife \| Night | $44.46 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $114.51 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $48.68 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $39.90 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $64.11 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $134.98 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $44.00 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $71.11 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $103.56 | Steam Community Market |
+| eSports 2013 Case | Weapon Case | 2013-10-09 | $47.80 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $49.34 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ M9 Bayonet | $725.00 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $415.00 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $402.06 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $345.00 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1027.58 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $308.82 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $311.46 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $488.99 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1096.53 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $310.74 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $529.83 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $577.96 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $339.51 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Bayonet | $231.47 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Bayonet \| Stained | $165.28 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $133.41 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Bayonet \| Night | $138.00 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $307.52 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $132.28 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $137.17 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $184.15 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Bayonet \| Fade | $379.77 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $120.19 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $246.15 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $240.49 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $140.00 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Flip Knife | $187.51 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $132.66 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $109.09 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Flip Knife \| Night | $119.62 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $268.77 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $129.62 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $108.57 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $194.94 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $320.00 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $107.57 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $202.00 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $169.99 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $123.08 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Karambit | $1115.22 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Karambit \| Stained | $645.30 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $439.92 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Karambit \| Night | $591.04 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1087.80 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Karambit \| Scorched | $476.28 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $402.06 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $745.00 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $462.96 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $819.67 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $828.60 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $497.68 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Gut Knife | $65.00 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $53.36 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $47.15 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Gut Knife \| Night | $44.46 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $114.51 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $48.68 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $39.90 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $64.11 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $134.98 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $44.00 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $71.11 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $103.56 | Steam Community Market |
+| Operation Bravo Case | Weapon Case | 2013-09-19 | $69.00 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $49.34 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ M9 Bayonet | $725.00 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Stained | $415.00 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Boreal Forest | $402.06 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Night | $345.00 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Slaughter | $1027.58 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Scorched | $308.82 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Forest DDPAT | $311.46 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Crimson Web | $488.99 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Fade | $1096.53 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Safari Mesh | $310.74 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Blue Steel | $529.83 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Case Hardened | $577.96 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ M9 Bayonet \| Urban Masked | $339.51 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Bayonet | $231.47 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Bayonet \| Stained | $165.28 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Bayonet \| Boreal Forest | $133.41 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Bayonet \| Night | $138.00 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Bayonet \| Slaughter | $307.52 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Bayonet \| Scorched | $132.28 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Bayonet \| Forest DDPAT | $137.17 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Bayonet \| Crimson Web | $184.15 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Bayonet \| Fade | $379.77 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Bayonet \| Safari Mesh | $120.19 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Bayonet \| Blue Steel | $246.15 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Bayonet \| Case Hardened | $240.49 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Bayonet \| Urban Masked | $140.00 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Flip Knife | $187.51 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Flip Knife \| Stained | $132.66 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Flip Knife \| Boreal Forest | $109.09 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Flip Knife \| Night | $119.62 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Flip Knife \| Slaughter | $268.77 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Flip Knife \| Scorched | $129.62 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Flip Knife \| Forest DDPAT | $108.57 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Flip Knife \| Crimson Web | $194.94 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Flip Knife \| Fade | $320.00 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Flip Knife \| Safari Mesh | $107.57 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Flip Knife \| Blue Steel | $202.00 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Flip Knife \| Case Hardened | $169.99 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Flip Knife \| Urban Masked | $123.08 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Karambit | $1115.22 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Karambit \| Stained | $645.30 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Karambit \| Boreal Forest | $439.92 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Karambit \| Night | $591.04 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Karambit \| Slaughter | $1087.80 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Karambit \| Scorched | $476.28 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Karambit \| Forest DDPAT | $402.06 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Karambit \| Crimson Web | $745.00 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Karambit \| Fade | $1581.68 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Karambit \| Safari Mesh | $462.96 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Karambit \| Blue Steel | $819.67 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Karambit \| Case Hardened | $828.60 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Karambit \| Urban Masked | $497.68 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Gut Knife | $65.00 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Gut Knife \| Stained | $53.36 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Gut Knife \| Boreal Forest | $47.15 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Gut Knife \| Night | $44.46 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Gut Knife \| Slaughter | $114.51 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Gut Knife \| Scorched | $48.68 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Gut Knife \| Forest DDPAT | $39.90 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Gut Knife \| Crimson Web | $64.11 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Gut Knife \| Fade | $134.98 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Gut Knife \| Safari Mesh | $44.00 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Gut Knife \| Blue Steel | $71.11 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Gut Knife \| Case Hardened | $103.56 | Steam Community Market |
+| CS:GO Weapon Case | Weapon Case | 2013-08-14 | $120.00 | Rare Special | 0.26% | ★ Gut Knife \| Urban Masked | $49.34 | Steam Community Market |

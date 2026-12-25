@@ -9,105 +9,105 @@ History sources: [Valve’s original Armory release notes](https://store.steampo
 
 | Armory entry | Type | Status | Release date | Credits | Redemption / case price | Rarity | Drop weight | Item | Steam price |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- | ---: |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Covert | 0.26% | AK-47 \| Consequence of the Jinn | $186.56 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Covert | 0.26% | AWP \| Sovereign Flame | $156.36 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Classified | 0.64% | Desert Eagle \| Eastern Enigma | $22.02 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Classified | 0.64% | M4A4 \| Falak | $34.80 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Restricted | 3.2% | AUG \| Lapis Lazuli | $3.70 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Restricted | 3.2% | Glock-18 \| Ifrit Lattice | $3.77 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Restricted | 3.2% | P250 \| Lotus Imprint | $3.81 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | FAMAS \| Snake Song | $0.45 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | MAC-10 \| Arabesque Mosaic | $0.45 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | Sawed-Off \| Lunar Wyrm | $0.41 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | Tec-9 \| Sultan | $1.17 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | PP-Bizon \| Traitor | $0.07 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | Dual Berettas \| Mystic Conjunction | $0.07 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | Five-SeveN \| Desert Seal | $0.07 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | MP9 \| Dune Asp | $0.07 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | Nova \| Morning Sun | $0.07 |
-| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | SCAR-20 \| Sirocco Script | $0.06 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Covert | 0.26% | AK-47 \| AUTOEXEC | $232.03 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Covert | 0.26% | Glock-18 \| Ghost Protocol | $220.44 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Classified | 0.64% | M4A1-S \| Fatal Glitch | $27.85 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Classified | 0.64% | USP-S \| Spiral Glitch | $30.17 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Restricted | 3.2% | AWP \| Black Box | $6.36 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Restricted | 3.2% | CZ75-Auto \| Hydraulics | $3.76 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Restricted | 3.2% | Nova \| Smart Gun | $4.71 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | AUG \| Signal Scanner | $0.44 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | M4A4 \| Dark Operative | $0.59 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | MP9 \| Spy Prototype | $0.44 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | R8 Revolver \| Monarch | $0.45 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | FAMAS \| Corp Defense | $0.06 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | MAC-10 \| Video Cam | $0.07 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | MP7 \| Base-2 | $0.08 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | SCAR-20 \| Arctic Camo Panels | $0.07 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | Tec-9 \| Perimeter | $0.08 |
-| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | XM1014 \| Black Site | $0.06 |
-| AK-47 \| Aphrodite | Limited Edition | active | 2026-01-21 | 125 | $49.97 | Covert | 100% | AK-47 \| Aphrodite | $18.56 |
-| M4A1-S \| Solitude | Limited Edition | retired | 2025-08-14 | 25 | $9.99 | Classified | 100% | M4A1-S \| Solitude | $2.05 |
-| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Covert | 0.26% | AWP \| LongDog | $96.30 |
-| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Classified | 0.64% | M4A4 \| Hellish | $22.98 |
-| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Classified | 0.64% | MP9 \| Latte Rush | $15.16 |
-| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Restricted | 3.2% | MAC-10 \| Derailment | $2.49 |
-| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Restricted | 3.2% | Zeus x27 \| Charged Up | $2.45 |
-| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Restricted | 3.2% | Tec-9 \| Whiteout | $3.35 |
-| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Mil-Spec | 15.98% | FAMAS \| 2A2F | $0.27 |
-| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Mil-Spec | 15.98% | Glock-18 \| Green Line | $0.41 |
-| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Mil-Spec | 15.98% | UMP-45 \| Late Night Transit | $0.34 |
-| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Mil-Spec | 15.98% | XM1014 \| Run Run Run | $0.23 |
-| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Industrial Grade | 79.92% | AUG \| Steel Sentinel | $0.07 |
-| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Industrial Grade | 79.92% | CZ75-Auto \| Copper Fiber | $0.06 |
-| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Industrial Grade | 79.92% | Galil AR \| Green Apple | $0.10 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Covert | 0.26% | AK-47 \| Consequence of the Jinn | $444.17 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Covert | 0.26% | AWP \| Sovereign Flame | $259.99 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Classified | 0.64% | Desert Eagle \| Eastern Enigma | $44.00 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Classified | 0.64% | M4A4 \| Falak | $87.00 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Restricted | 3.2% | AUG \| Lapis Lazuli | $8.46 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Restricted | 3.2% | Glock-18 \| Ifrit Lattice | $8.02 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Restricted | 3.2% | P250 \| Lotus Imprint | $8.36 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | FAMAS \| Snake Song | $1.15 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | MAC-10 \| Arabesque Mosaic | $1.15 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | Sawed-Off \| Lunar Wyrm | $1.05 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | Tec-9 \| Sultan | $1.27 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | PP-Bizon \| Traitor | $0.11 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | Dual Berettas \| Mystic Conjunction | $0.11 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | Five-SeveN \| Desert Seal | $0.11 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | MP9 \| Dune Asp | $0.11 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | Nova \| Morning Sun | $0.11 |
+| The Arabesque Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | SCAR-20 \| Sirocco Script | $0.12 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Covert | 0.26% | AK-47 \| AUTOEXEC | $440.00 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Covert | 0.26% | Glock-18 \| Ghost Protocol | $321.10 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Classified | 0.64% | M4A1-S \| Fatal Glitch | $69.42 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Classified | 0.64% | USP-S \| Spiral Glitch | $67.00 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Restricted | 3.2% | AWP \| Black Box | $8.81 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Restricted | 3.2% | CZ75-Auto \| Hydraulics | $7.90 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Restricted | 3.2% | Nova \| Smart Gun | $7.78 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | AUG \| Signal Scanner | $1.18 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | M4A4 \| Dark Operative | $1.12 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | MP9 \| Spy Prototype | $1.08 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Mil-Spec | 15.98% | R8 Revolver \| Monarch | $1.11 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | FAMAS \| Corp Defense | $0.14 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | MAC-10 \| Video Cam | $0.14 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | MP7 \| Base-2 | $0.12 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | SCAR-20 \| Arctic Camo Panels | $0.12 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | Tec-9 \| Perimeter | $0.12 |
+| The Spy Tech Collection | Weapon Collection | active | 2026-07-08 | 4 | $1.60 | Industrial Grade | 79.92% | XM1014 \| Black Site | $0.12 |
+| AK-47 \| Aphrodite | Limited Edition | active | 2026-01-21 | 125 | $49.97 | Covert | 100% | AK-47 \| Aphrodite | $18.23 |
+| M4A1-S \| Solitude | Limited Edition | retired | 2025-08-14 | 25 | $9.99 | Classified | 100% | M4A1-S \| Solitude | $1.49 |
+| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Covert | 0.26% | AWP \| LongDog | $81.99 |
+| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Classified | 0.64% | M4A4 \| Hellish | $22.36 |
+| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Classified | 0.64% | MP9 \| Latte Rush | $10.28 |
+| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Restricted | 3.2% | MAC-10 \| Derailment | $1.96 |
+| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Restricted | 3.2% | Zeus x27 \| Charged Up | $2.08 |
+| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Restricted | 3.2% | Tec-9 \| Whiteout | $3.31 |
+| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Mil-Spec | 15.98% | FAMAS \| 2A2F | $0.24 |
+| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Mil-Spec | 15.98% | Glock-18 \| Green Line | $0.30 |
+| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Mil-Spec | 15.98% | UMP-45 \| Late Night Transit | $0.23 |
+| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Mil-Spec | 15.98% | XM1014 \| Run Run Run | $0.19 |
+| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Industrial Grade | 79.92% | AUG \| Steel Sentinel | $0.05 |
+| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Industrial Grade | 79.92% | CZ75-Auto \| Copper Fiber | $0.05 |
+| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Industrial Grade | 79.92% | Galil AR \| Green Apple | $0.08 |
 | The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Industrial Grade | 79.92% | Nova \| Rain Station | $0.05 |
-| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Industrial Grade | 79.92% | P250 \| Constructivist | $0.06 |
-| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Industrial Grade | 79.92% | P90 \| Straight Dimes | $0.06 |
-| XM1014 \| Solitude | Limited Edition | retired | 2025-03-31 | 15 | $6.00 | Restricted | 100% | XM1014 \| Solitude | $0.94 |
-| Desert Eagle \| Heat Treated | Limited Edition | retired | 2024-10-02 | 25 | $9.99 | Classified | 100% | Desert Eagle \| Heat Treated | $1.88 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Covert | 0.26% | AWP \| CMYK | $243.37 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Classified | 0.64% | AUG \| Lil' Pig | $39.10 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Classified | 0.64% | Desert Eagle \| Starcade | $52.21 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | CZ75-Auto \| Slalom | $7.83 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | M4A4 \| Polysoup | $12.88 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | P90 \| Attack Vector | $7.21 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | AK-47 \| Crossfade | $2.86 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | SCAR-20 \| Wild Berry | $1.39 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | SG 553 \| Berry Gel Coat | $1.36 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | XM1014 \| Halftone Shift | $1.44 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | FAMAS \| Halftone Wash | $0.20 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | Galil AR \| NV | $0.20 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | P2000 \| Coral Halftone | $0.22 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | M249 \| Spectrogram | $0.19 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | MP7 \| Astrolabe | $0.26 |
-| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | SSG 08 \| Halftone Whorl | $0.19 |
-| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Covert | 0.26% | AK-47 \| B the Monster | $120.54 |
-| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Classified | 0.64% | AWP \| Crakow! | $31.28 |
-| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Classified | 0.64% | Zeus x27 \| Dragon Snore | $15.20 |
-| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | AUG \| Eye of Zapems | $2.53 |
-| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | Dual Berettas \| Sweet Little Angels | $2.60 |
-| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | XM1014 \| Monster Melt | $2.89 |
-| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | Galil AR \| Metallic Squeezer | $0.23 |
-| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | Glock-18 \| Teal Graf | $0.27 |
+| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Industrial Grade | 79.92% | P250 \| Constructivist | $0.05 |
+| The Train 2025 Collection | Weapon Collection | retired | 2025-03-31 | 4 | $1.60 | Industrial Grade | 79.92% | P90 \| Straight Dimes | $0.05 |
+| XM1014 \| Solitude | Limited Edition | retired | 2025-03-31 | 15 | $6.00 | Restricted | 100% | XM1014 \| Solitude | $0.48 |
+| Desert Eagle \| Heat Treated | Limited Edition | retired | 2024-10-02 | 25 | $9.99 | Classified | 100% | Desert Eagle \| Heat Treated | $1.18 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Covert | 0.26% | AWP \| CMYK | $186.36 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Classified | 0.64% | AUG \| Lil' Pig | $30.66 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Classified | 0.64% | Desert Eagle \| Starcade | $42.00 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | CZ75-Auto \| Slalom | $5.45 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | M4A4 \| Polysoup | $8.78 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | P90 \| Attack Vector | $6.41 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | AK-47 \| Crossfade | $2.10 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | SCAR-20 \| Wild Berry | $0.87 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | SG 553 \| Berry Gel Coat | $0.85 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | XM1014 \| Halftone Shift | $0.84 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | FAMAS \| Halftone Wash | $0.13 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | Galil AR \| NV | $0.14 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | P2000 \| Coral Halftone | $0.14 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | M249 \| Spectrogram | $0.13 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | MP7 \| Astrolabe | $0.15 |
+| The Graphic Design Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | SSG 08 \| Halftone Whorl | $0.14 |
+| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Covert | 0.26% | AK-47 \| B the Monster | $90.92 |
+| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Classified | 0.64% | AWP \| Crakow! | $27.32 |
+| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Classified | 0.64% | Zeus x27 \| Dragon Snore | $10.97 |
+| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | AUG \| Eye of Zapems | $2.01 |
+| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | Dual Berettas \| Sweet Little Angels | $2.12 |
+| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | XM1014 \| Monster Melt | $2.12 |
+| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | Galil AR \| Metallic Squeezer | $0.18 |
+| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | Glock-18 \| Teal Graf | $0.17 |
 | The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | MAC-10 \| Pipsqueak | $0.34 |
-| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | Nova \| Wurst Hölle | $0.31 |
-| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | Desert Eagle \| Tilted | $0.19 |
-| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | Five-SeveN \| Midnight Paintover | $0.06 |
-| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | M4A1-S \| Wash me plz | $0.11 |
-| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | MP5-SD \| Neon Squeezer | $0.13 |
-| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | Negev \| Wall Bang | $0.07 |
+| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | Nova \| Wurst Hölle | $0.25 |
+| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | Desert Eagle \| Tilted | $0.18 |
+| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | Five-SeveN \| Midnight Paintover | $0.05 |
+| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | M4A1-S \| Wash me plz | $0.09 |
+| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | MP5-SD \| Neon Squeezer | $0.09 |
+| The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | Negev \| Wall Bang | $0.05 |
 | The Overpass 2024 Collection | Weapon Collection | active | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | P90 \| Wash me | $0.05 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Covert | 0.26% | M4A1-S \| Fade | $262.28 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Classified | 0.64% | Galil AR \| Rainbow Spoon | $29.24 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Classified | 0.64% | Glock-18 \| AXIA | $29.27 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | Five-SeveN \| Heat Treated | $3.27 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | MP9 \| Arctic Tri-Tone | $3.11 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | UMP-45 \| Crimson Foil | $3.02 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | Nova \| Yorkshire | $0.38 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | P250 \| Small Game | $0.37 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | SSG 08 \| Zeno | $0.41 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | USP-S \| Alpine Camo | $0.41 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | AK-47 \| Olive Polycam | $0.13 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | PP-Bizon \| Cold Cell | $0.07 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | FAMAS \| Half Sleeve | $0.07 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | MAG-7 \| Wildwood | $0.06 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | MP5-SD \| Savannah Halftone | $0.13 |
-| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | Tec-9 \| Tiger Stencil | $0.06 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Covert | 0.26% | M4A1-S \| Fade | $199.00 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Classified | 0.64% | Galil AR \| Rainbow Spoon | $21.94 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Classified | 0.64% | Glock-18 \| AXIA | $22.05 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | Five-SeveN \| Heat Treated | $2.35 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | MP9 \| Arctic Tri-Tone | $2.49 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Restricted | 3.2% | UMP-45 \| Crimson Foil | $2.39 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | Nova \| Yorkshire | $0.28 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | P250 \| Small Game | $0.26 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | SSG 08 \| Zeno | $0.30 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Mil-Spec | 15.98% | USP-S \| Alpine Camo | $0.34 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | AK-47 \| Olive Polycam | $0.10 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | PP-Bizon \| Cold Cell | $0.05 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | FAMAS \| Half Sleeve | $0.05 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | MAG-7 \| Wildwood | $0.05 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | MP5-SD \| Savannah Halftone | $0.08 |
+| The Sport & Field Collection | Weapon Collection | retired | 2024-10-02 | 4 | $1.60 | Industrial Grade | 79.92% | Tec-9 \| Tiger Stencil | $0.05 |

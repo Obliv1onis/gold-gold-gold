@@ -7,290 +7,290 @@ Complete priced simulator contents for 26 containers.
 
 | Container | Container type | Release date | Container price | Rarity | Drop weight | Item | Item price | Price source |
 | --- | --- | --- | ---: | --- | ---: | --- | ---: | --- |
-| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $3.20 | High Grade | 100% | Music Kit \| Adam Beyer, Red Room | $0.60 | Catalogue reference |
-| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $3.20 | High Grade | 100% | Music Kit \| Ghost, Skeletá | $0.60 | Catalogue reference |
-| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $3.20 | High Grade | 100% | Music Kit \| HEALTH, RAT WARS | $0.60 | Catalogue reference |
-| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $3.20 | High Grade | 100% | Music Kit \| James and the Cold Gun, Chewing Glass | $0.60 | Catalogue reference |
-| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $3.20 | High Grade | 100% | Music Kit \| Jonathan Young, Starship Velociraptor | $0.60 | Catalogue reference |
-| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $3.20 | High Grade | 100% | Music Kit \| Juelz, Floorspace | $0.60 | Catalogue reference |
-| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $3.20 | High Grade | 100% | Music Kit \| Killer Mike, MICHAEL | $0.60 | Catalogue reference |
-| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $3.20 | High Grade | 100% | Music Kit \| PVRIS, Evergreen | $0.60 | Catalogue reference |
-| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $3.20 | High Grade | 100% | Music Kit \| Selective Response, No Love Only Pleasure | $0.60 | Catalogue reference |
-| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $3.20 | High Grade | 100% | Music Kit \| Tigercub, The Perfume of Decay | $0.60 | Catalogue reference |
-| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $5.45 | High Grade | 100% | StatTrak™ Music Kit \| Adam Beyer, Red Room | $0.60 | Catalogue reference |
-| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $5.45 | High Grade | 100% | StatTrak™ Music Kit \| Ghost, Skeletá | $0.60 | Catalogue reference |
-| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $5.45 | High Grade | 100% | StatTrak™ Music Kit \| HEALTH, RAT WARS | $0.60 | Catalogue reference |
-| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $5.45 | High Grade | 100% | StatTrak™ Music Kit \| James and the Cold Gun, Chewing Glass | $0.60 | Catalogue reference |
-| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $5.45 | High Grade | 100% | StatTrak™ Music Kit \| Jonathan Young, Starship Velociraptor | $0.60 | Catalogue reference |
-| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $5.45 | High Grade | 100% | StatTrak™ Music Kit \| Juelz, Floorspace | $0.60 | Catalogue reference |
-| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $5.45 | High Grade | 100% | StatTrak™ Music Kit \| Killer Mike, MICHAEL | $0.60 | Catalogue reference |
-| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $5.45 | High Grade | 100% | StatTrak™ Music Kit \| PVRIS, Evergreen | $0.60 | Catalogue reference |
-| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $5.45 | High Grade | 100% | StatTrak™ Music Kit \| Selective Response, No Love Only Pleasure | $0.60 | Catalogue reference |
-| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $5.45 | High Grade | 100% | StatTrak™ Music Kit \| Tigercub, The Perfume of Decay | $0.60 | Catalogue reference |
-| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | Music Kit \| Matt Levine, Agency | $0.10 | Catalogue reference |
-| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | Music Kit \| Tree Adams, Seventh Moon | $0.10 | Catalogue reference |
-| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | Music Kit \| Ben Bromfield, Rabbit Hole | $0.10 | Catalogue reference |
-| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | Music Kit \| Tim Huling, Devil's Paintbrush | $0.10 | Catalogue reference |
-| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | Music Kit \| Dren McDonald, Coffee! Kofe! Kahveh! | $0.10 | Catalogue reference |
-| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | Music Kit \| Sam Marshall, Clutch | $0.10 | Catalogue reference |
-| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | Music Kit \| Austin Wintory, The Devil Went Clubbing In Georgia | $0.10 | Catalogue reference |
-| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | Music Kit \| Daniel Sadowski, Dead Shot | $0.10 | Catalogue reference |
-| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | StatTrak™ Music Kit \| Matt Levine, Agency | $0.10 | Catalogue reference |
-| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | StatTrak™ Music Kit \| Tree Adams, Seventh Moon | $0.10 | Catalogue reference |
-| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | StatTrak™ Music Kit \| Ben Bromfield, Rabbit Hole | $0.10 | Catalogue reference |
-| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | StatTrak™ Music Kit \| Tim Huling, Devil's Paintbrush | $0.10 | Catalogue reference |
-| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | StatTrak™ Music Kit \| Dren McDonald, Coffee! Kofe! Kahveh! | $0.10 | Catalogue reference |
-| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | StatTrak™ Music Kit \| Sam Marshall, Clutch | $0.10 | Catalogue reference |
-| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | StatTrak™ Music Kit \| Austin Wintory, The Devil Went Clubbing In Georgia | $0.10 | Catalogue reference |
-| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $0.99 | High Grade | 100% | StatTrak™ Music Kit \| Daniel Sadowski, Dead Shot | $0.10 | Catalogue reference |
-| NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $3.40 | High Grade | 100% | Music Kit \| DRYDEN, Feel The Power | $0.60 | Catalogue reference |
-| NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $3.40 | High Grade | 100% | Music Kit \| ISOxo, inhuman | $0.60 | Catalogue reference |
-| NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $3.40 | High Grade | 100% | Music Kit \| KILL SCRIPT, All Night | $0.60 | Catalogue reference |
-| NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $3.40 | High Grade | 100% | Music Kit \| Knock2, Make U SWEAT! | $0.60 | Catalogue reference |
-| NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $3.40 | High Grade | 100% | Music Kit \| Rad Cat, Reason | $0.60 | Catalogue reference |
-| NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $3.40 | High Grade | 100% | Music Kit \| TWERL, Ekko & Sidetrack, Under Bright Lights | $0.10 | Catalogue reference |
-| StatTrak™ NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $5.50 | High Grade | 100% | StatTrak™ Music Kit \| DRYDEN, Feel The Power | $0.60 | Catalogue reference |
-| StatTrak™ NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $5.50 | High Grade | 100% | StatTrak™ Music Kit \| ISOxo, inhuman | $0.60 | Catalogue reference |
-| StatTrak™ NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $5.50 | High Grade | 100% | StatTrak™ Music Kit \| KILL SCRIPT, All Night | $0.60 | Catalogue reference |
-| StatTrak™ NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $5.50 | High Grade | 100% | StatTrak™ Music Kit \| Knock2, Make U SWEAT! | $0.60 | Catalogue reference |
-| StatTrak™ NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $5.50 | High Grade | 100% | StatTrak™ Music Kit \| Rad Cat, Reason | $0.60 | Catalogue reference |
-| StatTrak™ NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $5.50 | High Grade | 100% | StatTrak™ Music Kit \| TWERL and Ekko & Sidetrack, Under Bright Lights | $0.60 | Catalogue reference |
-| Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $3.40 | High Grade | 100% | Music Kit \| 3kliksphilip, Heading for the Source | $0.60 | Catalogue reference |
-| Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $3.40 | High Grade | 100% | Music Kit \| Humanity's Last Breath, Void | $0.60 | Catalogue reference |
-| Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $3.40 | High Grade | 100% | Music Kit \| Juelz, Shooters | $0.60 | Catalogue reference |
-| Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $3.40 | High Grade | 100% | Music Kit \| Knock2, dashstar* | $0.60 | Catalogue reference |
-| Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $3.40 | High Grade | 100% | Music Kit \| Meechy Darko, Gothic Luxury | $0.60 | Catalogue reference |
-| Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $3.40 | High Grade | 100% | Music Kit \| Sullivan King, Lock Me Up | $0.60 | Catalogue reference |
-| StatTrak™ Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $5.90 | High Grade | 100% | StatTrak™ Music Kit \| 3kliksphilip, Heading for the Source | $0.60 | Catalogue reference |
-| StatTrak™ Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $5.90 | High Grade | 100% | StatTrak™ Music Kit \| Humanity's Last Breath, Void | $0.60 | Catalogue reference |
-| StatTrak™ Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $5.90 | High Grade | 100% | StatTrak™ Music Kit \| Juelz, Shooters | $0.60 | Catalogue reference |
-| StatTrak™ Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $5.90 | High Grade | 100% | StatTrak™ Music Kit \| Knock2, dashstar* | $0.60 | Catalogue reference |
-| StatTrak™ Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $5.90 | High Grade | 100% | StatTrak™ Music Kit \| Meechy Darko, Gothic Luxury | $0.60 | Catalogue reference |
-| StatTrak™ Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $5.90 | High Grade | 100% | StatTrak™ Music Kit \| Sullivan King, Lock Me Up | $0.60 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Team Spirit (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Astralis (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | paiN Gaming (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | ENCE (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | BIG (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Movistar Riders (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Heroic (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | MOUZ (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | PGL (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Team Spirit \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Astralis \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | paiN Gaming \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | ENCE \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | BIG \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Movistar Riders \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Heroic \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | MOUZ \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | PGL \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Sharks Esports (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Tyloo (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Renegades (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Entropiq (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | GODSENT (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Virtus.Pro (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Copenhagen Flames (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | FaZe Clan (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | PGL (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Sharks Esports \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Tyloo \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Renegades \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Entropiq \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | GODSENT \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Virtus.Pro \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Copenhagen Flames \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | FaZe Clan \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | PGL \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Ninjas in Pyjamas (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | FURIA (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Natus Vincere (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Vitality (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Team Liquid (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Gambit Gaming (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | G2 Esports (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | Evil Geniuses (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | Remarkable | 16.6615% | PGL (Gold) \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Ninjas in Pyjamas \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | FURIA \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Natus Vincere \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Vitality \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Team Liquid \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Gambit Gaming \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | G2 Esports \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | Evil Geniuses \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $0.99 | High Grade | 83.3385% | PGL \| Stockholm 2021 | $0.10 | Catalogue reference |
-| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | Exotic | 3.2307% | Elder God | $0.10 | Catalogue reference |
-| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | Exotic | 3.2307% | Bayonet Frog | $0.10 | Catalogue reference |
-| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | Exotic | 3.2307% | Aquatic Offensive | $0.10 | Catalogue reference |
-| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | Remarkable | 16.1232% | Death From Below | $0.10 | Catalogue reference |
-| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | Remarkable | 16.1232% | Dead Men | $0.10 | Catalogue reference |
-| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | Remarkable | 16.1232% | Meal Time | $0.10 | Catalogue reference |
-| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | Remarkable | 16.1232% | Sunset Wave | $0.10 | Catalogue reference |
-| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | High Grade | 80.6461% | Abandon Hope | $0.10 | Catalogue reference |
-| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | High Grade | 80.6461% | Anchors Aweigh | $0.10 | Catalogue reference |
-| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | High Grade | 80.6461% | Cruising Ray | $0.10 | Catalogue reference |
-| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | High Grade | 80.6461% | Mad Sushi | $0.10 | Catalogue reference |
-| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | High Grade | 80.6461% | Giant Squid | $0.10 | Catalogue reference |
-| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | High Grade | 80.6461% | El Pirata | $0.10 | Catalogue reference |
-| StatTrak™ Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $5.85 | High Grade | 100% | StatTrak™ Music Kit \| Austin Wintory, Mocha Petal | $0.60 | Catalogue reference |
-| StatTrak™ Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $5.85 | High Grade | 100% | StatTrak™ Music Kit \| Chipzel, ~Yellow Magic~ | $0.60 | Catalogue reference |
-| StatTrak™ Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $5.85 | High Grade | 100% | StatTrak™ Music Kit \| Freaky DNA, Vici | $0.60 | Catalogue reference |
-| StatTrak™ Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $5.85 | High Grade | 100% | StatTrak™ Music Kit \| Jesse Harlin, Astro Bellum | $0.60 | Catalogue reference |
-| StatTrak™ Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $5.85 | High Grade | 100% | StatTrak™ Music Kit \| Laura Shigihara: Work Hard, Play Hard | $0.10 | Catalogue reference |
-| StatTrak™ Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $5.85 | High Grade | 100% | StatTrak™ Music Kit \| Sarah Schachner, KOLIBRI | $0.60 | Catalogue reference |
-| Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $3.70 | High Grade | 100% | Music Kit \| Austin Wintory, Mocha Petal | $0.60 | Catalogue reference |
-| Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $3.70 | High Grade | 100% | Music Kit \| Chipzel, ~Yellow Magic~ | $0.60 | Catalogue reference |
-| Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $3.70 | High Grade | 100% | Music Kit \| Freaky DNA, Vici | $0.60 | Catalogue reference |
-| Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $3.70 | High Grade | 100% | Music Kit \| Jesse Harlin, Astro Bellum | $0.60 | Catalogue reference |
-| Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $3.70 | High Grade | 100% | Music Kit \| Laura Shigihara: Work Hard, Play Hard | $0.10 | Catalogue reference |
-| Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $3.70 | High Grade | 100% | Music Kit \| Sarah Schachner, KOLIBRI | $0.60 | Catalogue reference |
-| Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $3.20 | High Grade | 100% | Music Kit \| Austin Wintory, Bachram | $0.60 | Catalogue reference |
-| Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $3.20 | High Grade | 100% | Music Kit \| Dren, Gunman Taco Truck | $0.60 | Catalogue reference |
-| Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $3.20 | High Grade | 100% | Music Kit \| Daniel Sadowski, Eye of the Dragon | $0.60 | Catalogue reference |
-| Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $3.20 | High Grade | 100% | Music Kit \| Tree Adams and Ben Bromfield, M.U.D.D. FORCE | $0.60 | Catalogue reference |
-| Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $3.20 | High Grade | 100% | Music Kit \| Tim Huling, Neo Noir | $0.60 | Catalogue reference |
-| Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $3.20 | High Grade | 100% | Music Kit \| Sam Marshall, Bodacious | $0.60 | Catalogue reference |
-| Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $3.20 | High Grade | 100% | Music Kit \| Matt Levine, Drifter | $0.60 | Catalogue reference |
-| StatTrak™ Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $5.60 | High Grade | 100% | StatTrak™ Music Kit \| Austin Wintory, Bachram | $0.60 | Catalogue reference |
-| StatTrak™ Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $5.60 | High Grade | 100% | StatTrak™ Music Kit \| Dren, Gunman Taco Truck | $0.60 | Catalogue reference |
-| StatTrak™ Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $5.60 | High Grade | 100% | StatTrak™ Music Kit \| Daniel Sadowski, Eye of the Dragon | $0.60 | Catalogue reference |
-| StatTrak™ Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $5.60 | High Grade | 100% | StatTrak™ Music Kit \| Tree Adams and Ben Bromfield, M.U.D.D. FORCE | $0.60 | Catalogue reference |
-| StatTrak™ Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $5.60 | High Grade | 100% | StatTrak™ Music Kit \| Tim Huling, Neo Noir | $0.60 | Catalogue reference |
-| StatTrak™ Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $5.60 | High Grade | 100% | StatTrak™ Music Kit \| Sam Marshall, Bodacious | $0.60 | Catalogue reference |
-| StatTrak™ Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $5.60 | High Grade | 100% | StatTrak™ Music Kit \| Matt Levine, Drifter | $0.60 | Catalogue reference |
-| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $0.99 | Extraordinary | 0.64% | Alyx Pin | $0.10 | Catalogue reference |
-| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $0.99 | Extraordinary | 0.64% | Civil Protection Pin | $0.10 | Catalogue reference |
-| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $0.99 | Exotic | 3.21% | Sustenance! Pin | $0.10 | Catalogue reference |
-| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $0.99 | Exotic | 3.21% | Vortigaunt Pin | $0.10 | Catalogue reference |
-| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $0.99 | Remarkable | 16.02% | Headcrab Glyph Pin | $0.10 | Catalogue reference |
-| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $0.99 | Remarkable | 16.02% | Copper Lambda Pin | $0.10 | Catalogue reference |
-| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $0.99 | Remarkable | 16.02% | Health Pin | $0.10 | Catalogue reference |
-| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $0.99 | High Grade | 80.13% | Combine Helmet Pin | $0.10 | Catalogue reference |
-| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $0.99 | High Grade | 80.13% | Black Mesa Pin | $0.10 | Catalogue reference |
-| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $0.99 | High Grade | 80.13% | CMB Pin | $0.10 | Catalogue reference |
-| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $0.99 | High Grade | 80.13% | Lambda Pin | $0.10 | Catalogue reference |
-| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $0.99 | High Grade | 80.13% | City 17 Pin | $0.10 | Catalogue reference |
-| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $2.10 | Exotic | 3.2307% | Copper Lambda | $0.10 | Catalogue reference |
-| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $2.10 | Exotic | 3.2307% | Alyx | $0.10 | Catalogue reference |
-| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $2.10 | Exotic | 3.2307% | Health | $0.10 | Catalogue reference |
-| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $2.10 | Remarkable | 16.1232% | Lambda | $0.10 | Catalogue reference |
-| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $2.10 | Remarkable | 16.1232% | Black Mesa | $0.10 | Catalogue reference |
-| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $2.10 | Remarkable | 16.1232% | Sustenance! | $0.10 | Catalogue reference |
-| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $2.10 | High Grade | 80.6461% | Combine Helmet | $0.10 | Catalogue reference |
-| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $2.10 | High Grade | 80.6461% | Headcrab Glyph | $0.10 | Catalogue reference |
-| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $2.10 | High Grade | 80.6461% | Vortigaunt | $0.10 | Catalogue reference |
-| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $2.10 | High Grade | 80.6461% | CMB | $0.10 | Catalogue reference |
-| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $2.10 | High Grade | 80.6461% | City 17 | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | Exotic | 3.2307% | Rage | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | Exotic | 3.2307% | Dragon | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | Exotic | 3.2307% | The Boss | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | Exotic | 3.2307% | Howl | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | Remarkable | 16.1232% | Danger Zone | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | Remarkable | 16.1232% | Easy Peasy | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | Remarkable | 16.1232% | Chicken Lover | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | Remarkable | 16.1232% | Crazy Banana | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | Remarkable | 16.1232% | Welcome to the Clutch | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | Remarkable | 16.1232% | Koi | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | Remarkable | 16.1232% | Longevity | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | Remarkable | 16.1232% | Vigilance | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | High Grade | 80.6461% | Payback | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | High Grade | 80.6461% | Bravo | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | High Grade | 80.6461% | Phoenix | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | High Grade | 80.6461% | Breakout | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | High Grade | 80.6461% | Vanguard | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | High Grade | 80.6461% | Bloodhound | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | High Grade | 80.6461% | Wildfire | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | High Grade | 80.6461% | Hydra | $0.10 | Catalogue reference |
-| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $4.25 | High Grade | 80.6461% | Shattered Web | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | Exotic | 3.2307% | Metal The Global Elite ★ | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | Exotic | 3.2307% | Metal Silver Demon | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | Remarkable | 16.1232% | Metal Gold Nova | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | Remarkable | 16.1232% | Metal Master Guardian | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | Remarkable | 16.1232% | Metal Legendary Eagle Master ★ | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | Remarkable | 16.1232% | Metal Distinguished Master Guardian ★ | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | Remarkable | 16.1232% | Metal Supreme Master First Class | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Silver | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Gold Nova I | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Gold Nova Master | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Master Guardian I | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Master Guardian Elite | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Distinguished Master Guardian | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Legendary Eagle | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Legendary Eagle Master | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Supreme Master | $0.10 | Catalogue reference |
-| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal The Global Elite | $0.10 | Catalogue reference |
-| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $14.20 | Extraordinary | 0.64% | Howl Pin | $0.10 | Catalogue reference |
-| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $14.20 | Extraordinary | 0.64% | Brigadier General Pin | $0.10 | Catalogue reference |
-| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $14.20 | Exotic | 3.21% | Aces High Pin | $0.10 | Catalogue reference |
-| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $14.20 | Exotic | 3.21% | Hydra Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $14.20 | Remarkable | 16.02% | Inferno 2 Pin | $0.10 | Catalogue reference |
-| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $14.20 | Remarkable | 16.02% | Wildfire Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $14.20 | Remarkable | 16.02% | Easy Peasy Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $14.20 | High Grade | 80.13% | Guardian 3 Pin | $0.10 | Catalogue reference |
-| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $14.20 | High Grade | 80.13% | Canals Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $14.20 | High Grade | 80.13% | Welcome to the Clutch Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $14.20 | High Grade | 80.13% | Death Sentence Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $12.80 | Extraordinary | 0.64% | Chroma Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $12.80 | Extraordinary | 0.64% | Valeria Phoenix Pin | $0.10 | Catalogue reference |
-| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $12.80 | Exotic | 3.21% | Bloodhound Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $12.80 | Exotic | 3.21% | Cache Pin | $0.10 | Catalogue reference |
-| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $12.80 | Remarkable | 16.02% | Office Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $12.80 | Remarkable | 16.02% | Cobblestone Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $12.80 | Remarkable | 16.02% | Overpass Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $12.80 | High Grade | 80.13% | Guardian 2 Pin | $0.10 | Catalogue reference |
-| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $12.80 | High Grade | 80.13% | Bravo Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $12.80 | High Grade | 80.13% | Baggage Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $12.80 | High Grade | 80.13% | Phoenix Pin | $1.00 | Catalogue reference |
-| StatTrak™ Radicals Box | Music Kit Boxes | 2016-08-16 | $6.15 | High Grade | 100% | StatTrak™ Music Kit \| Beartooth, Aggressive | $0.60 | Catalogue reference |
-| StatTrak™ Radicals Box | Music Kit Boxes | 2016-08-16 | $6.15 | High Grade | 100% | StatTrak™ Music Kit \| Blitz Kids, The Good Youth | $0.60 | Catalogue reference |
-| StatTrak™ Radicals Box | Music Kit Boxes | 2016-08-16 | $6.15 | High Grade | 100% | StatTrak™ Music Kit \| Hundredth, FREE | $0.60 | Catalogue reference |
-| StatTrak™ Radicals Box | Music Kit Boxes | 2016-08-16 | $6.15 | High Grade | 100% | StatTrak™ Music Kit \| Neck Deep, Life's Not Out To Get You | $0.60 | Catalogue reference |
-| StatTrak™ Radicals Box | Music Kit Boxes | 2016-08-16 | $6.15 | High Grade | 100% | StatTrak™ Music Kit \| Roam, Backbone | $0.60 | Catalogue reference |
-| StatTrak™ Radicals Box | Music Kit Boxes | 2016-08-16 | $6.15 | High Grade | 100% | StatTrak™ Music Kit \| Twin Atlantic, GLA | $0.60 | Catalogue reference |
-| StatTrak™ Radicals Box | Music Kit Boxes | 2016-08-16 | $6.15 | High Grade | 100% | StatTrak™ Music Kit \| Skog, III-Arena | $0.60 | Catalogue reference |
-| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $42.50 | Extraordinary | 0.64% | Dust II Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $42.50 | Extraordinary | 0.64% | Guardian Elite Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $42.50 | Exotic | 3.21% | Mirage Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $42.50 | Exotic | 3.21% | Inferno Pin | $0.10 | Catalogue reference |
-| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $42.50 | Remarkable | 16.02% | Victory Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $42.50 | Remarkable | 16.02% | Militia Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $42.50 | Remarkable | 16.02% | Italy Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $42.50 | High Grade | 80.13% | Guardian Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $42.50 | High Grade | 80.13% | Tactics Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $42.50 | High Grade | 80.13% | Nuke Pin | $1.00 | Catalogue reference |
-| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $42.50 | High Grade | 80.13% | Train Pin | $1.00 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' Ava | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| That's Bananas | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' Whiskers | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' Sandy | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Chicken Lil' | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' Crass | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Hot Howl | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Big Kev | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' Monster | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Hot Sauce | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Diamond Dog | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Pinch O' Salt | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Diner Dog | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' Teacup | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' SAS | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Hot Wurst | $0.10 | Catalogue reference |
-| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' Squatch | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Baby's AK | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Die-cast AK | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Pocket AWP | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Titeenium AWP | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Baby Karat CT | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Whittle Knife | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| POP Art | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Lil' Squirt | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Disco MAC | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Backsplash | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Lil' Cap Gun | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Hot Hands | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Semi-Precious | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Baby Karat T | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Glamour Shot | $0.10 | Catalogue reference |
-| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Stitch-Loaded | $0.10 | Catalogue reference |
+| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $4.30 | High Grade | 100% | Music Kit \| Adam Beyer, Red Room | $2.91 | Steam Community Market |
+| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $4.30 | High Grade | 100% | Music Kit \| Ghost, Skeletá | $1.47 | Steam Community Market |
+| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $4.30 | High Grade | 100% | Music Kit \| HEALTH, RAT WARS | $1.74 | Steam Community Market |
+| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $4.30 | High Grade | 100% | Music Kit \| James and the Cold Gun, Chewing Glass | $0.73 | Steam Community Market |
+| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $4.30 | High Grade | 100% | Music Kit \| Jonathan Young, Starship Velociraptor | $0.94 | Steam Community Market |
+| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $4.30 | High Grade | 100% | Music Kit \| Juelz, Floorspace | $1.09 | Steam Community Market |
+| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $4.30 | High Grade | 100% | Music Kit \| Killer Mike, MICHAEL | $14.90 | Steam Community Market |
+| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $4.30 | High Grade | 100% | Music Kit \| PVRIS, Evergreen | $2.31 | Steam Community Market |
+| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $4.30 | High Grade | 100% | Music Kit \| Selective Response, No Love Only Pleasure | $1.96 | Steam Community Market |
+| Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $4.30 | High Grade | 100% | Music Kit \| Tigercub, The Perfume of Decay | $0.62 | Steam Community Market |
+| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $7.47 | High Grade | 100% | StatTrak™ Music Kit \| Adam Beyer, Red Room | $5.02 | Steam Community Market |
+| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $7.47 | High Grade | 100% | StatTrak™ Music Kit \| Ghost, Skeletá | $3.81 | Steam Community Market |
+| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $7.47 | High Grade | 100% | StatTrak™ Music Kit \| HEALTH, RAT WARS | $3.79 | Steam Community Market |
+| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $7.47 | High Grade | 100% | StatTrak™ Music Kit \| James and the Cold Gun, Chewing Glass | $1.06 | Steam Community Market |
+| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $7.47 | High Grade | 100% | StatTrak™ Music Kit \| Jonathan Young, Starship Velociraptor | $2.09 | Steam Community Market |
+| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $7.47 | High Grade | 100% | StatTrak™ Music Kit \| Juelz, Floorspace | $2.00 | Steam Community Market |
+| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $7.47 | High Grade | 100% | StatTrak™ Music Kit \| Killer Mike, MICHAEL | $21.82 | Steam Community Market |
+| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $7.47 | High Grade | 100% | StatTrak™ Music Kit \| PVRIS, Evergreen | $3.35 | Steam Community Market |
+| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $7.47 | High Grade | 100% | StatTrak™ Music Kit \| Selective Response, No Love Only Pleasure | $4.06 | Steam Community Market |
+| StatTrak™ Deluge Music Kit Box | Music Kit Boxes | 2025-06-27 | $7.47 | High Grade | 100% | StatTrak™ Music Kit \| Tigercub, The Perfume of Decay | $0.93 | Steam Community Market |
+| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $4.67 | High Grade | 100% | Music Kit \| Matt Levine, Agency | $1.93 | Steam Community Market |
+| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $4.67 | High Grade | 100% | Music Kit \| Tree Adams, Seventh Moon | $1.18 | Steam Community Market |
+| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $4.67 | High Grade | 100% | Music Kit \| Ben Bromfield, Rabbit Hole | $0.70 | Steam Community Market |
+| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $4.67 | High Grade | 100% | Music Kit \| Tim Huling, Devil's Paintbrush | $1.11 | Steam Community Market |
+| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $4.67 | High Grade | 100% | Music Kit \| Dren McDonald, Coffee! Kofe! Kahveh! | $1.72 | Steam Community Market |
+| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $4.67 | High Grade | 100% | Music Kit \| Sam Marshall, Clutch | $0.77 | Steam Community Market |
+| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $4.67 | High Grade | 100% | Music Kit \| Austin Wintory, The Devil Went Clubbing In Georgia | $11.05 | Steam Community Market |
+| Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $4.67 | High Grade | 100% | Music Kit \| Daniel Sadowski, Dead Shot | $0.69 | Steam Community Market |
+| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $8.74 | High Grade | 100% | StatTrak™ Music Kit \| Matt Levine, Agency | $2.92 | Steam Community Market |
+| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $8.74 | High Grade | 100% | StatTrak™ Music Kit \| Tree Adams, Seventh Moon | $2.14 | Steam Community Market |
+| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $8.74 | High Grade | 100% | StatTrak™ Music Kit \| Ben Bromfield, Rabbit Hole | $1.17 | Steam Community Market |
+| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $8.74 | High Grade | 100% | StatTrak™ Music Kit \| Tim Huling, Devil's Paintbrush | $2.19 | Steam Community Market |
+| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $8.74 | High Grade | 100% | StatTrak™ Music Kit \| Dren McDonald, Coffee! Kofe! Kahveh! | $3.02 | Steam Community Market |
+| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $8.74 | High Grade | 100% | StatTrak™ Music Kit \| Sam Marshall, Clutch | $1.18 | Steam Community Market |
+| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $8.74 | High Grade | 100% | StatTrak™ Music Kit \| Austin Wintory, The Devil Went Clubbing In Georgia | $17.22 | Steam Community Market |
+| StatTrak™ Masterminds 2 Music Kit Box | Music Kit Boxes | 2024-08-15 | $8.74 | High Grade | 100% | StatTrak™ Music Kit \| Daniel Sadowski, Dead Shot | $0.96 | Steam Community Market |
+| NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $5.23 | High Grade | 100% | Music Kit \| DRYDEN, Feel The Power | $1.20 | Steam Community Market |
+| NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $5.23 | High Grade | 100% | Music Kit \| ISOxo, inhuman | $3.73 | Steam Community Market |
+| NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $5.23 | High Grade | 100% | Music Kit \| KILL SCRIPT, All Night | $1.51 | Steam Community Market |
+| NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $5.23 | High Grade | 100% | Music Kit \| Knock2, Make U SWEAT! | $1.16 | Steam Community Market |
+| NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $5.23 | High Grade | 100% | Music Kit \| Rad Cat, Reason | $1.28 | Steam Community Market |
+| NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $5.23 | High Grade | 100% | Music Kit \| TWERL, Ekko & Sidetrack, Under Bright Lights | $7.45 | Steam Community Market |
+| StatTrak™ NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $8.87 | High Grade | 100% | StatTrak™ Music Kit \| DRYDEN, Feel The Power | $1.81 | Steam Community Market |
+| StatTrak™ NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $8.87 | High Grade | 100% | StatTrak™ Music Kit \| ISOxo, inhuman | $5.88 | Steam Community Market |
+| StatTrak™ NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $8.87 | High Grade | 100% | StatTrak™ Music Kit \| KILL SCRIPT, All Night | $2.81 | Steam Community Market |
+| StatTrak™ NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $8.87 | High Grade | 100% | StatTrak™ Music Kit \| Knock2, Make U SWEAT! | $1.64 | Steam Community Market |
+| StatTrak™ NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $8.87 | High Grade | 100% | StatTrak™ Music Kit \| Rad Cat, Reason | $1.99 | Steam Community Market |
+| StatTrak™ NIGHTMODE Music Kit Box | Music Kit Boxes | 2024-01-24 | $8.87 | High Grade | 100% | StatTrak™ Music Kit \| TWERL and Ekko & Sidetrack, Under Bright Lights | $12.53 | Steam Community Market |
+| Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $4.71 | High Grade | 100% | Music Kit \| 3kliksphilip, Heading for the Source | $0.74 | Steam Community Market |
+| Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $4.71 | High Grade | 100% | Music Kit \| Humanity's Last Breath, Void | $0.59 | Steam Community Market |
+| Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $4.71 | High Grade | 100% | Music Kit \| Juelz, Shooters | $0.66 | Steam Community Market |
+| Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $4.71 | High Grade | 100% | Music Kit \| Knock2, dashstar* | $10.26 | Steam Community Market |
+| Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $4.71 | High Grade | 100% | Music Kit \| Meechy Darko, Gothic Luxury | $1.51 | Steam Community Market |
+| Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $4.71 | High Grade | 100% | Music Kit \| Sullivan King, Lock Me Up | $0.72 | Steam Community Market |
+| StatTrak™ Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $7.06 | High Grade | 100% | StatTrak™ Music Kit \| 3kliksphilip, Heading for the Source | $1.35 | Steam Community Market |
+| StatTrak™ Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $7.06 | High Grade | 100% | StatTrak™ Music Kit \| Humanity's Last Breath, Void | $1.03 | Steam Community Market |
+| StatTrak™ Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $7.06 | High Grade | 100% | StatTrak™ Music Kit \| Juelz, Shooters | $1.05 | Steam Community Market |
+| StatTrak™ Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $7.06 | High Grade | 100% | StatTrak™ Music Kit \| Knock2, dashstar* | $15.71 | Steam Community Market |
+| StatTrak™ Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $7.06 | High Grade | 100% | StatTrak™ Music Kit \| Meechy Darko, Gothic Luxury | $3.14 | Steam Community Market |
+| StatTrak™ Initiators Music Kit Box | Music Kit Boxes | 2022-08-15 | $7.06 | High Grade | 100% | StatTrak™ Music Kit \| Sullivan King, Lock Me Up | $1.08 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | Remarkable | 16.6615% | Team Spirit (Gold) \| Stockholm 2021 | $31.71 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | Remarkable | 16.6615% | Astralis (Gold) \| Stockholm 2021 | $11.87 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | Remarkable | 16.6615% | paiN Gaming (Gold) \| Stockholm 2021 | $6.91 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | Remarkable | 16.6615% | ENCE (Gold) \| Stockholm 2021 | $15.83 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | Remarkable | 16.6615% | BIG (Gold) \| Stockholm 2021 | $8.11 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | Remarkable | 16.6615% | Movistar Riders (Gold) \| Stockholm 2021 | $16.48 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | Remarkable | 16.6615% | Heroic (Gold) \| Stockholm 2021 | $8.89 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | Remarkable | 16.6615% | MOUZ (Gold) \| Stockholm 2021 | $11.51 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | Remarkable | 16.6615% | PGL (Gold) \| Stockholm 2021 | $2.56 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | High Grade | 83.3385% | Team Spirit \| Stockholm 2021 | $7.20 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | High Grade | 83.3385% | Astralis \| Stockholm 2021 | $2.69 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | High Grade | 83.3385% | paiN Gaming \| Stockholm 2021 | $1.29 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | High Grade | 83.3385% | ENCE \| Stockholm 2021 | $2.11 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | High Grade | 83.3385% | BIG \| Stockholm 2021 | $1.81 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | High Grade | 83.3385% | Movistar Riders \| Stockholm 2021 | $1.88 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | High Grade | 83.3385% | Heroic \| Stockholm 2021 | $1.31 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | High Grade | 83.3385% | MOUZ \| Stockholm 2021 | $2.92 | Steam Community Market |
+| Stockholm 2021 Challengers Patch Pack | Patch Collections | 2021-10-10 | $4.83 | High Grade | 83.3385% | PGL \| Stockholm 2021 | $0.88 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | Remarkable | 16.6615% | Sharks Esports (Gold) \| Stockholm 2021 | $12.09 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | Remarkable | 16.6615% | Tyloo (Gold) \| Stockholm 2021 | $14.40 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | Remarkable | 16.6615% | Renegades (Gold) \| Stockholm 2021 | $6.30 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | Remarkable | 16.6615% | Entropiq (Gold) \| Stockholm 2021 | $6.82 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | Remarkable | 16.6615% | GODSENT (Gold) \| Stockholm 2021 | $13.64 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | Remarkable | 16.6615% | Virtus.Pro (Gold) \| Stockholm 2021 | $9.89 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | Remarkable | 16.6615% | Copenhagen Flames (Gold) \| Stockholm 2021 | $6.68 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | Remarkable | 16.6615% | FaZe Clan (Gold) \| Stockholm 2021 | $23.94 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | Remarkable | 16.6615% | PGL (Gold) \| Stockholm 2021 | $2.56 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | High Grade | 83.3385% | Sharks Esports \| Stockholm 2021 | $3.17 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | High Grade | 83.3385% | Tyloo \| Stockholm 2021 | $4.55 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | High Grade | 83.3385% | Renegades \| Stockholm 2021 | $1.62 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | High Grade | 83.3385% | Entropiq \| Stockholm 2021 | $2.44 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | High Grade | 83.3385% | GODSENT \| Stockholm 2021 | $2.25 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | High Grade | 83.3385% | Virtus.Pro \| Stockholm 2021 | $2.84 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | High Grade | 83.3385% | Copenhagen Flames \| Stockholm 2021 | $2.78 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | High Grade | 83.3385% | FaZe Clan \| Stockholm 2021 | $6.59 | Steam Community Market |
+| Stockholm 2021 Contenders Patch Pack | Patch Collections | 2021-10-10 | $4.16 | High Grade | 83.3385% | PGL \| Stockholm 2021 | $0.88 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | Remarkable | 16.6615% | Ninjas in Pyjamas (Gold) \| Stockholm 2021 | $12.12 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | Remarkable | 16.6615% | FURIA (Gold) \| Stockholm 2021 | $12.16 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | Remarkable | 16.6615% | Natus Vincere (Gold) \| Stockholm 2021 | $13.26 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | Remarkable | 16.6615% | Vitality (Gold) \| Stockholm 2021 | $12.79 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | Remarkable | 16.6615% | Team Liquid (Gold) \| Stockholm 2021 | $6.41 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | Remarkable | 16.6615% | Gambit Gaming (Gold) \| Stockholm 2021 | $3.59 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | Remarkable | 16.6615% | G2 Esports (Gold) \| Stockholm 2021 | $7.28 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | Remarkable | 16.6615% | Evil Geniuses (Gold) \| Stockholm 2021 | $4.75 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | Remarkable | 16.6615% | PGL (Gold) \| Stockholm 2021 | $2.56 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | High Grade | 83.3385% | Ninjas in Pyjamas \| Stockholm 2021 | $1.29 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | High Grade | 83.3385% | FURIA \| Stockholm 2021 | $2.90 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | High Grade | 83.3385% | Natus Vincere \| Stockholm 2021 | $4.43 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | High Grade | 83.3385% | Vitality \| Stockholm 2021 | $3.68 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | High Grade | 83.3385% | Team Liquid \| Stockholm 2021 | $1.93 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | High Grade | 83.3385% | Gambit Gaming \| Stockholm 2021 | $1.11 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | High Grade | 83.3385% | G2 Esports \| Stockholm 2021 | $1.81 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | High Grade | 83.3385% | Evil Geniuses \| Stockholm 2021 | $0.98 | Steam Community Market |
+| Stockholm 2021 Legends Patch Pack | Patch Collections | 2021-10-10 | $3.16 | High Grade | 83.3385% | PGL \| Stockholm 2021 | $0.88 | Steam Community Market |
+| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | Exotic | 3.2307% | Elder God | $106.98 | Steam Community Market |
+| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | Exotic | 3.2307% | Bayonet Frog | $326.69 | Steam Community Market |
+| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | Exotic | 3.2307% | Aquatic Offensive | $43.86 | Steam Community Market |
+| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | Remarkable | 16.1232% | Death From Below | $15.90 | Steam Community Market |
+| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | Remarkable | 16.1232% | Dead Men | $70.66 | Steam Community Market |
+| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | Remarkable | 16.1232% | Meal Time | $13.37 | Steam Community Market |
+| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | Remarkable | 16.1232% | Sunset Wave | $21.93 | Steam Community Market |
+| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | High Grade | 80.6461% | Abandon Hope | $20.51 | Steam Community Market |
+| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | High Grade | 80.6461% | Anchors Aweigh | $3.00 | Steam Community Market |
+| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | High Grade | 80.6461% | Cruising Ray | $5.09 | Steam Community Market |
+| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | High Grade | 80.6461% | Mad Sushi | $2.99 | Steam Community Market |
+| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | High Grade | 80.6461% | Giant Squid | $2.66 | Steam Community Market |
+| Operation Riptide Patch Collection | Patch Collections | 2021-09-01 | $3.90 | High Grade | 80.6461% | El Pirata | $3.56 | Steam Community Market |
+| StatTrak™ Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $6.00 | High Grade | 100% | StatTrak™ Music Kit \| Austin Wintory, Mocha Petal | $2.10 | Steam Community Market |
+| StatTrak™ Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $6.00 | High Grade | 100% | StatTrak™ Music Kit \| Chipzel, ~Yellow Magic~ | $1.39 | Steam Community Market |
+| StatTrak™ Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $6.00 | High Grade | 100% | StatTrak™ Music Kit \| Freaky DNA, Vici | $8.53 | Steam Community Market |
+| StatTrak™ Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $6.00 | High Grade | 100% | StatTrak™ Music Kit \| Jesse Harlin, Astro Bellum | $1.81 | Steam Community Market |
+| StatTrak™ Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $6.00 | High Grade | 100% | StatTrak™ Music Kit \| Laura Shigihara: Work Hard, Play Hard | $3.25 | Steam Community Market |
+| StatTrak™ Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $6.00 | High Grade | 100% | StatTrak™ Music Kit \| Sarah Schachner, KOLIBRI | $7.10 | Steam Community Market |
+| Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $3.69 | High Grade | 100% | Music Kit \| Austin Wintory, Mocha Petal | $1.38 | Steam Community Market |
+| Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $3.69 | High Grade | 100% | Music Kit \| Chipzel, ~Yellow Magic~ | $1.03 | Steam Community Market |
+| Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $3.69 | High Grade | 100% | Music Kit \| Freaky DNA, Vici | $5.19 | Steam Community Market |
+| Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $3.69 | High Grade | 100% | Music Kit \| Jesse Harlin, Astro Bellum | $1.32 | Steam Community Market |
+| Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $3.69 | High Grade | 100% | Music Kit \| Laura Shigihara: Work Hard, Play Hard | $1.96 | Steam Community Market |
+| Tacticians Music Kit Box | Music Kit Boxes | 2021-07-20 | $3.69 | High Grade | 100% | Music Kit \| Sarah Schachner, KOLIBRI | $4.32 | Steam Community Market |
+| Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $4.91 | High Grade | 100% | Music Kit \| Austin Wintory, Bachram | $1.51 | Steam Community Market |
+| Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $4.91 | High Grade | 100% | Music Kit \| Dren, Gunman Taco Truck | $11.93 | Steam Community Market |
+| Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $4.91 | High Grade | 100% | Music Kit \| Daniel Sadowski, Eye of the Dragon | $1.06 | Steam Community Market |
+| Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $4.91 | High Grade | 100% | Music Kit \| Tree Adams and Ben Bromfield, M.U.D.D. FORCE | $0.58 | Steam Community Market |
+| Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $4.91 | High Grade | 100% | Music Kit \| Tim Huling, Neo Noir | $0.59 | Steam Community Market |
+| Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $4.91 | High Grade | 100% | Music Kit \| Sam Marshall, Bodacious | $0.86 | Steam Community Market |
+| Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $4.91 | High Grade | 100% | Music Kit \| Matt Levine, Drifter | $1.28 | Steam Community Market |
+| StatTrak™ Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $6.68 | High Grade | 100% | StatTrak™ Music Kit \| Austin Wintory, Bachram | $2.10 | Steam Community Market |
+| StatTrak™ Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $6.68 | High Grade | 100% | StatTrak™ Music Kit \| Dren, Gunman Taco Truck | $20.26 | Steam Community Market |
+| StatTrak™ Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $6.68 | High Grade | 100% | StatTrak™ Music Kit \| Daniel Sadowski, Eye of the Dragon | $1.81 | Steam Community Market |
+| StatTrak™ Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $6.68 | High Grade | 100% | StatTrak™ Music Kit \| Tree Adams and Ben Bromfield, M.U.D.D. FORCE | $0.65 | Steam Community Market |
+| StatTrak™ Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $6.68 | High Grade | 100% | StatTrak™ Music Kit \| Tim Huling, Neo Noir | $0.84 | Steam Community Market |
+| StatTrak™ Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $6.68 | High Grade | 100% | StatTrak™ Music Kit \| Sam Marshall, Bodacious | $1.22 | Steam Community Market |
+| StatTrak™ Masterminds Music Kit Box | Music Kit Boxes | 2020-04-22 | $6.68 | High Grade | 100% | StatTrak™ Music Kit \| Matt Levine, Drifter | $2.36 | Steam Community Market |
+| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $9.67 | Extraordinary | 0.64% | Alyx Pin | $30.26 | Steam Community Market |
+| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $9.67 | Extraordinary | 0.64% | Civil Protection Pin | $19.70 | Steam Community Market |
+| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $9.67 | Exotic | 3.21% | Sustenance! Pin | $7.27 | Steam Community Market |
+| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $9.67 | Exotic | 3.21% | Vortigaunt Pin | $6.09 | Steam Community Market |
+| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $9.67 | Remarkable | 16.02% | Headcrab Glyph Pin | $4.19 | Steam Community Market |
+| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $9.67 | Remarkable | 16.02% | Copper Lambda Pin | $5.71 | Steam Community Market |
+| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $9.67 | Remarkable | 16.02% | Health Pin | $24.93 | Steam Community Market |
+| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $9.67 | High Grade | 80.13% | Combine Helmet Pin | $4.40 | Steam Community Market |
+| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $9.67 | High Grade | 80.13% | Black Mesa Pin | $6.11 | Steam Community Market |
+| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $9.67 | High Grade | 80.13% | CMB Pin | $4.14 | Steam Community Market |
+| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $9.67 | High Grade | 80.13% | Lambda Pin | $5.95 | Steam Community Market |
+| Half-Life: Alyx Collectible Pins Capsule | Collectible Pin Capsules | 2020-03-23 | $9.67 | High Grade | 80.13% | City 17 Pin | $3.73 | Steam Community Market |
+| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $1.89 | Exotic | 3.2307% | Copper Lambda | $10.93 | Steam Community Market |
+| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $1.89 | Exotic | 3.2307% | Alyx | $4.31 | Steam Community Market |
+| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $1.89 | Exotic | 3.2307% | Health | $22.00 | Steam Community Market |
+| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $1.89 | Remarkable | 16.1232% | Lambda | $4.83 | Steam Community Market |
+| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $1.89 | Remarkable | 16.1232% | Black Mesa | $2.08 | Steam Community Market |
+| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $1.89 | Remarkable | 16.1232% | Sustenance! | $2.50 | Steam Community Market |
+| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $1.89 | High Grade | 80.6461% | Combine Helmet | $1.04 | Steam Community Market |
+| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $1.89 | High Grade | 80.6461% | Headcrab Glyph | $0.52 | Steam Community Market |
+| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $1.89 | High Grade | 80.6461% | Vortigaunt | $0.49 | Steam Community Market |
+| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $1.89 | High Grade | 80.6461% | CMB | $0.36 | Steam Community Market |
+| Half-Life: Alyx Patch Pack | Patch Collections | 2020-03-23 | $1.89 | High Grade | 80.6461% | City 17 | $0.29 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | Exotic | 3.2307% | Rage | $5.38 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | Exotic | 3.2307% | Dragon | $4.57 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | Exotic | 3.2307% | The Boss | $26.71 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | Exotic | 3.2307% | Howl | $20.10 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | Remarkable | 16.1232% | Danger Zone | $1.19 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | Remarkable | 16.1232% | Easy Peasy | $1.69 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | Remarkable | 16.1232% | Chicken Lover | $3.01 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | Remarkable | 16.1232% | Crazy Banana | $1.99 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | Remarkable | 16.1232% | Welcome to the Clutch | $1.73 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | Remarkable | 16.1232% | Koi | $1.30 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | Remarkable | 16.1232% | Longevity | $0.72 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | Remarkable | 16.1232% | Vigilance | $0.69 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | High Grade | 80.6461% | Payback | $0.24 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | High Grade | 80.6461% | Bravo | $0.27 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | High Grade | 80.6461% | Phoenix | $0.47 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | High Grade | 80.6461% | Breakout | $0.23 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | High Grade | 80.6461% | Vanguard | $0.26 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | High Grade | 80.6461% | Bloodhound | $0.62 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | High Grade | 80.6461% | Wildfire | $0.59 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | High Grade | 80.6461% | Hydra | $0.69 | Steam Community Market |
+| CS:GO Patch Pack | Patch Collections | 2020-02-24 | $1.85 | High Grade | 80.6461% | Shattered Web | $0.61 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | Exotic | 3.2307% | Metal The Global Elite ★ | $16.03 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | Exotic | 3.2307% | Metal Silver Demon | $22.78 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | Remarkable | 16.1232% | Metal Gold Nova | $1.70 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | Remarkable | 16.1232% | Metal Master Guardian | $2.34 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | Remarkable | 16.1232% | Metal Legendary Eagle Master ★ | $3.49 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | Remarkable | 16.1232% | Metal Distinguished Master Guardian ★ | $2.49 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | Remarkable | 16.1232% | Metal Supreme Master First Class | $4.07 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Silver | $4.56 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Gold Nova I | $1.62 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Gold Nova Master | $1.88 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Master Guardian I | $1.34 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Master Guardian Elite | $1.70 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Distinguished Master Guardian | $1.08 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Legendary Eagle | $2.09 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Legendary Eagle Master | $1.77 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal Supreme Master | $2.13 | Steam Community Market |
+| Metal Skill Group Patch Collection | Patch Collections | 2020-02-24 | $4.80 | High Grade | 80.6461% | Metal The Global Elite | $3.87 | Steam Community Market |
+| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $8.19 | Extraordinary | 0.64% | Howl Pin | $45.63 | Steam Community Market |
+| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $8.19 | Extraordinary | 0.64% | Brigadier General Pin | $17.99 | Steam Community Market |
+| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $8.19 | Exotic | 3.21% | Aces High Pin | $8.36 | Steam Community Market |
+| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $8.19 | Exotic | 3.21% | Hydra Pin | $5.61 | Steam Community Market |
+| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $8.19 | Remarkable | 16.02% | Inferno 2 Pin | $3.11 | Steam Community Market |
+| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $8.19 | Remarkable | 16.02% | Wildfire Pin | $4.00 | Steam Community Market |
+| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $8.19 | Remarkable | 16.02% | Easy Peasy Pin | $3.19 | Steam Community Market |
+| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $8.19 | High Grade | 80.13% | Guardian 3 Pin | $2.53 | Steam Community Market |
+| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $8.19 | High Grade | 80.13% | Canals Pin | $2.99 | Steam Community Market |
+| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $8.19 | High Grade | 80.13% | Welcome to the Clutch Pin | $3.06 | Steam Community Market |
+| Collectible Pins Capsule Series 3 | Collectible Pin Capsules | 2018-03-01 | $8.19 | High Grade | 80.13% | Death Sentence Pin | $3.07 | Steam Community Market |
+| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $8.51 | Extraordinary | 0.64% | Chroma Pin | $15.10 | Steam Community Market |
+| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $8.51 | Extraordinary | 0.64% | Valeria Phoenix Pin | $55.27 | Steam Community Market |
+| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $8.51 | Exotic | 3.21% | Bloodhound Pin | $6.18 | Steam Community Market |
+| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $8.51 | Exotic | 3.21% | Cache Pin | $10.60 | Steam Community Market |
+| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $8.51 | Remarkable | 16.02% | Office Pin | $6.53 | Steam Community Market |
+| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $8.51 | Remarkable | 16.02% | Cobblestone Pin | $6.45 | Steam Community Market |
+| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $8.51 | Remarkable | 16.02% | Overpass Pin | $4.16 | Steam Community Market |
+| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $8.51 | High Grade | 80.13% | Guardian 2 Pin | $3.04 | Steam Community Market |
+| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $8.51 | High Grade | 80.13% | Bravo Pin | $3.29 | Steam Community Market |
+| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $8.51 | High Grade | 80.13% | Baggage Pin | $3.02 | Steam Community Market |
+| Collectible Pins Capsule Series 2 | Collectible Pin Capsules | 2016-09-28 | $8.51 | High Grade | 80.13% | Phoenix Pin | $3.85 | Steam Community Market |
+| StatTrak™ Radicals Box | Music Kit Boxes | 2016-08-16 | $8.51 | High Grade | 100% | StatTrak™ Music Kit \| Beartooth, Aggressive | $0.76 | Steam Community Market |
+| StatTrak™ Radicals Box | Music Kit Boxes | 2016-08-16 | $8.51 | High Grade | 100% | StatTrak™ Music Kit \| Blitz Kids, The Good Youth | $13.35 | Steam Community Market |
+| StatTrak™ Radicals Box | Music Kit Boxes | 2016-08-16 | $8.51 | High Grade | 100% | StatTrak™ Music Kit \| Hundredth, FREE | $0.71 | Steam Community Market |
+| StatTrak™ Radicals Box | Music Kit Boxes | 2016-08-16 | $8.51 | High Grade | 100% | StatTrak™ Music Kit \| Neck Deep, Life's Not Out To Get You | $14.50 | Steam Community Market |
+| StatTrak™ Radicals Box | Music Kit Boxes | 2016-08-16 | $8.51 | High Grade | 100% | StatTrak™ Music Kit \| Roam, Backbone | $1.23 | Steam Community Market |
+| StatTrak™ Radicals Box | Music Kit Boxes | 2016-08-16 | $8.51 | High Grade | 100% | StatTrak™ Music Kit \| Twin Atlantic, GLA | $0.76 | Steam Community Market |
+| StatTrak™ Radicals Box | Music Kit Boxes | 2016-08-16 | $8.51 | High Grade | 100% | StatTrak™ Music Kit \| Skog, III-Arena | $0.62 | Steam Community Market |
+| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $7.79 | Extraordinary | 0.64% | Dust II Pin | $31.07 | Steam Community Market |
+| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $7.79 | Extraordinary | 0.64% | Guardian Elite Pin | $45.05 | Steam Community Market |
+| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $7.79 | Exotic | 3.21% | Mirage Pin | $10.66 | Steam Community Market |
+| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $7.79 | Exotic | 3.21% | Inferno Pin | $5.64 | Steam Community Market |
+| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $7.79 | Remarkable | 16.02% | Victory Pin | $4.84 | Steam Community Market |
+| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $7.79 | Remarkable | 16.02% | Militia Pin | $3.10 | Steam Community Market |
+| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $7.79 | Remarkable | 16.02% | Italy Pin | $3.48 | Steam Community Market |
+| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $7.79 | High Grade | 80.13% | Guardian Pin | $3.82 | Steam Community Market |
+| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $7.79 | High Grade | 80.13% | Tactics Pin | $3.39 | Steam Community Market |
+| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $7.79 | High Grade | 80.13% | Nuke Pin | $5.69 | Steam Community Market |
+| Collectible Pins Capsule Series 1 | Collectible Pin Capsules | 2016-06-01 | $7.79 | High Grade | 80.13% | Train Pin | $3.08 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' Ava | $0.12 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| That's Bananas | $0.60 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' Whiskers | $0.88 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' Sandy | $0.49 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Chicken Lil' | $0.78 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' Crass | $0.16 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Hot Howl | $22.48 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Big Kev | $0.20 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' Monster | $2.91 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Hot Sauce | $0.19 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Diamond Dog | $6.40 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Pinch O' Salt | $0.26 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Diner Dog | $1.47 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' Teacup | $1.19 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' SAS | $0.20 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Hot Wurst | $11.29 | Steam Community Market |
+| Missing Link Charm Capsule | Charm Collections | — | $2.40 | High Grade | 100% | Charm \| Lil' Squatch | $0.31 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Baby's AK | $0.20 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Die-cast AK | $2.67 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Pocket AWP | $0.13 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Titeenium AWP | $3.59 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Baby Karat CT | $11.62 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Whittle Knife | $0.14 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| POP Art | $0.64 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Lil' Squirt | $1.68 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Disco MAC | $0.46 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Backsplash | $0.08 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Lil' Cap Gun | $0.10 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Hot Hands | $0.46 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Semi-Precious | $12.00 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Baby Karat T | $16.10 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Glamour Shot | $0.76 | Steam Community Market |
+| Small Arms Charm Capsule | Charm Collections | — | $2.85 | High Grade | 100% | Charm \| Stitch-Loaded | $0.10 | Steam Community Market |

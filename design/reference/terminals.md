@@ -7,59 +7,59 @@ Complete priced simulator contents for 2 containers.
 
 | Container | Container type | Release date | Container price | Rarity | Drop weight | Item | Item price | Price source |
 | --- | --- | --- | ---: | --- | ---: | --- | ---: | --- |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Brocade Crane | $240.33 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Brocade Flowers | $190.05 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Dragon Fists | $148.29 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Garden | $276.42 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Hand Sweaters | $151.05 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Plum Quill | $150.83 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Seigaiha | $117.95 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Driver Gloves \| Wave Chaser | $232.05 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Specialist Gloves \| Lime Polycam | $360.39 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Specialist Gloves \| Cloud Chaser | $656.60 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Specialist Gloves \| Blackbook | $365.47 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Specialist Gloves \| Chocolate Chesterfield | $118.75 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Specialist Gloves \| Pillow Punchers | $520.14 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Specialist Gloves \| Sunburst | $249.45 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Specialist Gloves \| Big Swell | $286.97 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Sport Gloves \| Violet Beadwork | $322.71 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Sport Gloves \| Frosty | $260.47 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Sport Gloves \| Blaze | $174.27 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Sport Gloves \| Creme Pinstripe | $121.32 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Sport Gloves \| Red Racer | $195.51 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Sport Gloves \| Ultra Violent | $1329.86 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Rare Special | 0.26% | ★ Sport Gloves \| Occult | $660.78 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Covert | 0.64% | AWP \| Queen's Gambit | $76.35 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Covert | 0.64% | Glock-18 \| Fully Tuned | $80.00 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Classified | 3.2% | AK-47 \| Crane Flight | $18.02 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Classified | 3.2% | P250 \| Kintsugi | $7.51 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Classified | 3.2% | P90 \| Deathgaze | $7.80 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Restricted | 15.98% | Desert Eagle \| Firebreathing | $1.32 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Restricted | 15.98% | M4A1-S \| Electrum | $1.64 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Restricted | 15.98% | MP7 \| Amberline | $1.09 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Restricted | 15.98% | Galil AR \| Galigator | $1.15 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Restricted | 15.98% | MP9 \| Urban Sovereign | $1.08 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Mil-Spec | 79.92% | M249 \| Bock Blocks | $0.15 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Mil-Spec | 79.92% | M4A4 \| Zubastick | $0.15 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Mil-Spec | 79.92% | UMP-45 \| Fragment | $0.15 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Mil-Spec | 79.92% | Sawed-Off \| Fusion | $0.13 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Mil-Spec | 79.92% | Five-SeveN \| Dark Polymer | $0.15 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Mil-Spec | 79.92% | USP-S \| Silent Shot | $0.44 | Steam Community Market |
-| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.63 | Mil-Spec | 79.92% | PP-Bizon \| RMX | $0.13 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Covert | 0.64% | M4A4 \| Full Throttle | $56.10 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Covert | 0.64% | AK-47 \| The Oligarch | $69.61 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Classified | 3.21% | AWP \| Ice Coaled | $9.37 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Classified | 3.21% | MP7 \| Smoking Kills | $8.32 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Classified | 3.21% | Glock-18 \| Mirror Mosaic | $7.60 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Restricted | 16.02% | Nova \| Ocular | $0.90 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Restricted | 16.02% | M4A1-S \| Liquidation | $2.58 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Restricted | 16.02% | Dual Berettas \| Angel Eyes | $0.90 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Restricted | 16.02% | MAC-10 \| Cat Fight | $0.93 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Restricted | 16.02% | UMP-45 \| Continuum | $0.86 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Mil-Spec | 80.13% | SCAR-20 \| Caged | $0.15 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Mil-Spec | 80.13% | AUG \| Trigger Discipline | $0.16 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Mil-Spec | 80.13% | P2000 \| Red Wing | $0.14 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Mil-Spec | 80.13% | MP9 \| Broken Record | $0.15 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Mil-Spec | 80.13% | P250 \| Bullfrog | $0.14 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Mil-Spec | 80.13% | MAG-7 \| MAGnitude | $0.15 | Steam Community Market |
-| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.09 | Mil-Spec | 80.13% | MP5-SD \| Focus | $0.15 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Brocade Crane | $203.36 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Brocade Flowers | $175.62 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Dragon Fists | $107.03 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Garden | $206.50 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Hand Sweaters | $133.41 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Plum Quill | $118.91 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Seigaiha | $93.39 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Driver Gloves \| Wave Chaser | $203.36 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Specialist Gloves \| Lime Polycam | $305.60 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Specialist Gloves \| Cloud Chaser | $494.13 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Specialist Gloves \| Blackbook | $320.55 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Specialist Gloves \| Chocolate Chesterfield | $96.04 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Specialist Gloves \| Pillow Punchers | $600.00 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Specialist Gloves \| Sunburst | $190.78 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Specialist Gloves \| Big Swell | $205.52 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Sport Gloves \| Violet Beadwork | $264.61 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Sport Gloves \| Frosty | $176.60 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Sport Gloves \| Blaze | $138.32 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Sport Gloves \| Creme Pinstripe | $96.00 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Sport Gloves \| Red Racer | $153.43 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Sport Gloves \| Ultra Violent | $1059.58 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Rare Special | 0.26% | ★ Sport Gloves \| Occult | $524.59 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Covert | 0.64% | AWP \| Queen's Gambit | $61.12 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Covert | 0.64% | Glock-18 \| Fully Tuned | $70.00 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Classified | 3.2% | AK-47 \| Crane Flight | $15.50 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Classified | 3.2% | P250 \| Kintsugi | $6.67 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Classified | 3.2% | P90 \| Deathgaze | $6.68 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Restricted | 15.98% | Desert Eagle \| Firebreathing | $1.16 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Restricted | 15.98% | M4A1-S \| Electrum | $1.42 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Restricted | 15.98% | MP7 \| Amberline | $1.07 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Restricted | 15.98% | Galil AR \| Galigator | $1.16 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Restricted | 15.98% | MP9 \| Urban Sovereign | $1.01 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Mil-Spec | 79.92% | M249 \| Bock Blocks | $0.13 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Mil-Spec | 79.92% | M4A4 \| Zubastick | $0.13 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Mil-Spec | 79.92% | UMP-45 \| Fragment | $0.14 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Mil-Spec | 79.92% | Sawed-Off \| Fusion | $0.14 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Mil-Spec | 79.92% | Five-SeveN \| Dark Polymer | $0.13 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Mil-Spec | 79.92% | USP-S \| Silent Shot | $0.43 | Steam Community Market |
+| Sealed Dead Hand Terminal | Terminal | 2026-03-11 | $0.21 | Mil-Spec | 79.92% | PP-Bizon \| RMX | $0.14 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Covert | 0.64% | M4A4 \| Full Throttle | $42.92 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Covert | 0.64% | AK-47 \| The Oligarch | $47.62 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Classified | 3.21% | AWP \| Ice Coaled | $7.95 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Classified | 3.21% | MP7 \| Smoking Kills | $7.21 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Classified | 3.21% | Glock-18 \| Mirror Mosaic | $5.56 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Restricted | 16.02% | Nova \| Ocular | $0.63 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Restricted | 16.02% | M4A1-S \| Liquidation | $2.53 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Restricted | 16.02% | Dual Berettas \| Angel Eyes | $0.85 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Restricted | 16.02% | MAC-10 \| Cat Fight | $0.66 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Restricted | 16.02% | UMP-45 \| Continuum | $0.60 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Mil-Spec | 80.13% | SCAR-20 \| Caged | $0.10 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Mil-Spec | 80.13% | AUG \| Trigger Discipline | $0.11 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Mil-Spec | 80.13% | P2000 \| Red Wing | $0.10 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Mil-Spec | 80.13% | MP9 \| Broken Record | $0.11 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Mil-Spec | 80.13% | P250 \| Bullfrog | $0.11 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Mil-Spec | 80.13% | MAG-7 \| MAGnitude | $0.10 | Steam Community Market |
+| Sealed Genesis Terminal | Terminal | 2025-09-17 | $0.06 | Mil-Spec | 80.13% | MP5-SD \| Focus | $0.12 | Steam Community Market |

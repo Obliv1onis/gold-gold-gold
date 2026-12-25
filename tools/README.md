@@ -36,6 +36,21 @@ Major, create its reference document, register it in `DIRECT_STICKER_EVENTS` in
 `tools/catalog/shared.mjs`, then run `npm run data:sync:market -- --write` and
 `npm run data:sync:translations`.
 
+## Refreshing prices
+
+```bash
+npm run data:fetch:steam-prices          # download current Steam prices
+npm run data:sync:steam-prices           # skins, containers, capsules, references
+npm run data:sync:market -- --write      # Major stickers and music kits
+npm run docs:reference
+```
+
+The fetch step reads the lowest listing of the whole CS2 section of the Steam
+Community Market. Steam limits the request rate, so it waits when told to and
+can take a while. Progress is saved to the system temporary folder; run the
+command again to continue after an interruption, or add `-- --fresh` to start
+over. Items without a current listing keep their previous price.
+
 ## Legacy scripts
 
 The Python files at the root of `tools/` document earlier one-off imports and

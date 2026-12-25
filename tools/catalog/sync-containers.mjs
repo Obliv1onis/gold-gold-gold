@@ -170,7 +170,7 @@ function syncOther(crate, existing) {
 
   for (const items of Object.values(entry.tiers)) {
     for (const item of items) {
-      item.market_hash_name = item.name;
+      item.market_hash_name = type === 'patch_pack' ? `Patch | ${item.name}` : item.name;
       if (type === 'music_kit_box') {
         item.youtube_id = getMusicKitPreviewId(item.name)
           || oldMusicItems.get(normalize(item.name))?.youtube_id

@@ -7,2461 +7,2461 @@ Complete priced simulator contents for 150 containers.
 
 | Container | Container type | Release date | Container price | Rarity | Drop weight | Item | Item price | Price source |
 | --- | --- | --- | ---: | --- | ---: | --- | ---: | --- |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $788.98 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Classified | 0.1278% | P90 \| Run and Hide | $139.70 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Classified | 0.1278% | AK-47 \| Panthera onca | $209.11 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $24.63 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $27.65 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 0.6401% | USP-S \| Ancient Visions | $24.21 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $4.77 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $5.57 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $5.55 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $4.22 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $2.61 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.55 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $2.59 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $2.42 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0071% | P90 \| Ancient Earth | $0.30 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.33 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0071% | Nova \| Army Sheen | $0.30 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.30 | Steam Community Market |
-| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.27 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Covert | 0.0255% | AK-47 \| Gold Arabesque | $1149.49 | CSMarketCap |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Classified | 0.1278% | UMP-45 \| Fade | $219.93 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Classified | 0.1278% | SSG 08 \| Death Strike | $237.85 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 0.6401% | USP-S \| Orange Anolis | $28.24 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 0.6401% | M4A4 \| Red DDPAT | $28.48 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 0.6401% | MAC-10 \| Case Hardened | $32.57 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2001% | P250 \| Black & Tan | $9.51 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2001% | Nova \| Quick Sand | $9.43 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2001% | G3SG1 \| New Roots | $10.16 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2001% | Galil AR \| Amber Fade | $9.28 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 15.9994% | AUG \| Spalted Wood | $1.14 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 15.9994% | MP9 \| Old Roots | $1.16 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 15.9994% | Five-SeveN \| Withered Vine | $1.16 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 15.9994% | M249 \| Midnight Palm | $1.12 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0071% | R8 Revolver \| Desert Brush | $0.14 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0071% | P90 \| Desert DDPAT | $0.14 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0071% | SG 553 \| Bleached | $0.14 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0071% | MP7 \| Prey | $0.14 | Steam Community Market |
-| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0071% | Sawed-Off \| Parched | $0.14 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $25.76 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Classified | 0.1279% | SG 553 \| Integrale | $47.41 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 0.6402% | P250 \| Vino Primo | $8.86 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 0.6402% | MP7 \| Fade | $28.83 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 0.6402% | AK-47 \| Safety Net | $18.41 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.75 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2009% | M4A4 \| Converter | $3.56 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $4.10 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $1.25 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.48 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.23 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.14 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $1.35 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.07 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.07 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.06 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.07 | Steam Community Market |
-| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.07 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Covert | 0.0255% | AWP \| Desert Hydra | $1600.39 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $176.57 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $218.15 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $27.03 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $26.69 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 0.6401% | AUG \| Sand Storm | $25.50 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $3.55 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2001% | MP9 \| Music Box | $3.03 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2001% | M249 \| Humidor | $3.09 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $3.39 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.53 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.50 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.42 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.44 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0071% | P250 \| Drought | $0.09 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.11 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.11 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.09 | Steam Community Market |
-| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.09 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Classified | 0.1279% | Tec-9 \| Remote Control | $24.52 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Classified | 0.1279% | M4A1-S \| Control Panel | $45.41 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 0.6402% | AUG \| Random Access | $3.15 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 0.6402% | MAG-7 \| Core Breach | $4.27 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $18.84 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.44 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $1.88 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.46 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 3.2009% | AWP \| Acheron | $4.66 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.46 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.19 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.38 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.45 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0275% | PP-Bizon \| Facility Sketch | $0.09 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.07 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.07 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.10 | Steam Community Market |
-| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.07 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Covert | 0.1277% | AK-47 \| B the Monster | $204.90 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Classified | 0.6394% | AWP \| Crakow! | $48.61 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Classified | 0.6394% | Zeus x27 \| Dragon Snore | $16.49 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 3.2014% | Dual Berettas \| Sweet Little Angels | $3.49 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 3.2014% | XM1014 \| Monster Melt | $2.96 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 3.2014% | AUG \| Eye of Zapems | $3.45 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 16.0061% | Galil AR \| Metallic Squeezer | $0.38 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 16.0061% | MAC-10 \| Pipsqueak | $0.80 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 16.0061% | Nova \| Wurst Hölle | $0.52 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 16.0061% | Glock-18 \| Teal Graf | $0.29 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 80.0254% | Five-SeveN \| Midnight Paintover | $0.09 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 80.0254% | P90 \| Wash me | $0.07 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 80.0254% | MP5-SD \| Neon Squeezer | $0.40 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 80.0254% | M4A1-S \| Wash me plz | $0.32 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 80.0254% | Desert Eagle \| Tilted | $0.71 | Steam Community Market |
-| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 80.0254% | Negev \| Wall Bang | $1.84 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Covert | 0.1277% | AWP \| LongDog | $323.11 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Classified | 0.6394% | M4A4 \| Hellish | $55.20 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Classified | 0.6394% | MP9 \| Latte Rush | $69.29 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 3.2014% | Tec-9 \| Whiteout | $7.49 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 3.2014% | MAC-10 \| Derailment | $3.92 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Restricted | 3.2014% | Zeus x27 \| Charged Up | $4.07 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 16.0061% | UMP-45 \| Late Night Transit | $0.45 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 16.0061% | XM1014 \| Run Run Run | $0.29 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 16.0061% | Glock-18 \| Green Line | $0.94 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Mil-Spec | 16.0061% | FAMAS \| 2A2F | $0.83 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 80.0254% | Galil AR \| Green Apple | $0.48 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 80.0254% | P250 \| Constructivist | $0.30 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 80.0254% | P90 \| Straight Dimes | $0.10 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 80.0254% | CZ75-Auto \| Copper Fiber | $0.10 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 80.0254% | AUG \| Steel Sentinel | $0.09 | Steam Community Market |
-| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $3.50 | Industrial Grade | 80.0254% | Nova \| Rain Station | $0.08 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Covert | 0.0255% | AK-47 \| Gold Arabesque | $1149.49 | CSMarketCap |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Classified | 0.1278% | UMP-45 \| Fade | $219.93 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Classified | 0.1278% | SSG 08 \| Death Strike | $237.85 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6401% | USP-S \| Orange Anolis | $28.24 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6401% | M4A4 \| Red DDPAT | $28.48 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6401% | MAC-10 \| Case Hardened | $32.57 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2001% | P250 \| Black & Tan | $9.51 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2001% | Nova \| Quick Sand | $9.43 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2001% | G3SG1 \| New Roots | $10.16 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2001% | Galil AR \| Amber Fade | $9.28 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 15.9994% | AUG \| Spalted Wood | $1.14 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 15.9994% | MP9 \| Old Roots | $1.16 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 15.9994% | Five-SeveN \| Withered Vine | $1.16 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 15.9994% | M249 \| Midnight Palm | $1.12 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0071% | R8 Revolver \| Desert Brush | $0.14 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0071% | P90 \| Desert DDPAT | $0.14 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0071% | SG 553 \| Bleached | $0.14 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0071% | MP7 \| Prey | $0.14 | Steam Community Market |
-| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0071% | Sawed-Off \| Parched | $0.14 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $788.98 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Classified | 0.1278% | P90 \| Run and Hide | $139.70 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Classified | 0.1278% | AK-47 \| Panthera onca | $209.11 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $24.63 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $27.65 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Restricted | 0.6401% | USP-S \| Ancient Visions | $24.21 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $4.77 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $5.57 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $5.55 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $4.22 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $2.61 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.55 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $2.59 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $2.42 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $749.62 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Classified | 0.1278% | P90 \| Run and Hide | $117.62 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Classified | 0.1278% | AK-47 \| Panthera onca | $117.73 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $17.06 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $16.93 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Restricted | 0.6401% | USP-S \| Ancient Visions | $16.93 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $3.49 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $4.48 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $4.76 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $3.00 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $3.10 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.89 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $3.10 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $3.01 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Consumer Grade | 80.0071% | P90 \| Ancient Earth | $0.30 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.30 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Consumer Grade | 80.0071% | Nova \| Army Sheen | $0.30 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.29 | Steam Community Market |
+| Budapest 2025 Ancient Souvenir Package | Souvenir Package | 2025-11-12 | $4.10 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.30 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Covert | 0.0255% | AK-47 \| Gold Arabesque | $1535.13 | CSMarketCap |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Classified | 0.1278% | UMP-45 \| Fade | $208.72 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Classified | 0.1278% | SSG 08 \| Death Strike | $160.54 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Restricted | 0.6401% | USP-S \| Orange Anolis | $19.49 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Restricted | 0.6401% | M4A4 \| Red DDPAT | $20.50 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Restricted | 0.6401% | MAC-10 \| Case Hardened | $24.62 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Mil-Spec | 3.2001% | P250 \| Black & Tan | $4.64 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Mil-Spec | 3.2001% | Nova \| Quick Sand | $4.87 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Mil-Spec | 3.2001% | G3SG1 \| New Roots | $5.07 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Mil-Spec | 3.2001% | Galil AR \| Amber Fade | $3.93 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Industrial Grade | 15.9994% | AUG \| Spalted Wood | $0.59 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Industrial Grade | 15.9994% | MP9 \| Old Roots | $0.59 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Industrial Grade | 15.9994% | Five-SeveN \| Withered Vine | $0.60 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Industrial Grade | 15.9994% | M249 \| Midnight Palm | $0.57 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Consumer Grade | 80.0071% | R8 Revolver \| Desert Brush | $0.09 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Consumer Grade | 80.0071% | P90 \| Desert DDPAT | $0.09 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Consumer Grade | 80.0071% | SG 553 \| Bleached | $0.09 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Consumer Grade | 80.0071% | MP7 \| Prey | $0.09 | Steam Community Market |
+| Budapest 2025 Dust II Souvenir Package | Souvenir Package | 2025-11-12 | $3.88 | Consumer Grade | 80.0071% | Sawed-Off \| Parched | $0.09 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $15.26 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Classified | 0.1279% | SG 553 \| Integrale | $46.02 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Restricted | 0.6402% | P250 \| Vino Primo | $5.08 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Restricted | 0.6402% | MP7 \| Fade | $25.58 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Restricted | 0.6402% | AK-47 \| Safety Net | $14.31 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.34 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Mil-Spec | 3.2009% | M4A4 \| Converter | $2.15 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $1.30 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $0.64 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.36 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.18 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.09 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $0.81 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.04 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.04 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.05 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.04 | Steam Community Market |
+| Budapest 2025 Inferno Souvenir Package | Souvenir Package | 2025-11-12 | $3.11 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.05 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Covert | 0.0255% | AWP \| Desert Hydra | $1227.67 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $150.43 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $158.13 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $16.87 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $17.13 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Restricted | 0.6401% | AUG \| Sand Storm | $18.48 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $2.30 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Mil-Spec | 3.2001% | MP9 \| Music Box | $2.33 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Mil-Spec | 3.2001% | M249 \| Humidor | $2.38 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $2.32 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.26 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.25 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.27 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.26 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Consumer Grade | 80.0071% | P250 \| Drought | $0.06 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.05 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.05 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.05 | Steam Community Market |
+| Budapest 2025 Mirage Souvenir Package | Souvenir Package | 2025-11-12 | $3.45 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.05 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Classified | 0.1279% | Tec-9 \| Remote Control | $23.64 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Classified | 0.1279% | M4A1-S \| Control Panel | $41.36 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Restricted | 0.6402% | AUG \| Random Access | $1.65 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Restricted | 0.6402% | MAG-7 \| Core Breach | $1.88 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $15.00 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.32 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $0.40 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.34 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Mil-Spec | 3.2009% | AWP \| Acheron | $2.90 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.30 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.14 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.34 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.35 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Consumer Grade | 80.0275% | PP-Bizon \| Facility Sketch | $0.09 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.04 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.04 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.05 | Steam Community Market |
+| Budapest 2025 Nuke Souvenir Package | Souvenir Package | 2025-11-12 | $3.08 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.05 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Covert | 0.1277% | AK-47 \| B the Monster | $113.45 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Classified | 0.6394% | AWP \| Crakow! | $42.36 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Classified | 0.6394% | Zeus x27 \| Dragon Snore | $11.50 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Restricted | 3.2014% | Dual Berettas \| Sweet Little Angels | $3.01 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Restricted | 3.2014% | XM1014 \| Monster Melt | $2.25 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Restricted | 3.2014% | AUG \| Eye of Zapems | $2.87 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Mil-Spec | 16.0061% | Galil AR \| Metallic Squeezer | $0.40 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Mil-Spec | 16.0061% | MAC-10 \| Pipsqueak | $0.64 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Mil-Spec | 16.0061% | Nova \| Wurst Hölle | $0.75 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Mil-Spec | 16.0061% | Glock-18 \| Teal Graf | $0.23 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Industrial Grade | 80.0254% | Five-SeveN \| Midnight Paintover | $0.07 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Industrial Grade | 80.0254% | P90 \| Wash me | $0.05 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Industrial Grade | 80.0254% | MP5-SD \| Neon Squeezer | $0.34 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Industrial Grade | 80.0254% | M4A1-S \| Wash me plz | $0.23 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Industrial Grade | 80.0254% | Desert Eagle \| Tilted | $0.46 | Steam Community Market |
+| Budapest 2025 Overpass Souvenir Package | Souvenir Package | 2025-11-12 | $3.06 | Industrial Grade | 80.0254% | Negev \| Wall Bang | $0.09 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Covert | 0.1277% | AWP \| LongDog | $108.99 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Classified | 0.6394% | M4A4 \| Hellish | $36.85 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Classified | 0.6394% | MP9 \| Latte Rush | $21.65 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Restricted | 3.2014% | Tec-9 \| Whiteout | $5.32 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Restricted | 3.2014% | MAC-10 \| Derailment | $2.72 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Restricted | 3.2014% | Zeus x27 \| Charged Up | $3.22 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Mil-Spec | 16.0061% | UMP-45 \| Late Night Transit | $0.34 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Mil-Spec | 16.0061% | XM1014 \| Run Run Run | $0.28 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Mil-Spec | 16.0061% | Glock-18 \| Green Line | $0.62 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Mil-Spec | 16.0061% | FAMAS \| 2A2F | $0.57 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Industrial Grade | 80.0254% | Galil AR \| Green Apple | $0.36 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Industrial Grade | 80.0254% | P250 \| Constructivist | $0.06 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Industrial Grade | 80.0254% | P90 \| Straight Dimes | $0.06 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Industrial Grade | 80.0254% | CZ75-Auto \| Copper Fiber | $0.06 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Industrial Grade | 80.0254% | AUG \| Steel Sentinel | $0.06 | Steam Community Market |
+| Budapest 2025 Train Souvenir Package | Souvenir Package | 2025-11-12 | $2.89 | Industrial Grade | 80.0254% | Nova \| Rain Station | $0.05 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Covert | 0.0255% | AK-47 \| Gold Arabesque | $1535.13 | CSMarketCap |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Classified | 0.1278% | UMP-45 \| Fade | $208.72 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Classified | 0.1278% | SSG 08 \| Death Strike | $160.54 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Restricted | 0.6401% | USP-S \| Orange Anolis | $19.49 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Restricted | 0.6401% | M4A4 \| Red DDPAT | $20.50 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Restricted | 0.6401% | MAC-10 \| Case Hardened | $24.62 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Mil-Spec | 3.2001% | P250 \| Black & Tan | $4.64 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Mil-Spec | 3.2001% | Nova \| Quick Sand | $4.87 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Mil-Spec | 3.2001% | G3SG1 \| New Roots | $5.07 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Mil-Spec | 3.2001% | Galil AR \| Amber Fade | $3.93 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Industrial Grade | 15.9994% | AUG \| Spalted Wood | $0.59 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Industrial Grade | 15.9994% | MP9 \| Old Roots | $0.59 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Industrial Grade | 15.9994% | Five-SeveN \| Withered Vine | $0.60 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Industrial Grade | 15.9994% | M249 \| Midnight Palm | $0.57 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Consumer Grade | 80.0071% | R8 Revolver \| Desert Brush | $0.09 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Consumer Grade | 80.0071% | P90 \| Desert DDPAT | $0.09 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Consumer Grade | 80.0071% | SG 553 \| Bleached | $0.09 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Consumer Grade | 80.0071% | MP7 \| Prey | $0.09 | Steam Community Market |
+| Austin 2025 Dust II Souvenir Package | Souvenir Package | — | $3.68 | Consumer Grade | 80.0071% | Sawed-Off \| Parched | $0.09 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $749.62 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Classified | 0.1278% | P90 \| Run and Hide | $117.62 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Classified | 0.1278% | AK-47 \| Panthera onca | $117.73 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $17.06 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $16.93 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Restricted | 0.6401% | USP-S \| Ancient Visions | $16.93 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $3.49 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $4.48 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $4.76 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $3.00 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $3.10 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.89 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $3.10 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $3.01 | Steam Community Market |
 | BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Consumer Grade | 80.0071% | P90 \| Ancient Earth | $0.30 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.33 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.30 | Steam Community Market |
 | BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Consumer Grade | 80.0071% | Nova \| Army Sheen | $0.30 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.30 | Steam Community Market |
-| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.27 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Covert | 0.0255% | M4A4 \| Eye of Horus | $443.86 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Classified | 0.1278% | FAMAS \| Waters of Nephthys | $61.20 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Classified | 0.1278% | P250 \| Apep's Curse | $76.63 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | Glock-18 \| Ramese's Reach | $16.05 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | Nova \| Sobek's Bite | $9.33 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | P90 \| ScaraB Rush | $9.84 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | Tec-9 \| Mummy's Rot | $1.82 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | AK-47 \| Steel Delta | $3.37 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | AWP \| Black Nile | $6.87 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | MAG-7 \| Copper Coated | $1.68 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | M4A1-S \| Mud-Spec | $0.81 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | SSG 08 \| Azure Glyph | $0.35 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | USP-S \| Desert Tactical | $0.35 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | MAC-10 \| Echoing Sands | $0.27 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | R8 Revolver \| Inlay | $0.10 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | M249 \| Submerged | $0.07 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | XM1014 \| Hieroglyph | $0.07 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | MP7 \| Sunbaked | $0.09 | Steam Community Market |
-| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | AUG \| Snake Pit | $0.10 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $25.76 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Classified | 0.1279% | SG 553 \| Integrale | $47.41 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6402% | P250 \| Vino Primo | $8.86 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6402% | MP7 \| Fade | $28.83 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6402% | AK-47 \| Safety Net | $18.41 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.75 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | M4A4 \| Converter | $3.56 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $4.10 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $1.25 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.48 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.23 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.14 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $1.35 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.07 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.07 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.06 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.07 | Steam Community Market |
-| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.07 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Covert | 0.0255% | AWP \| Desert Hydra | $1600.39 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $176.57 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $218.15 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $27.03 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $26.69 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6401% | AUG \| Sand Storm | $25.50 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $3.55 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | MP9 \| Music Box | $3.03 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | M249 \| Humidor | $3.09 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $3.39 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.53 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.50 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.42 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.44 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | P250 \| Drought | $0.09 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.11 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.11 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.09 | Steam Community Market |
-| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.09 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Classified | 0.1279% | Tec-9 \| Remote Control | $24.52 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Classified | 0.1279% | M4A1-S \| Control Panel | $45.41 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Restricted | 0.6402% | AUG \| Random Access | $3.15 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Restricted | 0.6402% | MAG-7 \| Core Breach | $4.27 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $18.84 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.44 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $1.88 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.46 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | AWP \| Acheron | $4.66 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.46 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.19 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.38 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.45 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.29 | Steam Community Market |
+| BLAST Austin 2025 Ancient Souvenir Package | Souvenir Package | — | $3.60 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.30 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Covert | 0.0255% | M4A4 \| Eye of Horus | $288.97 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Classified | 0.1278% | FAMAS \| Waters of Nephthys | $41.63 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Classified | 0.1278% | P250 \| Apep's Curse | $54.14 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | Glock-18 \| Ramese's Reach | $14.51 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | Nova \| Sobek's Bite | $5.60 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | P90 \| ScaraB Rush | $7.72 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | Tec-9 \| Mummy's Rot | $1.07 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | AK-47 \| Steel Delta | $2.15 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | AWP \| Black Nile | $3.60 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | MAG-7 \| Copper Coated | $0.84 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | M4A1-S \| Mud-Spec | $0.51 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | SSG 08 \| Azure Glyph | $0.20 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | USP-S \| Desert Tactical | $0.24 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | MAC-10 \| Echoing Sands | $0.18 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | R8 Revolver \| Inlay | $0.07 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | M249 \| Submerged | $0.04 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | XM1014 \| Hieroglyph | $0.05 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | MP7 \| Sunbaked | $0.07 | Steam Community Market |
+| BLAST Austin 2025 Anubis Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | AUG \| Snake Pit | $0.07 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $15.26 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Classified | 0.1279% | SG 553 \| Integrale | $46.02 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6402% | P250 \| Vino Primo | $5.08 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6402% | MP7 \| Fade | $25.58 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6402% | AK-47 \| Safety Net | $14.31 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.34 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | M4A4 \| Converter | $2.15 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $1.30 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $0.64 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.36 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.18 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.09 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $0.81 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.04 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.04 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.05 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.04 | Steam Community Market |
+| BLAST Austin 2025 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.05 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Covert | 0.0255% | AWP \| Desert Hydra | $1227.67 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $150.43 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $158.13 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $16.87 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $17.13 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6401% | AUG \| Sand Storm | $18.48 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $2.30 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | MP9 \| Music Box | $2.33 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | M249 \| Humidor | $2.38 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $2.32 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.26 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.25 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.27 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.26 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | P250 \| Drought | $0.06 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.05 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.05 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.05 | Steam Community Market |
+| BLAST Austin 2025 Mirage 2021 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.05 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Classified | 0.1279% | Tec-9 \| Remote Control | $23.64 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Classified | 0.1279% | M4A1-S \| Control Panel | $41.36 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Restricted | 0.6402% | AUG \| Random Access | $1.65 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Restricted | 0.6402% | MAG-7 \| Core Breach | $1.88 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $15.00 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.32 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $0.40 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.34 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | AWP \| Acheron | $2.90 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.30 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.14 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.34 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.35 | Steam Community Market |
 | BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | PP-Bizon \| Facility Sketch | $0.09 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.07 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.07 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.10 | Steam Community Market |
-| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.07 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Covert | 0.1277% | AWP \| LongDog | $323.11 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Classified | 0.6394% | M4A4 \| Hellish | $55.20 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Classified | 0.6394% | MP9 \| Latte Rush | $69.29 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 3.2014% | Tec-9 \| Whiteout | $7.49 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 3.2014% | MAC-10 \| Derailment | $3.92 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 3.2014% | Zeus x27 \| Charged Up | $4.07 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 16.0061% | UMP-45 \| Late Night Transit | $0.45 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 16.0061% | XM1014 \| Run Run Run | $0.29 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 16.0061% | Glock-18 \| Green Line | $0.94 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 16.0061% | FAMAS \| 2A2F | $0.83 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 80.0254% | Galil AR \| Green Apple | $0.48 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 80.0254% | P250 \| Constructivist | $0.30 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 80.0254% | P90 \| Straight Dimes | $0.10 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 80.0254% | CZ75-Auto \| Copper Fiber | $0.10 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 80.0254% | AUG \| Steel Sentinel | $0.09 | Steam Community Market |
-| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 80.0254% | Nova \| Rain Station | $0.08 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $788.98 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Classified | 0.1278% | P90 \| Run and Hide | $139.70 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Classified | 0.1278% | AK-47 \| Panthera onca | $209.11 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $24.63 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $27.65 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Restricted | 0.6401% | USP-S \| Ancient Visions | $24.21 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $4.77 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $5.57 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $5.55 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $4.22 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $2.61 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.55 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $2.59 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $2.42 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.04 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.04 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.05 | Steam Community Market |
+| BLAST Austin 2025 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.05 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Covert | 0.1277% | AWP \| LongDog | $108.99 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Classified | 0.6394% | M4A4 \| Hellish | $36.85 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Classified | 0.6394% | MP9 \| Latte Rush | $21.65 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 3.2014% | Tec-9 \| Whiteout | $5.32 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 3.2014% | MAC-10 \| Derailment | $2.72 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 3.2014% | Zeus x27 \| Charged Up | $3.22 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 16.0061% | UMP-45 \| Late Night Transit | $0.34 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 16.0061% | XM1014 \| Run Run Run | $0.28 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 16.0061% | Glock-18 \| Green Line | $0.62 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 16.0061% | FAMAS \| 2A2F | $0.57 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 80.0254% | Galil AR \| Green Apple | $0.36 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 80.0254% | P250 \| Constructivist | $0.06 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 80.0254% | P90 \| Straight Dimes | $0.06 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 80.0254% | CZ75-Auto \| Copper Fiber | $0.06 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 80.0254% | AUG \| Steel Sentinel | $0.06 | Steam Community Market |
+| BLAST Austin 2025 Train 2024 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 80.0254% | Nova \| Rain Station | $0.05 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $749.62 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Classified | 0.1278% | P90 \| Run and Hide | $117.62 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Classified | 0.1278% | AK-47 \| Panthera onca | $117.73 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $17.06 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $16.93 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Restricted | 0.6401% | USP-S \| Ancient Visions | $16.93 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $3.49 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $4.48 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $4.76 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $3.00 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $3.10 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.89 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $3.10 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $3.01 | Steam Community Market |
 | BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Consumer Grade | 80.0071% | P90 \| Ancient Earth | $0.30 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.33 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.30 | Steam Community Market |
 | BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Consumer Grade | 80.0071% | Nova \| Army Sheen | $0.30 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.30 | Steam Community Market |
-| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.27 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Covert | 0.0255% | M4A4 \| Eye of Horus | $443.86 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Classified | 0.1278% | FAMAS \| Waters of Nephthys | $61.20 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Classified | 0.1278% | P250 \| Apep's Curse | $76.63 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6401% | Glock-18 \| Ramese's Reach | $16.05 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6401% | Nova \| Sobek's Bite | $9.33 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6401% | P90 \| ScaraB Rush | $9.84 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | Tec-9 \| Mummy's Rot | $1.82 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | AK-47 \| Steel Delta | $3.37 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | AWP \| Black Nile | $6.87 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | MAG-7 \| Copper Coated | $1.68 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | M4A1-S \| Mud-Spec | $0.81 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | SSG 08 \| Azure Glyph | $0.35 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | USP-S \| Desert Tactical | $0.35 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | MAC-10 \| Echoing Sands | $0.27 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | R8 Revolver \| Inlay | $0.10 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | M249 \| Submerged | $0.07 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | XM1014 \| Hieroglyph | $0.07 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | MP7 \| Sunbaked | $0.09 | Steam Community Market |
-| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | AUG \| Snake Pit | $0.10 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $25.76 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Classified | 0.1279% | SG 553 \| Integrale | $47.41 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6402% | P250 \| Vino Primo | $8.86 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6402% | MP7 \| Fade | $28.83 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6402% | AK-47 \| Safety Net | $18.41 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.75 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2009% | M4A4 \| Converter | $3.56 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $4.10 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $1.25 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.48 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.23 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.14 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $1.35 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.07 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.07 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.06 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.07 | Steam Community Market |
-| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.07 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Covert | 0.0255% | AWP \| Desert Hydra | $1600.39 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $176.57 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $218.15 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $27.03 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $26.69 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Restricted | 0.6401% | AUG \| Sand Storm | $25.50 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $3.55 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2001% | MP9 \| Music Box | $3.03 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2001% | M249 \| Humidor | $3.09 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $3.39 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.53 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.50 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.42 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.44 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0071% | P250 \| Drought | $0.09 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.11 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.11 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.09 | Steam Community Market |
-| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.09 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Classified | 0.1279% | Tec-9 \| Remote Control | $24.52 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Classified | 0.1279% | M4A1-S \| Control Panel | $45.41 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Restricted | 0.6402% | AUG \| Random Access | $3.15 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Restricted | 0.6402% | MAG-7 \| Core Breach | $4.27 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $18.84 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.44 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $1.88 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.46 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2009% | AWP \| Acheron | $4.66 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.46 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.19 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.38 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.45 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.29 | Steam Community Market |
+| BLAST.tv Paris 2023 Ancient Souvenir Package | Souvenir Package | — | $5.00 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.30 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Covert | 0.0255% | M4A4 \| Eye of Horus | $288.97 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Classified | 0.1278% | FAMAS \| Waters of Nephthys | $41.63 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Classified | 0.1278% | P250 \| Apep's Curse | $54.14 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6401% | Glock-18 \| Ramese's Reach | $14.51 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6401% | Nova \| Sobek's Bite | $5.60 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6401% | P90 \| ScaraB Rush | $7.72 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | Tec-9 \| Mummy's Rot | $1.07 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | AK-47 \| Steel Delta | $2.15 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | AWP \| Black Nile | $3.60 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | MAG-7 \| Copper Coated | $0.84 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | M4A1-S \| Mud-Spec | $0.51 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | SSG 08 \| Azure Glyph | $0.20 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | USP-S \| Desert Tactical | $0.24 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | MAC-10 \| Echoing Sands | $0.18 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | R8 Revolver \| Inlay | $0.07 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | M249 \| Submerged | $0.04 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | XM1014 \| Hieroglyph | $0.05 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | MP7 \| Sunbaked | $0.07 | Steam Community Market |
+| BLAST.tv Paris 2023 Anubis Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | AUG \| Snake Pit | $0.07 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $15.26 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Classified | 0.1279% | SG 553 \| Integrale | $46.02 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6402% | P250 \| Vino Primo | $5.08 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6402% | MP7 \| Fade | $25.58 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6402% | AK-47 \| Safety Net | $14.31 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.34 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2009% | M4A4 \| Converter | $2.15 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $1.30 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $0.64 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.36 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.18 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.09 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $0.81 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.04 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.04 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.05 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.04 | Steam Community Market |
+| BLAST.tv Paris 2023 Inferno 2018 Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.05 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Covert | 0.0255% | AWP \| Desert Hydra | $1227.67 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $150.43 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $158.13 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $16.87 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $17.13 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Restricted | 0.6401% | AUG \| Sand Storm | $18.48 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $2.30 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2001% | MP9 \| Music Box | $2.33 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2001% | M249 \| Humidor | $2.38 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $2.32 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.26 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.25 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.27 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.26 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0071% | P250 \| Drought | $0.06 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.05 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.05 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.05 | Steam Community Market |
+| BLAST.tv Paris 2023 Mirage 2021 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.05 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Classified | 0.1279% | Tec-9 \| Remote Control | $23.64 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Classified | 0.1279% | M4A1-S \| Control Panel | $41.36 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Restricted | 0.6402% | AUG \| Random Access | $1.65 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Restricted | 0.6402% | MAG-7 \| Core Breach | $1.88 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $15.00 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.32 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $0.40 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.34 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2009% | AWP \| Acheron | $2.90 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.30 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.14 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.34 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.35 | Steam Community Market |
 | BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0275% | PP-Bizon \| Facility Sketch | $0.09 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.07 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.07 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.10 | Steam Community Market |
-| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.07 | Steam Community Market |
-| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Covert | 0.0255% | M4A1-S \| Imminent Danger | $1021.00 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Classified | 0.1278% | Five-SeveN \| Fall Hazard | $133.04 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Classified | 0.1278% | SG 553 \| Hazard Pay | $118.70 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | Galil AR \| CAUTION! | $31.13 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | MAG-7 \| Prism Terrace | $24.48 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | P250 \| Digital Architect | $20.97 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | AK-47 \| Green Laminate | $18.84 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | P90 \| Schematic | $5.00 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | Nova \| Interlock | $4.72 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | Negev \| Infrastructure | $5.70 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | Glock-18 \| Red Tire | $1.71 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | UMP-45 \| Mechanism | $1.90 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | SSG 08 \| Carbon Fiber | $2.49 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | PP-Bizon \| Breaker Box | $1.91 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | MAC-10 \| Strats | $0.44 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | FAMAS \| Faulty Wiring | $0.48 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | XM1014 \| Blue Tire | $0.46 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | CZ75-Auto \| Framework | $0.58 | Steam Community Market |
-| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | Dual Berettas \| Oil Change | $0.45 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $24.42 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Restricted | 0.6402% | P2000 \| Amber Fade | $20.94 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Restricted | 0.6402% | M4A1-S \| Nitro | $26.09 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Restricted | 0.6402% | AWP \| Pit Viper | $19.79 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Restricted | 0.6402% | Dual Berettas \| Cobalt Quartz | $17.83 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Restricted | 0.6402% | Tec-9 \| Red Quartz | $13.68 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Restricted | 0.6402% | MAG-7 \| Bulldozer | $22.62 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $6.75 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $10.08 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.48 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | FAMAS \| Teardown | $22.28 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | Five-SeveN \| Silver Quartz | $11.18 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | SSG 08 \| Acid Fade | $20.64 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | Glock-18 \| Candy Apple | $17.60 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | MP7 \| Anodized Navy | $17.57 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | Sawed-Off \| Full Stop | $33.26 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | SG 553 \| Anodized Navy | $9.49 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | USP-S \| Night Ops | $12.30 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | P90 \| Teardown | $31.24 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | Desert Eagle \| Urban Rubble | $8.33 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | Sawed-Off \| Amber Fade | $1.49 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | MP9 \| Hot Rod | $258.14 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | UMP-45 \| Blaze | $38.69 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Mil-Spec | 3.2009% | MAC-10 \| Amber Fade | $20.20 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.97 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $3.10 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $1.34 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $1.24 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $2.08 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | USP-S \| Forest Leaves | $4.13 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | AUG \| Condemned | $3.12 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | MP9 \| Orange Peel | $6.82 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | G3SG1 \| VariCamo | $3.27 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | Galil AR \| VariCamo | $5.93 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | M249 \| Gator Mesh | $6.17 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | Nova \| Candy Apple | $8.25 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | UMP-45 \| Gunsmoke | $5.60 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | P2000 \| Granite Marbleized | $6.89 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | Dual Berettas \| Stained | $5.93 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | M4A1-S \| Boreal Forest | $3.93 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | XM1014 \| CaliCamo | $16.96 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | XM1014 \| Blue Steel | $4.32 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | AWP \| Safari Mesh | $5.46 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | Desert Eagle \| Mudder | $5.69 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | FAMAS \| Cyanospatter | $4.10 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | PP-Bizon \| Night Ops | $2.71 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | MAC-10 \| Candy Apple | $2.98 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | M4A4 \| Urban DDPAT | $4.00 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | MAG-7 \| Metallic DDPAT | $2.31 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | P250 \| Metallic DDPAT | $4.50 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | SCAR-20 \| Carbon Fiber | $2.28 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | P90 \| Ash Wood | $1.68 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | Glock-18 \| Groundwater | $16.38 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | MP7 \| Orange Peel | $15.42 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | SSG 08 \| Tropical Storm | $17.09 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | Negev \| CaliCamo | $15.55 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Industrial Grade | 16.0035% | SG 553 \| Gator Mesh | $16.22 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.37 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $1.08 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.34 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.36 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.35 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | Nova \| Predator | $0.30 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | Dual Berettas \| Contractor | $4.64 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | SCAR-20 \| Contractor | $7.38 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | SSG 08 \| Blue Spruce | $3.91 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | Tec-9 \| Army Mesh | $4.56 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | MP7 \| Army Recon | $7.38 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | Tec-9 \| Groundwater | $3.70 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | AUG \| Contractor | $3.23 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | FAMAS \| Colony | $2.99 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | Nova \| Sand Dune | $9.00 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | PP-Bizon \| Sand Dashed | $3.53 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | P250 \| Boreal Forest | $4.29 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | XM1014 \| Blue Spruce | $1.73 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | AUG \| Storm | $3.90 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | Galil AR \| Sage Spray | $4.29 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | SG 553 \| Waves Perforated | $5.86 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | G3SG1 \| Jungle Dashed | $4.08 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | UMP-45 \| Urban DDPAT | $0.44 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | Dual Berettas \| Colony | $0.59 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | G3SG1 \| Polar Camo | $0.71 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | Five-SeveN \| Forest Night | $0.68 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | Nova \| Polar Mesh | $0.43 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | PP-Bizon \| Urban Dashed | $0.41 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | P250 \| Bone Mask | $2.13 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | Five-SeveN \| Contractor | $2.24 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | AUG \| Colony | $2.09 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | G3SG1 \| Safari Mesh | $1.98 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | P90 \| Scorched | $2.16 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | Galil AR \| Hunting Blind | $2.20 | Steam Community Market |
-| DreamHack 2013 Souvenir Package | Souvenir Package | — | $920.00 | Consumer Grade | 80.0275% | R8 Revolver \| Bone Mask | $4.27 | Steam Community Market |
-| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $83.49 | Restricted | 3.2262% | FAMAS \| Styx | $20.65 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $83.49 | Restricted | 3.2262% | Galil AR \| Cerberus | $56.85 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $83.49 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $27.85 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $83.49 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $16.44 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $83.49 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.92 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $83.49 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $15.36 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $83.49 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $16.96 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $83.49 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $3.00 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $83.49 | Industrial Grade | 80.644% | P250 \| Contamination | $2.49 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $83.49 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $2.67 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $83.49 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $2.90 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $83.49 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.91 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $83.49 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $2.41 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1150.00 | Covert | 0.0255% | AWP \| Dragon Lore | $6095.51 | CSMarketCap |
-| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1150.00 | Classified | 0.1278% | M4A1-S \| Knight | $2385.92 | CSMarketCap |
-| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1150.00 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $469.95 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1150.00 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $461.53 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1150.00 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $68.26 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1150.00 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $67.86 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1150.00 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $19.17 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1150.00 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.90 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1150.00 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $11.02 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1150.00 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $13.09 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1150.00 | Consumer Grade | 80.0071% | P90 \| Storm | $2.24 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1150.00 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $2.44 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1150.00 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.87 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1150.00 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $2.41 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1150.00 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $2.34 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $24.42 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Restricted | 0.6402% | P2000 \| Amber Fade | $20.94 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $6.75 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $10.08 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.48 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.97 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $3.10 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $1.34 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $1.24 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $2.08 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.37 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $1.08 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.34 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.36 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.35 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $80.40 | Consumer Grade | 80.0275% | Nova \| Predator | $0.30 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Inferno Souvenir Package | Souvenir Package | — | $59.16 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $17.48 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Inferno Souvenir Package | Souvenir Package | — | $59.16 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $20.47 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Inferno Souvenir Package | Souvenir Package | — | $59.16 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.54 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Inferno Souvenir Package | Souvenir Package | — | $59.16 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $15.07 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Inferno Souvenir Package | Souvenir Package | — | $59.16 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $1.91 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Inferno Souvenir Package | Souvenir Package | — | $59.16 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.88 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $174.20 | Restricted | 0.641% | MAG-7 \| Bulldozer | $22.62 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $174.20 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $258.14 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $174.20 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $38.69 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $174.20 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $20.20 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $174.20 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $16.38 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $174.20 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $15.42 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $174.20 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $17.09 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $174.20 | Industrial Grade | 16.024% | Negev \| CaliCamo | $15.55 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $174.20 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $16.22 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $174.20 | Consumer Grade | 80.13% | P250 \| Bone Mask | $2.13 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $174.20 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $2.24 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $174.20 | Consumer Grade | 80.13% | AUG \| Colony | $2.09 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $174.20 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.98 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $174.20 | Consumer Grade | 80.13% | P90 \| Scorched | $2.16 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $174.20 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $2.20 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $160.02 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $160.02 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $160.02 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $160.02 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $160.02 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $160.02 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $160.02 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $160.02 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $160.02 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $160.02 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $160.02 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $160.02 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $160.02 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $160.02 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $160.02 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $80.40 | Restricted | 0.641% | Tec-9 \| Red Quartz | $13.68 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $80.40 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $8.33 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $80.40 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $1.49 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $80.40 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.98 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $80.40 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $4.00 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $80.40 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $2.31 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $80.40 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $4.50 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $80.40 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $2.28 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $80.40 | Industrial Grade | 16.024% | P90 \| Ash Wood | $1.68 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $80.40 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.44 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $80.40 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.59 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $80.40 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.71 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $80.40 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.68 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $80.40 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.43 | Steam Community Market |
-| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $80.40 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.41 | Steam Community Market |
-| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Restricted | 3.2262% | FAMAS \| Styx | $20.65 | Steam Community Market |
-| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Restricted | 3.2262% | Galil AR \| Cerberus | $56.85 | Steam Community Market |
-| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $27.85 | Steam Community Market |
-| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $16.44 | Steam Community Market |
-| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.92 | Steam Community Market |
-| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $15.36 | Steam Community Market |
-| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $16.96 | Steam Community Market |
-| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $3.00 | Steam Community Market |
-| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Industrial Grade | 80.644% | P250 \| Contamination | $2.49 | Steam Community Market |
-| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $2.67 | Steam Community Market |
-| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $2.90 | Steam Community Market |
-| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.91 | Steam Community Market |
-| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $2.41 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.04 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.04 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.05 | Steam Community Market |
+| BLAST.tv Paris 2023 Nuke 2018 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.05 | Steam Community Market |
+| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| BLAST.tv Paris 2023 Overpass Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Covert | 0.0255% | M4A1-S \| Imminent Danger | $963.26 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Classified | 0.1278% | Five-SeveN \| Fall Hazard | $104.34 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Classified | 0.1278% | SG 553 \| Hazard Pay | $101.68 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | Galil AR \| CAUTION! | $29.98 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | MAG-7 \| Prism Terrace | $17.42 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | P250 \| Digital Architect | $17.10 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | AK-47 \| Green Laminate | $11.74 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | P90 \| Schematic | $4.88 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | Nova \| Interlock | $4.78 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | Negev \| Infrastructure | $4.37 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | Glock-18 \| Red Tire | $1.54 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | UMP-45 \| Mechanism | $1.20 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | SSG 08 \| Carbon Fiber | $2.33 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | PP-Bizon \| Breaker Box | $1.23 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | MAC-10 \| Strats | $0.36 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | FAMAS \| Faulty Wiring | $0.40 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | XM1014 \| Blue Tire | $0.37 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | CZ75-Auto \| Framework | $0.42 | Steam Community Market |
+| BLAST.tv Paris 2023 Vertigo 2021 Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | Dual Berettas \| Oil Change | $0.36 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $14.18 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Restricted | 0.6402% | P2000 \| Amber Fade | $6.85 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Restricted | 0.6402% | M4A1-S \| Nitro | $11.99 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Restricted | 0.6402% | AWP \| Pit Viper | $9.72 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Restricted | 0.6402% | Dual Berettas \| Cobalt Quartz | $25.57 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Restricted | 0.6402% | Tec-9 \| Red Quartz | $5.47 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Restricted | 0.6402% | MAG-7 \| Bulldozer | $16.88 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $4.14 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $4.62 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.62 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | FAMAS \| Teardown | $10.36 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | Five-SeveN \| Silver Quartz | $7.14 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | SSG 08 \| Acid Fade | $8.51 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | Glock-18 \| Candy Apple | $17.53 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | MP7 \| Anodized Navy | $19.09 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | Sawed-Off \| Full Stop | $10.00 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | SG 553 \| Anodized Navy | $8.92 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | USP-S \| Night Ops | $6.86 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | P90 \| Teardown | $17.14 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | Desert Eagle \| Urban Rubble | $4.51 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | Sawed-Off \| Amber Fade | $0.78 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | MP9 \| Hot Rod | $214.86 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | UMP-45 \| Blaze | $29.00 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Mil-Spec | 3.2009% | MAC-10 \| Amber Fade | $10.50 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.64 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $2.22 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $0.89 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $0.74 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $1.62 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | USP-S \| Forest Leaves | $3.64 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | AUG \| Condemned | $3.92 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | MP9 \| Orange Peel | $10.88 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | G3SG1 \| VariCamo | $7.01 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | Galil AR \| VariCamo | $25.10 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | M249 \| Gator Mesh | $7.16 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | Nova \| Candy Apple | $3.64 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | UMP-45 \| Gunsmoke | $8.87 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | P2000 \| Granite Marbleized | $6.55 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | Dual Berettas \| Stained | $3.53 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | M4A1-S \| Boreal Forest | $2.99 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | XM1014 \| CaliCamo | $3.63 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | XM1014 \| Blue Steel | $4.72 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | AWP \| Safari Mesh | $3.61 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | Desert Eagle \| Mudder | $8.62 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | FAMAS \| Cyanospatter | $8.34 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | PP-Bizon \| Night Ops | $4.86 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | MAC-10 \| Candy Apple | $2.39 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | M4A4 \| Urban DDPAT | $3.63 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | MAG-7 \| Metallic DDPAT | $1.23 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | P250 \| Metallic DDPAT | $2.41 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | SCAR-20 \| Carbon Fiber | $1.50 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | P90 \| Ash Wood | $0.96 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | Glock-18 \| Groundwater | $13.72 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | MP7 \| Orange Peel | $13.80 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | SSG 08 \| Tropical Storm | $13.92 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | Negev \| CaliCamo | $13.88 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Industrial Grade | 16.0035% | SG 553 \| Gator Mesh | $14.15 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.28 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $0.98 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.20 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.30 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.27 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | Nova \| Predator | $0.19 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | Dual Berettas \| Contractor | $1.68 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | SCAR-20 \| Contractor | $5.95 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | SSG 08 \| Blue Spruce | $2.68 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | Tec-9 \| Army Mesh | $6.02 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | MP7 \| Army Recon | $3.63 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | Tec-9 \| Groundwater | $3.35 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | AUG \| Contractor | $1.66 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | FAMAS \| Colony | $2.00 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | Nova \| Sand Dune | $5.88 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | PP-Bizon \| Sand Dashed | $3.06 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | P250 \| Boreal Forest | $2.92 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | XM1014 \| Blue Spruce | $3.04 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | AUG \| Storm | $3.60 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | Galil AR \| Sage Spray | $3.56 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | SG 553 \| Waves Perforated | $3.58 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | G3SG1 \| Jungle Dashed | $4.73 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | UMP-45 \| Urban DDPAT | $0.31 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | Dual Berettas \| Colony | $0.37 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | G3SG1 \| Polar Camo | $0.51 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | Five-SeveN \| Forest Night | $0.49 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | Nova \| Polar Mesh | $0.32 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | PP-Bizon \| Urban Dashed | $0.26 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | P250 \| Bone Mask | $1.84 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | Five-SeveN \| Contractor | $1.93 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | AUG \| Colony | $1.80 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | G3SG1 \| Safari Mesh | $1.90 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | P90 \| Scorched | $1.90 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | Galil AR \| Hunting Blind | $1.85 | Steam Community Market |
+| DreamHack 2013 Souvenir Package | Souvenir Package | — | $795.25 | Consumer Grade | 80.0275% | R8 Revolver \| Bone Mask | $3.57 | Steam Community Market |
+| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $748.12 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $748.12 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $748.12 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $748.12 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $748.12 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $748.12 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $748.12 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $748.12 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $748.12 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $748.12 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $748.12 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $748.12 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $748.12 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $748.12 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| DreamHack 2014 Overpass Souvenir Package | Souvenir Package | — | $748.12 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $72.70 | Restricted | 3.2262% | FAMAS \| Styx | $14.62 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $72.70 | Restricted | 3.2262% | Galil AR \| Cerberus | $51.24 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $72.70 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $17.75 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $72.70 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $14.95 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $72.70 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.37 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $72.70 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $16.62 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $72.70 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $12.38 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $72.70 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $1.91 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $72.70 | Industrial Grade | 80.644% | P250 \| Contamination | $2.01 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $72.70 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $1.93 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $72.70 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $1.92 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $72.70 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.48 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cache Souvenir Package | Souvenir Package | — | $72.70 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $1.96 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $696.16 | Covert | 0.0255% | AWP \| Dragon Lore | $6095.51 | CSMarketCap |
+| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $696.16 | Classified | 0.1278% | M4A1-S \| Knight | $2385.92 | CSMarketCap |
+| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $696.16 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $362.67 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $696.16 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $435.41 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $696.16 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $73.04 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $696.16 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $62.44 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $696.16 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $11.01 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $696.16 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.48 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $696.16 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $8.46 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $696.16 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $9.90 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $696.16 | Consumer Grade | 80.0071% | P90 \| Storm | $1.78 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $696.16 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $1.91 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $696.16 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.07 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $696.16 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $1.98 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package | Souvenir Package | — | $696.16 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $1.70 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $14.18 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Restricted | 0.6402% | P2000 \| Amber Fade | $6.85 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $4.14 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $4.62 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.62 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.64 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $2.22 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $0.89 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $0.74 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $1.62 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.28 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $0.98 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.20 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.30 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.27 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Dust II Souvenir Package | Souvenir Package | — | $75.07 | Consumer Grade | 80.0275% | Nova \| Predator | $0.19 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Inferno Souvenir Package | Souvenir Package | — | $52.82 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $12.26 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Inferno Souvenir Package | Souvenir Package | — | $52.82 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $16.52 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Inferno Souvenir Package | Souvenir Package | — | $52.82 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.49 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Inferno Souvenir Package | Souvenir Package | — | $52.82 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $9.82 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Inferno Souvenir Package | Souvenir Package | — | $52.82 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $0.98 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Inferno Souvenir Package | Souvenir Package | — | $52.82 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.22 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $72.53 | Restricted | 0.641% | MAG-7 \| Bulldozer | $16.88 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $72.53 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $214.86 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $72.53 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $29.00 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $72.53 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $10.50 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $72.53 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $13.72 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $72.53 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $13.80 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $72.53 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $13.92 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $72.53 | Industrial Grade | 16.024% | Negev \| CaliCamo | $13.88 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $72.53 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $14.15 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $72.53 | Consumer Grade | 80.13% | P250 \| Bone Mask | $1.84 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $72.53 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $1.93 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $72.53 | Consumer Grade | 80.13% | AUG \| Colony | $1.80 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $72.53 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.90 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $72.53 | Consumer Grade | 80.13% | P90 \| Scorched | $1.90 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Mirage Souvenir Package | Souvenir Package | — | $72.53 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $1.85 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $140.23 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $140.23 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $140.23 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $140.23 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $140.23 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $140.23 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $140.23 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $140.23 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $140.23 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $140.23 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $140.23 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $140.23 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $140.23 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $140.23 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Overpass Souvenir Package | Souvenir Package | — | $140.23 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $51.38 | Restricted | 0.641% | Tec-9 \| Red Quartz | $5.47 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $51.38 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $4.51 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $51.38 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $0.78 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $51.38 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.39 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $51.38 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $3.63 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $51.38 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $1.23 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $51.38 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $2.41 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $51.38 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $1.50 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $51.38 | Industrial Grade | 16.024% | P90 \| Ash Wood | $0.96 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $51.38 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.31 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $51.38 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.37 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $51.38 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.51 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $51.38 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.49 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $51.38 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.32 | Steam Community Market |
+| DreamHack Cluj-Napoca 2015 Train Souvenir Package | Souvenir Package | — | $51.38 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.26 | Steam Community Market |
+| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Restricted | 3.2262% | FAMAS \| Styx | $14.62 | Steam Community Market |
+| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Restricted | 3.2262% | Galil AR \| Cerberus | $51.24 | Steam Community Market |
+| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $17.75 | Steam Community Market |
+| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $14.95 | Steam Community Market |
+| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.37 | Steam Community Market |
+| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $16.62 | Steam Community Market |
+| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $12.38 | Steam Community Market |
+| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $1.91 | Steam Community Market |
+| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Industrial Grade | 80.644% | P250 \| Contamination | $2.01 | Steam Community Market |
+| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $1.93 | Steam Community Market |
+| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $1.92 | Steam Community Market |
+| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.48 | Steam Community Market |
+| DreamHack Winter 2014 Cache Souvenir Package | Souvenir Package | — | $75.00 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $1.96 | Steam Community Market |
 | DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Covert | 0.0255% | AWP \| Dragon Lore | $6095.51 | CSMarketCap |
 | DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Classified | 0.1278% | M4A1-S \| Knight | $2385.92 | CSMarketCap |
-| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $469.95 | Steam Community Market |
-| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $461.53 | Steam Community Market |
-| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $68.26 | Steam Community Market |
-| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $67.86 | Steam Community Market |
-| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $19.17 | Steam Community Market |
-| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.90 | Steam Community Market |
-| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $11.02 | Steam Community Market |
-| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $13.09 | Steam Community Market |
-| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Consumer Grade | 80.0071% | P90 \| Storm | $2.24 | Steam Community Market |
-| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $2.44 | Steam Community Market |
-| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.87 | Steam Community Market |
-| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $2.41 | Steam Community Market |
-| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $2.34 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $24.42 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Restricted | 0.6402% | P2000 \| Amber Fade | $20.94 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $6.75 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $10.08 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.48 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.97 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $3.10 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $1.34 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $1.24 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $2.08 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.37 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $1.08 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.34 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.36 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.35 | Steam Community Market |
-| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Consumer Grade | 80.0275% | Nova \| Predator | $0.30 | Steam Community Market |
-| DreamHack Winter 2014 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $17.48 | Steam Community Market |
-| DreamHack Winter 2014 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $20.47 | Steam Community Market |
-| DreamHack Winter 2014 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.54 | Steam Community Market |
-| DreamHack Winter 2014 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $15.07 | Steam Community Market |
-| DreamHack Winter 2014 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $1.91 | Steam Community Market |
-| DreamHack Winter 2014 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.88 | Steam Community Market |
-| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Restricted | 0.641% | MAG-7 \| Bulldozer | $22.62 | Steam Community Market |
-| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $258.14 | Steam Community Market |
-| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $38.69 | Steam Community Market |
-| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $20.20 | Steam Community Market |
-| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $16.38 | Steam Community Market |
-| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $15.42 | Steam Community Market |
-| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $17.09 | Steam Community Market |
-| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | Negev \| CaliCamo | $15.55 | Steam Community Market |
-| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $16.22 | Steam Community Market |
-| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | P250 \| Bone Mask | $2.13 | Steam Community Market |
-| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $2.24 | Steam Community Market |
-| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | AUG \| Colony | $2.09 | Steam Community Market |
-| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.98 | Steam Community Market |
-| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | P90 \| Scorched | $2.16 | Steam Community Market |
-| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $2.20 | Steam Community Market |
-| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Restricted | 0.641% | P250 \| Nuclear Threat | $93.15 | Steam Community Market |
-| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $249.07 | Steam Community Market |
-| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.05 | Steam Community Market |
-| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $14.14 | Steam Community Market |
-| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $12.90 | Steam Community Market |
-| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $13.51 | Steam Community Market |
-| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.90 | Steam Community Market |
-| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.88 | Steam Community Market |
-| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $2.99 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Restricted | 3.2262% | FAMAS \| Styx | $20.65 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Restricted | 3.2262% | Galil AR \| Cerberus | $56.85 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $27.85 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $16.44 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.92 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $15.36 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $16.96 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $3.00 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 80.644% | P250 \| Contamination | $2.49 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $2.67 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $2.90 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.91 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $2.41 | Steam Community Market |
+| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $362.67 | Steam Community Market |
+| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $435.41 | Steam Community Market |
+| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $73.04 | Steam Community Market |
+| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $62.44 | Steam Community Market |
+| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $11.01 | Steam Community Market |
+| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.48 | Steam Community Market |
+| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $8.46 | Steam Community Market |
+| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $9.90 | Steam Community Market |
+| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Consumer Grade | 80.0071% | P90 \| Storm | $1.78 | Steam Community Market |
+| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $1.91 | Steam Community Market |
+| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.07 | Steam Community Market |
+| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $1.98 | Steam Community Market |
+| DreamHack Winter 2014 Cobblestone Souvenir Package | Souvenir Package | — | $850.00 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $1.70 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $14.18 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Restricted | 0.6402% | P2000 \| Amber Fade | $6.85 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $4.14 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $4.62 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.62 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.64 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $2.22 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $0.89 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $0.74 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $1.62 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.28 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $0.98 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.20 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.30 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.27 | Steam Community Market |
+| DreamHack Winter 2014 Dust II Souvenir Package | Souvenir Package | — | $40.00 | Consumer Grade | 80.0275% | Nova \| Predator | $0.19 | Steam Community Market |
+| DreamHack Winter 2014 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $12.26 | Steam Community Market |
+| DreamHack Winter 2014 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $16.52 | Steam Community Market |
+| DreamHack Winter 2014 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.49 | Steam Community Market |
+| DreamHack Winter 2014 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $9.82 | Steam Community Market |
+| DreamHack Winter 2014 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $0.98 | Steam Community Market |
+| DreamHack Winter 2014 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.22 | Steam Community Market |
+| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Restricted | 0.641% | MAG-7 \| Bulldozer | $16.88 | Steam Community Market |
+| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $214.86 | Steam Community Market |
+| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $29.00 | Steam Community Market |
+| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $10.50 | Steam Community Market |
+| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $13.72 | Steam Community Market |
+| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $13.80 | Steam Community Market |
+| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $13.92 | Steam Community Market |
+| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | Negev \| CaliCamo | $13.88 | Steam Community Market |
+| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $14.15 | Steam Community Market |
+| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | P250 \| Bone Mask | $1.84 | Steam Community Market |
+| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $1.93 | Steam Community Market |
+| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | AUG \| Colony | $1.80 | Steam Community Market |
+| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.90 | Steam Community Market |
+| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | P90 \| Scorched | $1.90 | Steam Community Market |
+| DreamHack Winter 2014 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $1.85 | Steam Community Market |
+| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Restricted | 0.641% | P250 \| Nuclear Threat | $119.75 | Steam Community Market |
+| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $90.53 | Steam Community Market |
+| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.49 | Steam Community Market |
+| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $8.99 | Steam Community Market |
+| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $5.58 | Steam Community Market |
+| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $7.49 | Steam Community Market |
+| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.20 | Steam Community Market |
+| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.03 | Steam Community Market |
+| DreamHack Winter 2014 Nuke Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $1.66 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Restricted | 3.2262% | FAMAS \| Styx | $14.62 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Restricted | 3.2262% | Galil AR \| Cerberus | $51.24 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $17.75 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $14.95 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.37 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $16.62 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $12.38 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $1.91 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 80.644% | P250 \| Contamination | $2.01 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $1.93 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $1.92 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.48 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cache Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $1.96 | Steam Community Market |
 | ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Covert | 0.0255% | AWP \| Dragon Lore | $6095.51 | CSMarketCap |
 | ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Classified | 0.1278% | M4A1-S \| Knight | $2385.92 | CSMarketCap |
-| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $469.95 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $461.53 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $68.26 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $67.86 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $19.17 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.90 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $11.02 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $13.09 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Consumer Grade | 80.0071% | P90 \| Storm | $2.24 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $2.44 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.87 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $2.41 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $2.34 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $24.42 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Restricted | 0.6402% | P2000 \| Amber Fade | $20.94 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $6.75 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $10.08 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.48 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.97 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $3.10 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $1.34 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $1.24 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $2.08 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.37 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $1.08 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.34 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.36 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.35 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Consumer Grade | 80.0275% | Nova \| Predator | $0.30 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Restricted | 0.641% | MAG-7 \| Bulldozer | $22.62 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $258.14 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $38.69 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $20.20 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $16.38 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $15.42 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $17.09 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | Negev \| CaliCamo | $15.55 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $16.22 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | P250 \| Bone Mask | $2.13 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $2.24 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | AUG \| Colony | $2.09 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.98 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | P90 \| Scorched | $2.16 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $2.20 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Restricted | 0.641% | P250 \| Nuclear Threat | $93.15 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $249.07 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.05 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $14.14 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $12.90 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $13.51 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.90 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.88 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $2.99 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Restricted | 0.641% | Tec-9 \| Red Quartz | $13.68 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $8.33 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $1.49 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.98 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $4.00 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $2.31 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $4.50 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $2.28 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.024% | P90 \| Ash Wood | $1.68 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.44 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.59 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.71 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.68 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.43 | Steam Community Market |
-| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.41 | Steam Community Market |
-| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Restricted | 3.2262% | FAMAS \| Styx | $20.65 | Steam Community Market |
-| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Restricted | 3.2262% | Galil AR \| Cerberus | $56.85 | Steam Community Market |
-| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $27.85 | Steam Community Market |
-| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $16.44 | Steam Community Market |
-| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.92 | Steam Community Market |
-| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $15.36 | Steam Community Market |
-| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $16.96 | Steam Community Market |
-| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $3.00 | Steam Community Market |
-| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 80.644% | P250 \| Contamination | $2.49 | Steam Community Market |
-| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $2.67 | Steam Community Market |
-| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $2.90 | Steam Community Market |
-| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.91 | Steam Community Market |
-| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $2.41 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $362.67 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $435.41 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $73.04 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $62.44 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $11.01 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.48 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $8.46 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $9.90 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Consumer Grade | 80.0071% | P90 \| Storm | $1.78 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $1.91 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.07 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $1.98 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Cobblestone Souvenir Package | Souvenir Package | — | $680.00 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $1.70 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $14.18 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Restricted | 0.6402% | P2000 \| Amber Fade | $6.85 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $4.14 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $4.62 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.62 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.64 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $2.22 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $0.89 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $0.74 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $1.62 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.28 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $0.98 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.20 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.30 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.27 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Dust II Souvenir Package | Souvenir Package | — | $35.00 | Consumer Grade | 80.0275% | Nova \| Predator | $0.19 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Restricted | 0.641% | MAG-7 \| Bulldozer | $16.88 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $214.86 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $29.00 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $10.50 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $13.72 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $13.80 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $13.92 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | Negev \| CaliCamo | $13.88 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $14.15 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | P250 \| Bone Mask | $1.84 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $1.93 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | AUG \| Colony | $1.80 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.90 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | P90 \| Scorched | $1.90 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Mirage Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $1.85 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Restricted | 0.641% | P250 \| Nuclear Threat | $119.75 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $90.53 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.49 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $8.99 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $5.58 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $7.49 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.20 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.03 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Nuke Souvenir Package | Souvenir Package | — | $52.00 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $1.66 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Overpass Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Restricted | 0.641% | Tec-9 \| Red Quartz | $5.47 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $4.51 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $0.78 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.39 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $3.63 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $1.23 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $2.41 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $1.50 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.024% | P90 \| Ash Wood | $0.96 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.31 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.37 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.51 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.49 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.32 | Steam Community Market |
+| ELEAGUE Atlanta 2017 Train Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.26 | Steam Community Market |
+| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Restricted | 3.2262% | FAMAS \| Styx | $14.62 | Steam Community Market |
+| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Restricted | 3.2262% | Galil AR \| Cerberus | $51.24 | Steam Community Market |
+| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $17.75 | Steam Community Market |
+| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $14.95 | Steam Community Market |
+| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.37 | Steam Community Market |
+| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $16.62 | Steam Community Market |
+| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $12.38 | Steam Community Market |
+| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $1.91 | Steam Community Market |
+| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 80.644% | P250 \| Contamination | $2.01 | Steam Community Market |
+| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $1.93 | Steam Community Market |
+| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $1.92 | Steam Community Market |
+| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.48 | Steam Community Market |
+| ELEAGUE Boston 2018 Cache Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $1.96 | Steam Community Market |
 | ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Covert | 0.0255% | AWP \| Dragon Lore | $6095.51 | CSMarketCap |
 | ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Classified | 0.1278% | M4A1-S \| Knight | $2385.92 | CSMarketCap |
-| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $469.95 | Steam Community Market |
-| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $461.53 | Steam Community Market |
-| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $68.26 | Steam Community Market |
-| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $67.86 | Steam Community Market |
-| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $19.17 | Steam Community Market |
-| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.90 | Steam Community Market |
-| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $11.02 | Steam Community Market |
-| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $13.09 | Steam Community Market |
-| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Consumer Grade | 80.0071% | P90 \| Storm | $2.24 | Steam Community Market |
-| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $2.44 | Steam Community Market |
-| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.87 | Steam Community Market |
-| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $2.41 | Steam Community Market |
-| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $2.34 | Steam Community Market |
-| ELEAGUE Boston 2018 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $17.48 | Steam Community Market |
-| ELEAGUE Boston 2018 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $20.47 | Steam Community Market |
-| ELEAGUE Boston 2018 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.54 | Steam Community Market |
-| ELEAGUE Boston 2018 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $15.07 | Steam Community Market |
-| ELEAGUE Boston 2018 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $1.91 | Steam Community Market |
-| ELEAGUE Boston 2018 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.88 | Steam Community Market |
-| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Restricted | 0.641% | MAG-7 \| Bulldozer | $22.62 | Steam Community Market |
-| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $258.14 | Steam Community Market |
-| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $38.69 | Steam Community Market |
-| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $20.20 | Steam Community Market |
-| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $16.38 | Steam Community Market |
-| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $15.42 | Steam Community Market |
-| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $17.09 | Steam Community Market |
-| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | Negev \| CaliCamo | $15.55 | Steam Community Market |
-| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $16.22 | Steam Community Market |
-| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | P250 \| Bone Mask | $2.13 | Steam Community Market |
-| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $2.24 | Steam Community Market |
-| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | AUG \| Colony | $2.09 | Steam Community Market |
-| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.98 | Steam Community Market |
-| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | P90 \| Scorched | $2.16 | Steam Community Market |
-| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $2.20 | Steam Community Market |
-| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Restricted | 0.641% | P250 \| Nuclear Threat | $93.15 | Steam Community Market |
-| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $249.07 | Steam Community Market |
-| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.05 | Steam Community Market |
-| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $14.14 | Steam Community Market |
-| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $12.90 | Steam Community Market |
-| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $13.51 | Steam Community Market |
-| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.90 | Steam Community Market |
-| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.88 | Steam Community Market |
-| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $2.99 | Steam Community Market |
-| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Restricted | 0.641% | Tec-9 \| Red Quartz | $13.68 | Steam Community Market |
-| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $8.33 | Steam Community Market |
-| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $1.49 | Steam Community Market |
-| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.98 | Steam Community Market |
-| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $4.00 | Steam Community Market |
-| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $2.31 | Steam Community Market |
-| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $4.50 | Steam Community Market |
-| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $2.28 | Steam Community Market |
-| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | P90 \| Ash Wood | $1.68 | Steam Community Market |
-| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.44 | Steam Community Market |
-| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.59 | Steam Community Market |
-| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.71 | Steam Community Market |
-| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.68 | Steam Community Market |
-| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.43 | Steam Community Market |
-| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.41 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $24.42 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Restricted | 0.6402% | P2000 \| Amber Fade | $20.94 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Restricted | 0.6402% | M4A1-S \| Nitro | $26.09 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Restricted | 0.6402% | AWP \| Pit Viper | $19.79 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Restricted | 0.6402% | Dual Berettas \| Cobalt Quartz | $17.83 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Restricted | 0.6402% | Tec-9 \| Red Quartz | $13.68 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Restricted | 0.6402% | MAG-7 \| Bulldozer | $22.62 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $6.75 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $10.08 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.48 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | FAMAS \| Teardown | $22.28 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | Five-SeveN \| Silver Quartz | $11.18 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | SSG 08 \| Acid Fade | $20.64 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | Glock-18 \| Candy Apple | $17.60 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | MP7 \| Anodized Navy | $17.57 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | Sawed-Off \| Full Stop | $33.26 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | SG 553 \| Anodized Navy | $9.49 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | USP-S \| Night Ops | $12.30 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | P90 \| Teardown | $31.24 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | Desert Eagle \| Urban Rubble | $8.33 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | Sawed-Off \| Amber Fade | $1.49 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | MP9 \| Hot Rod | $258.14 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | UMP-45 \| Blaze | $38.69 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2009% | MAC-10 \| Amber Fade | $20.20 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.97 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $3.10 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $1.34 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $1.24 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $2.08 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | USP-S \| Forest Leaves | $4.13 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | AUG \| Condemned | $3.12 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | MP9 \| Orange Peel | $6.82 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | G3SG1 \| VariCamo | $3.27 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | Galil AR \| VariCamo | $5.93 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | M249 \| Gator Mesh | $6.17 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | Nova \| Candy Apple | $8.25 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | UMP-45 \| Gunsmoke | $5.60 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | P2000 \| Granite Marbleized | $6.89 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | Dual Berettas \| Stained | $5.93 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | M4A1-S \| Boreal Forest | $3.93 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | XM1014 \| CaliCamo | $16.96 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | XM1014 \| Blue Steel | $4.32 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | AWP \| Safari Mesh | $5.46 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | Desert Eagle \| Mudder | $5.69 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | FAMAS \| Cyanospatter | $4.10 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | PP-Bizon \| Night Ops | $2.71 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | MAC-10 \| Candy Apple | $2.98 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | M4A4 \| Urban DDPAT | $4.00 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | MAG-7 \| Metallic DDPAT | $2.31 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | P250 \| Metallic DDPAT | $4.50 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | SCAR-20 \| Carbon Fiber | $2.28 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | P90 \| Ash Wood | $1.68 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | Glock-18 \| Groundwater | $16.38 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | MP7 \| Orange Peel | $15.42 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | SSG 08 \| Tropical Storm | $17.09 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | Negev \| CaliCamo | $15.55 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 16.0035% | SG 553 \| Gator Mesh | $16.22 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.37 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $1.08 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.34 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.36 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.35 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | Nova \| Predator | $0.30 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | Dual Berettas \| Contractor | $4.64 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | SCAR-20 \| Contractor | $7.38 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | SSG 08 \| Blue Spruce | $3.91 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | Tec-9 \| Army Mesh | $4.56 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | MP7 \| Army Recon | $7.38 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | Tec-9 \| Groundwater | $3.70 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | AUG \| Contractor | $3.23 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | FAMAS \| Colony | $2.99 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | Nova \| Sand Dune | $9.00 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | PP-Bizon \| Sand Dashed | $3.53 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | P250 \| Boreal Forest | $4.29 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | XM1014 \| Blue Spruce | $1.73 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | AUG \| Storm | $3.90 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | Galil AR \| Sage Spray | $4.29 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | SG 553 \| Waves Perforated | $5.86 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | G3SG1 \| Jungle Dashed | $4.08 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | UMP-45 \| Urban DDPAT | $0.44 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | Dual Berettas \| Colony | $0.59 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | G3SG1 \| Polar Camo | $0.71 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | Five-SeveN \| Forest Night | $0.68 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | Nova \| Polar Mesh | $0.43 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | PP-Bizon \| Urban Dashed | $0.41 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | P250 \| Bone Mask | $2.13 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | Five-SeveN \| Contractor | $2.24 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | AUG \| Colony | $2.09 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | G3SG1 \| Safari Mesh | $1.98 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | P90 \| Scorched | $2.16 | Steam Community Market |
-| EMS One 2014 Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0275% | Galil AR \| Hunting Blind | $2.20 | Steam Community Market |
-| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $1333.60 | Restricted | 3.2262% | FAMAS \| Styx | $20.65 | Steam Community Market |
-| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $1333.60 | Restricted | 3.2262% | Galil AR \| Cerberus | $56.85 | Steam Community Market |
-| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $27.85 | Steam Community Market |
-| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $16.44 | Steam Community Market |
-| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.92 | Steam Community Market |
-| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $15.36 | Steam Community Market |
-| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $16.96 | Steam Community Market |
-| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $3.00 | Steam Community Market |
-| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 80.644% | P250 \| Contamination | $2.49 | Steam Community Market |
-| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $2.67 | Steam Community Market |
-| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $2.90 | Steam Community Market |
-| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.91 | Steam Community Market |
-| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $2.41 | Steam Community Market |
-| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $950.00 | Covert | 0.0255% | AWP \| Dragon Lore | $6095.51 | CSMarketCap |
-| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $950.00 | Classified | 0.1278% | M4A1-S \| Knight | $2385.92 | CSMarketCap |
-| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $950.00 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $469.95 | Steam Community Market |
-| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $950.00 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $461.53 | Steam Community Market |
-| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $950.00 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $68.26 | Steam Community Market |
-| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $950.00 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $67.86 | Steam Community Market |
-| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $950.00 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $19.17 | Steam Community Market |
-| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $950.00 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.90 | Steam Community Market |
-| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $950.00 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $11.02 | Steam Community Market |
-| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $950.00 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $13.09 | Steam Community Market |
-| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $950.00 | Consumer Grade | 80.0071% | P90 \| Storm | $2.24 | Steam Community Market |
-| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $950.00 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $2.44 | Steam Community Market |
-| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $950.00 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.87 | Steam Community Market |
-| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $950.00 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $2.41 | Steam Community Market |
-| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $950.00 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $2.34 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $24.42 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Restricted | 0.6402% | P2000 \| Amber Fade | $20.94 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $6.75 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $10.08 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.48 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.97 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $3.10 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $1.34 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $1.24 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $2.08 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.37 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $1.08 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.34 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.36 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.35 | Steam Community Market |
-| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $463.86 | Consumer Grade | 80.0275% | Nova \| Predator | $0.30 | Steam Community Market |
-| ESL One Cologne 2014 Inferno Souvenir Package | Souvenir Package | — | $279.33 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $17.48 | Steam Community Market |
-| ESL One Cologne 2014 Inferno Souvenir Package | Souvenir Package | — | $279.33 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $20.47 | Steam Community Market |
-| ESL One Cologne 2014 Inferno Souvenir Package | Souvenir Package | — | $279.33 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.54 | Steam Community Market |
-| ESL One Cologne 2014 Inferno Souvenir Package | Souvenir Package | — | $279.33 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $15.07 | Steam Community Market |
-| ESL One Cologne 2014 Inferno Souvenir Package | Souvenir Package | — | $279.33 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $1.91 | Steam Community Market |
-| ESL One Cologne 2014 Inferno Souvenir Package | Souvenir Package | — | $279.33 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.88 | Steam Community Market |
-| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $719.28 | Restricted | 0.641% | MAG-7 \| Bulldozer | $22.62 | Steam Community Market |
-| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $719.28 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $258.14 | Steam Community Market |
-| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $719.28 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $38.69 | Steam Community Market |
-| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $719.28 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $20.20 | Steam Community Market |
-| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $719.28 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $16.38 | Steam Community Market |
-| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $719.28 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $15.42 | Steam Community Market |
-| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $719.28 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $17.09 | Steam Community Market |
-| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $719.28 | Industrial Grade | 16.024% | Negev \| CaliCamo | $15.55 | Steam Community Market |
-| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $719.28 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $16.22 | Steam Community Market |
-| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $719.28 | Consumer Grade | 80.13% | P250 \| Bone Mask | $2.13 | Steam Community Market |
-| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $719.28 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $2.24 | Steam Community Market |
-| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $719.28 | Consumer Grade | 80.13% | AUG \| Colony | $2.09 | Steam Community Market |
-| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $719.28 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.98 | Steam Community Market |
-| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $719.28 | Consumer Grade | 80.13% | P90 \| Scorched | $2.16 | Steam Community Market |
-| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $719.28 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $2.20 | Steam Community Market |
-| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $999.00 | Restricted | 0.641% | P250 \| Nuclear Threat | $93.15 | Steam Community Market |
-| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $999.00 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $249.07 | Steam Community Market |
-| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $999.00 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.05 | Steam Community Market |
-| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $999.00 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $14.14 | Steam Community Market |
-| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $999.00 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $12.90 | Steam Community Market |
-| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $999.00 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $13.51 | Steam Community Market |
-| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $999.00 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.90 | Steam Community Market |
-| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $999.00 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.88 | Steam Community Market |
-| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $999.00 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $2.99 | Steam Community Market |
-| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $129.23 | Restricted | 3.2262% | FAMAS \| Styx | $20.65 | Steam Community Market |
-| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $129.23 | Restricted | 3.2262% | Galil AR \| Cerberus | $56.85 | Steam Community Market |
-| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $129.23 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $27.85 | Steam Community Market |
-| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $129.23 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $16.44 | Steam Community Market |
-| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $129.23 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.92 | Steam Community Market |
-| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $129.23 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $15.36 | Steam Community Market |
-| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $129.23 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $16.96 | Steam Community Market |
-| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $129.23 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $3.00 | Steam Community Market |
-| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $129.23 | Industrial Grade | 80.644% | P250 \| Contamination | $2.49 | Steam Community Market |
-| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $129.23 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $2.67 | Steam Community Market |
-| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $129.23 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $2.90 | Steam Community Market |
-| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $129.23 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.91 | Steam Community Market |
-| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $129.23 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $2.41 | Steam Community Market |
-| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $956.71 | Covert | 0.0255% | AWP \| Dragon Lore | $6095.51 | CSMarketCap |
-| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $956.71 | Classified | 0.1278% | M4A1-S \| Knight | $2385.92 | CSMarketCap |
-| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $956.71 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $469.95 | Steam Community Market |
-| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $956.71 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $461.53 | Steam Community Market |
-| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $956.71 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $68.26 | Steam Community Market |
-| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $956.71 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $67.86 | Steam Community Market |
-| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $956.71 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $19.17 | Steam Community Market |
-| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $956.71 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.90 | Steam Community Market |
-| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $956.71 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $11.02 | Steam Community Market |
-| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $956.71 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $13.09 | Steam Community Market |
-| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $956.71 | Consumer Grade | 80.0071% | P90 \| Storm | $2.24 | Steam Community Market |
-| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $956.71 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $2.44 | Steam Community Market |
-| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $956.71 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.87 | Steam Community Market |
-| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $956.71 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $2.41 | Steam Community Market |
-| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $956.71 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $2.34 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $24.42 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Restricted | 0.6402% | P2000 \| Amber Fade | $20.94 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $6.75 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $10.08 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.48 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.97 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $3.10 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $1.34 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $1.24 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $2.08 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.37 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $1.08 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.34 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.36 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.35 | Steam Community Market |
-| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $81.19 | Consumer Grade | 80.0275% | Nova \| Predator | $0.30 | Steam Community Market |
-| ESL One Cologne 2015 Inferno Souvenir Package | Souvenir Package | — | $53.33 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $17.48 | Steam Community Market |
-| ESL One Cologne 2015 Inferno Souvenir Package | Souvenir Package | — | $53.33 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $20.47 | Steam Community Market |
-| ESL One Cologne 2015 Inferno Souvenir Package | Souvenir Package | — | $53.33 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.54 | Steam Community Market |
-| ESL One Cologne 2015 Inferno Souvenir Package | Souvenir Package | — | $53.33 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $15.07 | Steam Community Market |
-| ESL One Cologne 2015 Inferno Souvenir Package | Souvenir Package | — | $53.33 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $1.91 | Steam Community Market |
-| ESL One Cologne 2015 Inferno Souvenir Package | Souvenir Package | — | $53.33 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.88 | Steam Community Market |
-| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $66.67 | Restricted | 0.641% | MAG-7 \| Bulldozer | $22.62 | Steam Community Market |
-| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $66.67 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $258.14 | Steam Community Market |
-| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $66.67 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $38.69 | Steam Community Market |
-| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $66.67 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $20.20 | Steam Community Market |
-| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $66.67 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $16.38 | Steam Community Market |
-| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $66.67 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $15.42 | Steam Community Market |
-| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $66.67 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $17.09 | Steam Community Market |
-| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $66.67 | Industrial Grade | 16.024% | Negev \| CaliCamo | $15.55 | Steam Community Market |
-| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $66.67 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $16.22 | Steam Community Market |
-| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $66.67 | Consumer Grade | 80.13% | P250 \| Bone Mask | $2.13 | Steam Community Market |
-| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $66.67 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $2.24 | Steam Community Market |
-| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $66.67 | Consumer Grade | 80.13% | AUG \| Colony | $2.09 | Steam Community Market |
-| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $66.67 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.98 | Steam Community Market |
-| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $66.67 | Consumer Grade | 80.13% | P90 \| Scorched | $2.16 | Steam Community Market |
-| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $66.67 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $2.20 | Steam Community Market |
-| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $134.97 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $134.97 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $134.97 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $134.97 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $134.97 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $134.97 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $134.97 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $134.97 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $134.97 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $134.97 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $134.97 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $134.97 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $134.97 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $134.97 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $134.97 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $70.45 | Restricted | 0.641% | Tec-9 \| Red Quartz | $13.68 | Steam Community Market |
-| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $70.45 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $8.33 | Steam Community Market |
-| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $70.45 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $1.49 | Steam Community Market |
-| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $70.45 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.98 | Steam Community Market |
-| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $70.45 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $4.00 | Steam Community Market |
-| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $70.45 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $2.31 | Steam Community Market |
-| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $70.45 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $4.50 | Steam Community Market |
-| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $70.45 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $2.28 | Steam Community Market |
-| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $70.45 | Industrial Grade | 16.024% | P90 \| Ash Wood | $1.68 | Steam Community Market |
-| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $70.45 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.44 | Steam Community Market |
-| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $70.45 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.59 | Steam Community Market |
-| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $70.45 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.71 | Steam Community Market |
-| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $70.45 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.68 | Steam Community Market |
-| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $70.45 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.43 | Steam Community Market |
-| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $70.45 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.41 | Steam Community Market |
-| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Restricted | 3.2262% | FAMAS \| Styx | $20.65 | Steam Community Market |
-| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Restricted | 3.2262% | Galil AR \| Cerberus | $56.85 | Steam Community Market |
-| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $27.85 | Steam Community Market |
-| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $16.44 | Steam Community Market |
-| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.92 | Steam Community Market |
-| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $15.36 | Steam Community Market |
-| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $16.96 | Steam Community Market |
-| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $3.00 | Steam Community Market |
-| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 80.644% | P250 \| Contamination | $2.49 | Steam Community Market |
-| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $2.67 | Steam Community Market |
-| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $2.90 | Steam Community Market |
-| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.91 | Steam Community Market |
-| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $2.41 | Steam Community Market |
+| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $362.67 | Steam Community Market |
+| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $435.41 | Steam Community Market |
+| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $73.04 | Steam Community Market |
+| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $62.44 | Steam Community Market |
+| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $11.01 | Steam Community Market |
+| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.48 | Steam Community Market |
+| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $8.46 | Steam Community Market |
+| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $9.90 | Steam Community Market |
+| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Consumer Grade | 80.0071% | P90 \| Storm | $1.78 | Steam Community Market |
+| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $1.91 | Steam Community Market |
+| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.07 | Steam Community Market |
+| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $1.98 | Steam Community Market |
+| ELEAGUE Boston 2018 Cobblestone Souvenir Package | Souvenir Package | — | $900.00 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $1.70 | Steam Community Market |
+| ELEAGUE Boston 2018 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $12.26 | Steam Community Market |
+| ELEAGUE Boston 2018 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $16.52 | Steam Community Market |
+| ELEAGUE Boston 2018 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.49 | Steam Community Market |
+| ELEAGUE Boston 2018 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $9.82 | Steam Community Market |
+| ELEAGUE Boston 2018 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $0.98 | Steam Community Market |
+| ELEAGUE Boston 2018 Inferno Souvenir Package | Souvenir Package | — | $55.00 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.22 | Steam Community Market |
+| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Restricted | 0.641% | MAG-7 \| Bulldozer | $16.88 | Steam Community Market |
+| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $214.86 | Steam Community Market |
+| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $29.00 | Steam Community Market |
+| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $10.50 | Steam Community Market |
+| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $13.72 | Steam Community Market |
+| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $13.80 | Steam Community Market |
+| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $13.92 | Steam Community Market |
+| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | Negev \| CaliCamo | $13.88 | Steam Community Market |
+| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $14.15 | Steam Community Market |
+| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | P250 \| Bone Mask | $1.84 | Steam Community Market |
+| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $1.93 | Steam Community Market |
+| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | AUG \| Colony | $1.80 | Steam Community Market |
+| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.90 | Steam Community Market |
+| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | P90 \| Scorched | $1.90 | Steam Community Market |
+| ELEAGUE Boston 2018 Mirage Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $1.85 | Steam Community Market |
+| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Restricted | 0.641% | P250 \| Nuclear Threat | $119.75 | Steam Community Market |
+| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $90.53 | Steam Community Market |
+| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.49 | Steam Community Market |
+| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $8.99 | Steam Community Market |
+| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $5.58 | Steam Community Market |
+| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $7.49 | Steam Community Market |
+| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.20 | Steam Community Market |
+| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.03 | Steam Community Market |
+| ELEAGUE Boston 2018 Nuke Souvenir Package | Souvenir Package | — | $65.00 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $1.66 | Steam Community Market |
+| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| ELEAGUE Boston 2018 Overpass Souvenir Package | Souvenir Package | — | $70.00 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Restricted | 0.641% | Tec-9 \| Red Quartz | $5.47 | Steam Community Market |
+| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $4.51 | Steam Community Market |
+| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $0.78 | Steam Community Market |
+| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.39 | Steam Community Market |
+| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $3.63 | Steam Community Market |
+| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $1.23 | Steam Community Market |
+| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $2.41 | Steam Community Market |
+| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $1.50 | Steam Community Market |
+| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.024% | P90 \| Ash Wood | $0.96 | Steam Community Market |
+| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.31 | Steam Community Market |
+| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.37 | Steam Community Market |
+| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.51 | Steam Community Market |
+| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.49 | Steam Community Market |
+| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.32 | Steam Community Market |
+| ELEAGUE Boston 2018 Train Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.26 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $14.18 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Restricted | 0.6402% | P2000 \| Amber Fade | $6.85 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Restricted | 0.6402% | M4A1-S \| Nitro | $11.99 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Restricted | 0.6402% | AWP \| Pit Viper | $9.72 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Restricted | 0.6402% | Dual Berettas \| Cobalt Quartz | $25.57 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Restricted | 0.6402% | Tec-9 \| Red Quartz | $5.47 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Restricted | 0.6402% | MAG-7 \| Bulldozer | $16.88 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $4.14 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $4.62 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.62 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | FAMAS \| Teardown | $10.36 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | Five-SeveN \| Silver Quartz | $7.14 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | SSG 08 \| Acid Fade | $8.51 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | Glock-18 \| Candy Apple | $17.53 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | MP7 \| Anodized Navy | $19.09 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | Sawed-Off \| Full Stop | $10.00 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | SG 553 \| Anodized Navy | $8.92 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | USP-S \| Night Ops | $6.86 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | P90 \| Teardown | $17.14 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | Desert Eagle \| Urban Rubble | $4.51 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | Sawed-Off \| Amber Fade | $0.78 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | MP9 \| Hot Rod | $214.86 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | UMP-45 \| Blaze | $29.00 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Mil-Spec | 3.2009% | MAC-10 \| Amber Fade | $10.50 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.64 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $2.22 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $0.89 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $0.74 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $1.62 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | USP-S \| Forest Leaves | $3.64 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | AUG \| Condemned | $3.92 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | MP9 \| Orange Peel | $10.88 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | G3SG1 \| VariCamo | $7.01 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | Galil AR \| VariCamo | $25.10 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | M249 \| Gator Mesh | $7.16 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | Nova \| Candy Apple | $3.64 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | UMP-45 \| Gunsmoke | $8.87 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | P2000 \| Granite Marbleized | $6.55 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | Dual Berettas \| Stained | $3.53 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | M4A1-S \| Boreal Forest | $2.99 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | XM1014 \| CaliCamo | $3.63 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | XM1014 \| Blue Steel | $4.72 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | AWP \| Safari Mesh | $3.61 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | Desert Eagle \| Mudder | $8.62 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | FAMAS \| Cyanospatter | $8.34 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | PP-Bizon \| Night Ops | $4.86 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | MAC-10 \| Candy Apple | $2.39 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | M4A4 \| Urban DDPAT | $3.63 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | MAG-7 \| Metallic DDPAT | $1.23 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | P250 \| Metallic DDPAT | $2.41 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | SCAR-20 \| Carbon Fiber | $1.50 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | P90 \| Ash Wood | $0.96 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | Glock-18 \| Groundwater | $13.72 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | MP7 \| Orange Peel | $13.80 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | SSG 08 \| Tropical Storm | $13.92 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | Negev \| CaliCamo | $13.88 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Industrial Grade | 16.0035% | SG 553 \| Gator Mesh | $14.15 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.28 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $0.98 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.20 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.30 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.27 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | Nova \| Predator | $0.19 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | Dual Berettas \| Contractor | $1.68 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | SCAR-20 \| Contractor | $5.95 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | SSG 08 \| Blue Spruce | $2.68 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | Tec-9 \| Army Mesh | $6.02 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | MP7 \| Army Recon | $3.63 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | Tec-9 \| Groundwater | $3.35 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | AUG \| Contractor | $1.66 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | FAMAS \| Colony | $2.00 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | Nova \| Sand Dune | $5.88 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | PP-Bizon \| Sand Dashed | $3.06 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | P250 \| Boreal Forest | $2.92 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | XM1014 \| Blue Spruce | $3.04 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | AUG \| Storm | $3.60 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | Galil AR \| Sage Spray | $3.56 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | SG 553 \| Waves Perforated | $3.58 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | G3SG1 \| Jungle Dashed | $4.73 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | UMP-45 \| Urban DDPAT | $0.31 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | Dual Berettas \| Colony | $0.37 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | G3SG1 \| Polar Camo | $0.51 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | Five-SeveN \| Forest Night | $0.49 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | Nova \| Polar Mesh | $0.32 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | PP-Bizon \| Urban Dashed | $0.26 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | P250 \| Bone Mask | $1.84 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | Five-SeveN \| Contractor | $1.93 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | AUG \| Colony | $1.80 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | G3SG1 \| Safari Mesh | $1.90 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | P90 \| Scorched | $1.90 | Steam Community Market |
+| EMS One 2014 Souvenir Package | Souvenir Package | — | $1230.81 | Consumer Grade | 80.0275% | Galil AR \| Hunting Blind | $1.85 | Steam Community Market |
+| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $963.25 | Restricted | 3.2262% | FAMAS \| Styx | $14.62 | Steam Community Market |
+| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $963.25 | Restricted | 3.2262% | Galil AR \| Cerberus | $51.24 | Steam Community Market |
+| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $963.25 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $17.75 | Steam Community Market |
+| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $963.25 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $14.95 | Steam Community Market |
+| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $963.25 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.37 | Steam Community Market |
+| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $963.25 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $16.62 | Steam Community Market |
+| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $963.25 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $12.38 | Steam Community Market |
+| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $963.25 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $1.91 | Steam Community Market |
+| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $963.25 | Industrial Grade | 80.644% | P250 \| Contamination | $2.01 | Steam Community Market |
+| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $963.25 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $1.93 | Steam Community Market |
+| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $963.25 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $1.92 | Steam Community Market |
+| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $963.25 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.48 | Steam Community Market |
+| ESL One Cologne 2014 Cache Souvenir Package | Souvenir Package | — | $963.25 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $1.96 | Steam Community Market |
+| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $1800.00 | Covert | 0.0255% | AWP \| Dragon Lore | $6095.51 | CSMarketCap |
+| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $1800.00 | Classified | 0.1278% | M4A1-S \| Knight | $2385.92 | CSMarketCap |
+| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $1800.00 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $362.67 | Steam Community Market |
+| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $1800.00 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $435.41 | Steam Community Market |
+| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $1800.00 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $73.04 | Steam Community Market |
+| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $1800.00 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $62.44 | Steam Community Market |
+| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $1800.00 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $11.01 | Steam Community Market |
+| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $1800.00 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.48 | Steam Community Market |
+| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $1800.00 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $8.46 | Steam Community Market |
+| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $1800.00 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $9.90 | Steam Community Market |
+| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $1800.00 | Consumer Grade | 80.0071% | P90 \| Storm | $1.78 | Steam Community Market |
+| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $1800.00 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $1.91 | Steam Community Market |
+| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $1800.00 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.07 | Steam Community Market |
+| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $1800.00 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $1.98 | Steam Community Market |
+| ESL One Cologne 2014 Cobblestone Souvenir Package | Souvenir Package | — | $1800.00 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $1.70 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $14.18 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Restricted | 0.6402% | P2000 \| Amber Fade | $6.85 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $4.14 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $4.62 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.62 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.64 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $2.22 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $0.89 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $0.74 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $1.62 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.28 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $0.98 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.20 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.30 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.27 | Steam Community Market |
+| ESL One Cologne 2014 Dust II Souvenir Package | Souvenir Package | — | $385.31 | Consumer Grade | 80.0275% | Nova \| Predator | $0.19 | Steam Community Market |
+| ESL One Cologne 2014 Inferno Souvenir Package | Souvenir Package | — | $243.62 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $12.26 | Steam Community Market |
+| ESL One Cologne 2014 Inferno Souvenir Package | Souvenir Package | — | $243.62 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $16.52 | Steam Community Market |
+| ESL One Cologne 2014 Inferno Souvenir Package | Souvenir Package | — | $243.62 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.49 | Steam Community Market |
+| ESL One Cologne 2014 Inferno Souvenir Package | Souvenir Package | — | $243.62 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $9.82 | Steam Community Market |
+| ESL One Cologne 2014 Inferno Souvenir Package | Souvenir Package | — | $243.62 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $0.98 | Steam Community Market |
+| ESL One Cologne 2014 Inferno Souvenir Package | Souvenir Package | — | $243.62 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.22 | Steam Community Market |
+| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $633.55 | Restricted | 0.641% | MAG-7 \| Bulldozer | $16.88 | Steam Community Market |
+| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $633.55 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $214.86 | Steam Community Market |
+| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $633.55 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $29.00 | Steam Community Market |
+| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $633.55 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $10.50 | Steam Community Market |
+| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $633.55 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $13.72 | Steam Community Market |
+| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $633.55 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $13.80 | Steam Community Market |
+| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $633.55 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $13.92 | Steam Community Market |
+| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $633.55 | Industrial Grade | 16.024% | Negev \| CaliCamo | $13.88 | Steam Community Market |
+| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $633.55 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $14.15 | Steam Community Market |
+| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $633.55 | Consumer Grade | 80.13% | P250 \| Bone Mask | $1.84 | Steam Community Market |
+| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $633.55 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $1.93 | Steam Community Market |
+| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $633.55 | Consumer Grade | 80.13% | AUG \| Colony | $1.80 | Steam Community Market |
+| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $633.55 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.90 | Steam Community Market |
+| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $633.55 | Consumer Grade | 80.13% | P90 \| Scorched | $1.90 | Steam Community Market |
+| ESL One Cologne 2014 Mirage Souvenir Package | Souvenir Package | — | $633.55 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $1.85 | Steam Community Market |
+| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $903.90 | Restricted | 0.641% | P250 \| Nuclear Threat | $119.75 | Steam Community Market |
+| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $903.90 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $90.53 | Steam Community Market |
+| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $903.90 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.49 | Steam Community Market |
+| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $903.90 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $8.99 | Steam Community Market |
+| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $903.90 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $5.58 | Steam Community Market |
+| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $903.90 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $7.49 | Steam Community Market |
+| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $903.90 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.20 | Steam Community Market |
+| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $903.90 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.03 | Steam Community Market |
+| ESL One Cologne 2014 Nuke Souvenir Package | Souvenir Package | — | $903.90 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $1.66 | Steam Community Market |
+| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| ESL One Cologne 2014 Overpass Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $110.77 | Restricted | 3.2262% | FAMAS \| Styx | $14.62 | Steam Community Market |
+| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $110.77 | Restricted | 3.2262% | Galil AR \| Cerberus | $51.24 | Steam Community Market |
+| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $110.77 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $17.75 | Steam Community Market |
+| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $110.77 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $14.95 | Steam Community Market |
+| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $110.77 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.37 | Steam Community Market |
+| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $110.77 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $16.62 | Steam Community Market |
+| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $110.77 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $12.38 | Steam Community Market |
+| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $110.77 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $1.91 | Steam Community Market |
+| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $110.77 | Industrial Grade | 80.644% | P250 \| Contamination | $2.01 | Steam Community Market |
+| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $110.77 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $1.93 | Steam Community Market |
+| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $110.77 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $1.92 | Steam Community Market |
+| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $110.77 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.48 | Steam Community Market |
+| ESL One Cologne 2015 Cache Souvenir Package | Souvenir Package | — | $110.77 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $1.96 | Steam Community Market |
+| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $826.05 | Covert | 0.0255% | AWP \| Dragon Lore | $6095.51 | CSMarketCap |
+| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $826.05 | Classified | 0.1278% | M4A1-S \| Knight | $2385.92 | CSMarketCap |
+| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $826.05 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $362.67 | Steam Community Market |
+| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $826.05 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $435.41 | Steam Community Market |
+| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $826.05 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $73.04 | Steam Community Market |
+| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $826.05 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $62.44 | Steam Community Market |
+| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $826.05 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $11.01 | Steam Community Market |
+| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $826.05 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.48 | Steam Community Market |
+| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $826.05 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $8.46 | Steam Community Market |
+| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $826.05 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $9.90 | Steam Community Market |
+| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $826.05 | Consumer Grade | 80.0071% | P90 \| Storm | $1.78 | Steam Community Market |
+| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $826.05 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $1.91 | Steam Community Market |
+| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $826.05 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.07 | Steam Community Market |
+| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $826.05 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $1.98 | Steam Community Market |
+| ESL One Cologne 2015 Cobblestone Souvenir Package | Souvenir Package | — | $826.05 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $1.70 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $14.18 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Restricted | 0.6402% | P2000 \| Amber Fade | $6.85 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $4.14 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $4.62 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.62 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.64 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $2.22 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $0.89 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $0.74 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $1.62 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.28 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $0.98 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.20 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.30 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.27 | Steam Community Market |
+| ESL One Cologne 2015 Dust II Souvenir Package | Souvenir Package | — | $50.18 | Consumer Grade | 80.0275% | Nova \| Predator | $0.19 | Steam Community Market |
+| ESL One Cologne 2015 Inferno Souvenir Package | Souvenir Package | — | $38.42 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $12.26 | Steam Community Market |
+| ESL One Cologne 2015 Inferno Souvenir Package | Souvenir Package | — | $38.42 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $16.52 | Steam Community Market |
+| ESL One Cologne 2015 Inferno Souvenir Package | Souvenir Package | — | $38.42 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.49 | Steam Community Market |
+| ESL One Cologne 2015 Inferno Souvenir Package | Souvenir Package | — | $38.42 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $9.82 | Steam Community Market |
+| ESL One Cologne 2015 Inferno Souvenir Package | Souvenir Package | — | $38.42 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $0.98 | Steam Community Market |
+| ESL One Cologne 2015 Inferno Souvenir Package | Souvenir Package | — | $38.42 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.22 | Steam Community Market |
+| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $58.03 | Restricted | 0.641% | MAG-7 \| Bulldozer | $16.88 | Steam Community Market |
+| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $58.03 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $214.86 | Steam Community Market |
+| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $58.03 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $29.00 | Steam Community Market |
+| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $58.03 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $10.50 | Steam Community Market |
+| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $58.03 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $13.72 | Steam Community Market |
+| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $58.03 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $13.80 | Steam Community Market |
+| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $58.03 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $13.92 | Steam Community Market |
+| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $58.03 | Industrial Grade | 16.024% | Negev \| CaliCamo | $13.88 | Steam Community Market |
+| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $58.03 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $14.15 | Steam Community Market |
+| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $58.03 | Consumer Grade | 80.13% | P250 \| Bone Mask | $1.84 | Steam Community Market |
+| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $58.03 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $1.93 | Steam Community Market |
+| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $58.03 | Consumer Grade | 80.13% | AUG \| Colony | $1.80 | Steam Community Market |
+| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $58.03 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.90 | Steam Community Market |
+| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $58.03 | Consumer Grade | 80.13% | P90 \| Scorched | $1.90 | Steam Community Market |
+| ESL One Cologne 2015 Mirage Souvenir Package | Souvenir Package | — | $58.03 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $1.85 | Steam Community Market |
+| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $101.68 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $101.68 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $101.68 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $101.68 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $101.68 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $101.68 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $101.68 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $101.68 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $101.68 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $101.68 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $101.68 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $101.68 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $101.68 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $101.68 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| ESL One Cologne 2015 Overpass Souvenir Package | Souvenir Package | — | $101.68 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $38.76 | Restricted | 0.641% | Tec-9 \| Red Quartz | $5.47 | Steam Community Market |
+| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $38.76 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $4.51 | Steam Community Market |
+| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $38.76 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $0.78 | Steam Community Market |
+| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $38.76 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.39 | Steam Community Market |
+| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $38.76 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $3.63 | Steam Community Market |
+| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $38.76 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $1.23 | Steam Community Market |
+| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $38.76 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $2.41 | Steam Community Market |
+| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $38.76 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $1.50 | Steam Community Market |
+| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $38.76 | Industrial Grade | 16.024% | P90 \| Ash Wood | $0.96 | Steam Community Market |
+| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $38.76 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.31 | Steam Community Market |
+| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $38.76 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.37 | Steam Community Market |
+| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $38.76 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.51 | Steam Community Market |
+| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $38.76 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.49 | Steam Community Market |
+| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $38.76 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.32 | Steam Community Market |
+| ESL One Cologne 2015 Train Souvenir Package | Souvenir Package | — | $38.76 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.26 | Steam Community Market |
+| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Restricted | 3.2262% | FAMAS \| Styx | $14.62 | Steam Community Market |
+| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Restricted | 3.2262% | Galil AR \| Cerberus | $51.24 | Steam Community Market |
+| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $17.75 | Steam Community Market |
+| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $14.95 | Steam Community Market |
+| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.37 | Steam Community Market |
+| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $16.62 | Steam Community Market |
+| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $12.38 | Steam Community Market |
+| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $1.91 | Steam Community Market |
+| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 80.644% | P250 \| Contamination | $2.01 | Steam Community Market |
+| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $1.93 | Steam Community Market |
+| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $1.92 | Steam Community Market |
+| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.48 | Steam Community Market |
+| ESL One Cologne 2016 Cache Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $1.96 | Steam Community Market |
 | ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Covert | 0.0255% | AWP \| Dragon Lore | $6095.51 | CSMarketCap |
 | ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Classified | 0.1278% | M4A1-S \| Knight | $2385.92 | CSMarketCap |
-| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $469.95 | Steam Community Market |
-| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $461.53 | Steam Community Market |
-| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $68.26 | Steam Community Market |
-| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $67.86 | Steam Community Market |
-| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $19.17 | Steam Community Market |
-| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.90 | Steam Community Market |
-| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $11.02 | Steam Community Market |
-| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $13.09 | Steam Community Market |
-| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Consumer Grade | 80.0071% | P90 \| Storm | $2.24 | Steam Community Market |
-| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $2.44 | Steam Community Market |
-| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.87 | Steam Community Market |
-| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $2.41 | Steam Community Market |
-| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $2.34 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $24.42 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Restricted | 0.6402% | P2000 \| Amber Fade | $20.94 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $6.75 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $10.08 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.48 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.97 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $3.10 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $1.34 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $1.24 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $2.08 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.37 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $1.08 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.34 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.36 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.35 | Steam Community Market |
-| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0275% | Nova \| Predator | $0.30 | Steam Community Market |
-| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Restricted | 0.641% | MAG-7 \| Bulldozer | $22.62 | Steam Community Market |
-| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $258.14 | Steam Community Market |
-| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $38.69 | Steam Community Market |
-| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $20.20 | Steam Community Market |
-| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $16.38 | Steam Community Market |
-| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $15.42 | Steam Community Market |
-| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $17.09 | Steam Community Market |
-| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | Negev \| CaliCamo | $15.55 | Steam Community Market |
-| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $16.22 | Steam Community Market |
-| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | P250 \| Bone Mask | $2.13 | Steam Community Market |
-| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $2.24 | Steam Community Market |
-| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | AUG \| Colony | $2.09 | Steam Community Market |
-| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.98 | Steam Community Market |
-| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | P90 \| Scorched | $2.16 | Steam Community Market |
-| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $2.20 | Steam Community Market |
-| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Restricted | 0.641% | P250 \| Nuclear Threat | $93.15 | Steam Community Market |
-| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $249.07 | Steam Community Market |
-| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.05 | Steam Community Market |
-| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $14.14 | Steam Community Market |
-| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $12.90 | Steam Community Market |
-| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $13.51 | Steam Community Market |
-| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.90 | Steam Community Market |
-| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.88 | Steam Community Market |
-| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $2.99 | Steam Community Market |
-| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Restricted | 0.641% | Tec-9 \| Red Quartz | $13.68 | Steam Community Market |
-| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $8.33 | Steam Community Market |
-| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $1.49 | Steam Community Market |
-| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.98 | Steam Community Market |
-| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $4.00 | Steam Community Market |
-| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $2.31 | Steam Community Market |
-| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $4.50 | Steam Community Market |
-| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $2.28 | Steam Community Market |
-| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Industrial Grade | 16.024% | P90 \| Ash Wood | $1.68 | Steam Community Market |
-| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.44 | Steam Community Market |
-| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.59 | Steam Community Market |
-| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.71 | Steam Community Market |
-| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.68 | Steam Community Market |
-| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.43 | Steam Community Market |
-| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.41 | Steam Community Market |
-| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $162.45 | Restricted | 3.2262% | FAMAS \| Styx | $20.65 | Steam Community Market |
-| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $162.45 | Restricted | 3.2262% | Galil AR \| Cerberus | $56.85 | Steam Community Market |
-| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $162.45 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $27.85 | Steam Community Market |
-| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $162.45 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $16.44 | Steam Community Market |
-| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $162.45 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.92 | Steam Community Market |
-| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $162.45 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $15.36 | Steam Community Market |
-| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $162.45 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $16.96 | Steam Community Market |
-| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $162.45 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $3.00 | Steam Community Market |
-| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $162.45 | Industrial Grade | 80.644% | P250 \| Contamination | $2.49 | Steam Community Market |
-| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $162.45 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $2.67 | Steam Community Market |
-| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $162.45 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $2.90 | Steam Community Market |
-| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $162.45 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.91 | Steam Community Market |
-| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $162.45 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $2.41 | Steam Community Market |
-| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1066.88 | Covert | 0.0255% | AWP \| Dragon Lore | $6095.51 | CSMarketCap |
-| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1066.88 | Classified | 0.1278% | M4A1-S \| Knight | $2385.92 | CSMarketCap |
-| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1066.88 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $469.95 | Steam Community Market |
-| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1066.88 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $461.53 | Steam Community Market |
-| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1066.88 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $68.26 | Steam Community Market |
-| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1066.88 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $67.86 | Steam Community Market |
-| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1066.88 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $19.17 | Steam Community Market |
-| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1066.88 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.90 | Steam Community Market |
-| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1066.88 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $11.02 | Steam Community Market |
-| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1066.88 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $13.09 | Steam Community Market |
-| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1066.88 | Consumer Grade | 80.0071% | P90 \| Storm | $2.24 | Steam Community Market |
-| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1066.88 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $2.44 | Steam Community Market |
-| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1066.88 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.87 | Steam Community Market |
-| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1066.88 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $2.41 | Steam Community Market |
-| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1066.88 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $2.34 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $24.42 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Restricted | 0.6402% | P2000 \| Amber Fade | $20.94 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $6.75 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $10.08 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.48 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.97 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $3.10 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $1.34 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $1.24 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $2.08 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.37 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $1.08 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.34 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.36 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.35 | Steam Community Market |
-| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $77.71 | Consumer Grade | 80.0275% | Nova \| Predator | $0.30 | Steam Community Market |
-| ESL One Katowice 2015 Inferno Souvenir Package | Souvenir Package | — | $112.15 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $17.48 | Steam Community Market |
-| ESL One Katowice 2015 Inferno Souvenir Package | Souvenir Package | — | $112.15 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $20.47 | Steam Community Market |
-| ESL One Katowice 2015 Inferno Souvenir Package | Souvenir Package | — | $112.15 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.54 | Steam Community Market |
-| ESL One Katowice 2015 Inferno Souvenir Package | Souvenir Package | — | $112.15 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $15.07 | Steam Community Market |
-| ESL One Katowice 2015 Inferno Souvenir Package | Souvenir Package | — | $112.15 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $1.91 | Steam Community Market |
-| ESL One Katowice 2015 Inferno Souvenir Package | Souvenir Package | — | $112.15 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.88 | Steam Community Market |
-| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $146.69 | Restricted | 0.641% | MAG-7 \| Bulldozer | $22.62 | Steam Community Market |
-| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $146.69 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $258.14 | Steam Community Market |
-| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $146.69 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $38.69 | Steam Community Market |
-| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $146.69 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $20.20 | Steam Community Market |
-| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $146.69 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $16.38 | Steam Community Market |
-| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $146.69 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $15.42 | Steam Community Market |
-| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $146.69 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $17.09 | Steam Community Market |
-| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $146.69 | Industrial Grade | 16.024% | Negev \| CaliCamo | $15.55 | Steam Community Market |
-| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $146.69 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $16.22 | Steam Community Market |
-| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $146.69 | Consumer Grade | 80.13% | P250 \| Bone Mask | $2.13 | Steam Community Market |
-| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $146.69 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $2.24 | Steam Community Market |
-| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $146.69 | Consumer Grade | 80.13% | AUG \| Colony | $2.09 | Steam Community Market |
-| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $146.69 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.98 | Steam Community Market |
-| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $146.69 | Consumer Grade | 80.13% | P90 \| Scorched | $2.16 | Steam Community Market |
-| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $146.69 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $2.20 | Steam Community Market |
-| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $144.09 | Restricted | 0.641% | P250 \| Nuclear Threat | $93.15 | Steam Community Market |
-| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $144.09 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $249.07 | Steam Community Market |
-| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $144.09 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.05 | Steam Community Market |
-| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $144.09 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $14.14 | Steam Community Market |
-| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $144.09 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $12.90 | Steam Community Market |
-| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $144.09 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $13.51 | Steam Community Market |
-| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $144.09 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.90 | Steam Community Market |
-| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $144.09 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.88 | Steam Community Market |
-| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $144.09 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $2.99 | Steam Community Market |
-| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $217.37 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $217.37 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $217.37 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $217.37 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $217.37 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $217.37 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $217.37 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $217.37 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $217.37 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $217.37 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $217.37 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $217.37 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $217.37 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $217.37 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $217.37 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 3.2262% | FAMAS \| Styx | $20.65 | Steam Community Market |
-| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 3.2262% | Galil AR \| Cerberus | $56.85 | Steam Community Market |
-| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $27.85 | Steam Community Market |
-| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $16.44 | Steam Community Market |
-| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.92 | Steam Community Market |
-| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $15.36 | Steam Community Market |
-| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $16.96 | Steam Community Market |
-| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $3.00 | Steam Community Market |
-| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 80.644% | P250 \| Contamination | $2.49 | Steam Community Market |
-| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $2.67 | Steam Community Market |
-| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $2.90 | Steam Community Market |
-| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.91 | Steam Community Market |
-| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $2.41 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $24.42 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Restricted | 0.6402% | P2000 \| Amber Fade | $20.94 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $6.75 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $10.08 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.48 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.97 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $3.10 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $1.34 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $1.24 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $2.08 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.37 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $1.08 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.34 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.36 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.35 | Steam Community Market |
-| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | Nova \| Predator | $0.30 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $25.76 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Classified | 0.1279% | SG 553 \| Integrale | $47.41 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Restricted | 0.6402% | P250 \| Vino Primo | $8.86 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Restricted | 0.6402% | MP7 \| Fade | $28.83 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Restricted | 0.6402% | AK-47 \| Safety Net | $18.41 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.75 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Mil-Spec | 3.2009% | M4A4 \| Converter | $3.56 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $4.10 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $1.25 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.48 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.23 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.14 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $1.35 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.07 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.07 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.06 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.07 | Steam Community Market |
-| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.07 | Steam Community Market |
-| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Restricted | 0.641% | MAG-7 \| Bulldozer | $22.62 | Steam Community Market |
-| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $258.14 | Steam Community Market |
-| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $38.69 | Steam Community Market |
-| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $20.20 | Steam Community Market |
-| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $16.38 | Steam Community Market |
-| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $15.42 | Steam Community Market |
-| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $17.09 | Steam Community Market |
-| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 16.024% | Negev \| CaliCamo | $15.55 | Steam Community Market |
-| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $16.22 | Steam Community Market |
-| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | P250 \| Bone Mask | $2.13 | Steam Community Market |
-| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $2.24 | Steam Community Market |
-| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | AUG \| Colony | $2.09 | Steam Community Market |
-| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.98 | Steam Community Market |
-| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | P90 \| Scorched | $2.16 | Steam Community Market |
-| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $2.20 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Classified | 0.1279% | Tec-9 \| Remote Control | $24.52 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Classified | 0.1279% | M4A1-S \| Control Panel | $45.41 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6402% | AUG \| Random Access | $3.15 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6402% | MAG-7 \| Core Breach | $4.27 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $18.84 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.44 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $1.88 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.46 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2009% | AWP \| Acheron | $4.66 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.46 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.19 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.38 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.45 | Steam Community Market |
+| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $362.67 | Steam Community Market |
+| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $435.41 | Steam Community Market |
+| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $73.04 | Steam Community Market |
+| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $62.44 | Steam Community Market |
+| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $11.01 | Steam Community Market |
+| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.48 | Steam Community Market |
+| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $8.46 | Steam Community Market |
+| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $9.90 | Steam Community Market |
+| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Consumer Grade | 80.0071% | P90 \| Storm | $1.78 | Steam Community Market |
+| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $1.91 | Steam Community Market |
+| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.07 | Steam Community Market |
+| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $1.98 | Steam Community Market |
+| ESL One Cologne 2016 Cobblestone Souvenir Package | Souvenir Package | — | $600.00 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $1.70 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $14.18 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Restricted | 0.6402% | P2000 \| Amber Fade | $6.85 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $4.14 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $4.62 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.62 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.64 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $2.22 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $0.89 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $0.74 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $1.62 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.28 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $0.98 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.20 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.30 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.27 | Steam Community Market |
+| ESL One Cologne 2016 Dust II Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0275% | Nova \| Predator | $0.19 | Steam Community Market |
+| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Restricted | 0.641% | MAG-7 \| Bulldozer | $16.88 | Steam Community Market |
+| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $214.86 | Steam Community Market |
+| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $29.00 | Steam Community Market |
+| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $10.50 | Steam Community Market |
+| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $13.72 | Steam Community Market |
+| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $13.80 | Steam Community Market |
+| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $13.92 | Steam Community Market |
+| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | Negev \| CaliCamo | $13.88 | Steam Community Market |
+| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $14.15 | Steam Community Market |
+| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | P250 \| Bone Mask | $1.84 | Steam Community Market |
+| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $1.93 | Steam Community Market |
+| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | AUG \| Colony | $1.80 | Steam Community Market |
+| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.90 | Steam Community Market |
+| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | P90 \| Scorched | $1.90 | Steam Community Market |
+| ESL One Cologne 2016 Mirage Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $1.85 | Steam Community Market |
+| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Restricted | 0.641% | P250 \| Nuclear Threat | $119.75 | Steam Community Market |
+| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $90.53 | Steam Community Market |
+| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.49 | Steam Community Market |
+| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $8.99 | Steam Community Market |
+| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $5.58 | Steam Community Market |
+| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $7.49 | Steam Community Market |
+| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.20 | Steam Community Market |
+| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.03 | Steam Community Market |
+| ESL One Cologne 2016 Nuke Souvenir Package | Souvenir Package | — | $48.00 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $1.66 | Steam Community Market |
+| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| ESL One Cologne 2016 Overpass Souvenir Package | Souvenir Package | — | $42.00 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Restricted | 0.641% | Tec-9 \| Red Quartz | $5.47 | Steam Community Market |
+| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $4.51 | Steam Community Market |
+| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $0.78 | Steam Community Market |
+| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.39 | Steam Community Market |
+| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $3.63 | Steam Community Market |
+| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $1.23 | Steam Community Market |
+| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $2.41 | Steam Community Market |
+| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $1.50 | Steam Community Market |
+| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Industrial Grade | 16.024% | P90 \| Ash Wood | $0.96 | Steam Community Market |
+| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.31 | Steam Community Market |
+| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.37 | Steam Community Market |
+| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.51 | Steam Community Market |
+| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.49 | Steam Community Market |
+| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.32 | Steam Community Market |
+| ESL One Cologne 2016 Train Souvenir Package | Souvenir Package | — | $28.00 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.26 | Steam Community Market |
+| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $151.98 | Restricted | 3.2262% | FAMAS \| Styx | $14.62 | Steam Community Market |
+| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $151.98 | Restricted | 3.2262% | Galil AR \| Cerberus | $51.24 | Steam Community Market |
+| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $151.98 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $17.75 | Steam Community Market |
+| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $151.98 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $14.95 | Steam Community Market |
+| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $151.98 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.37 | Steam Community Market |
+| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $151.98 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $16.62 | Steam Community Market |
+| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $151.98 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $12.38 | Steam Community Market |
+| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $151.98 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $1.91 | Steam Community Market |
+| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $151.98 | Industrial Grade | 80.644% | P250 \| Contamination | $2.01 | Steam Community Market |
+| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $151.98 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $1.93 | Steam Community Market |
+| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $151.98 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $1.92 | Steam Community Market |
+| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $151.98 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.48 | Steam Community Market |
+| ESL One Katowice 2015 Cache Souvenir Package | Souvenir Package | — | $151.98 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $1.96 | Steam Community Market |
+| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1103.04 | Covert | 0.0255% | AWP \| Dragon Lore | $6095.51 | CSMarketCap |
+| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1103.04 | Classified | 0.1278% | M4A1-S \| Knight | $2385.92 | CSMarketCap |
+| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1103.04 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $362.67 | Steam Community Market |
+| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1103.04 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $435.41 | Steam Community Market |
+| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1103.04 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $73.04 | Steam Community Market |
+| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1103.04 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $62.44 | Steam Community Market |
+| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1103.04 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $11.01 | Steam Community Market |
+| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1103.04 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.48 | Steam Community Market |
+| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1103.04 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $8.46 | Steam Community Market |
+| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1103.04 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $9.90 | Steam Community Market |
+| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1103.04 | Consumer Grade | 80.0071% | P90 \| Storm | $1.78 | Steam Community Market |
+| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1103.04 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $1.91 | Steam Community Market |
+| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1103.04 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.07 | Steam Community Market |
+| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1103.04 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $1.98 | Steam Community Market |
+| ESL One Katowice 2015 Cobblestone Souvenir Package | Souvenir Package | — | $1103.04 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $1.70 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $14.18 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Restricted | 0.6402% | P2000 \| Amber Fade | $6.85 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $4.14 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $4.62 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.62 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.64 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $2.22 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $0.89 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $0.74 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $1.62 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.28 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $0.98 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.20 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.30 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.27 | Steam Community Market |
+| ESL One Katowice 2015 Dust II Souvenir Package | Souvenir Package | — | $70.68 | Consumer Grade | 80.0275% | Nova \| Predator | $0.19 | Steam Community Market |
+| ESL One Katowice 2015 Inferno Souvenir Package | Souvenir Package | — | $64.14 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $12.26 | Steam Community Market |
+| ESL One Katowice 2015 Inferno Souvenir Package | Souvenir Package | — | $64.14 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $16.52 | Steam Community Market |
+| ESL One Katowice 2015 Inferno Souvenir Package | Souvenir Package | — | $64.14 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.49 | Steam Community Market |
+| ESL One Katowice 2015 Inferno Souvenir Package | Souvenir Package | — | $64.14 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $9.82 | Steam Community Market |
+| ESL One Katowice 2015 Inferno Souvenir Package | Souvenir Package | — | $64.14 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $0.98 | Steam Community Market |
+| ESL One Katowice 2015 Inferno Souvenir Package | Souvenir Package | — | $64.14 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.22 | Steam Community Market |
+| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $134.01 | Restricted | 0.641% | MAG-7 \| Bulldozer | $16.88 | Steam Community Market |
+| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $134.01 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $214.86 | Steam Community Market |
+| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $134.01 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $29.00 | Steam Community Market |
+| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $134.01 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $10.50 | Steam Community Market |
+| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $134.01 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $13.72 | Steam Community Market |
+| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $134.01 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $13.80 | Steam Community Market |
+| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $134.01 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $13.92 | Steam Community Market |
+| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $134.01 | Industrial Grade | 16.024% | Negev \| CaliCamo | $13.88 | Steam Community Market |
+| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $134.01 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $14.15 | Steam Community Market |
+| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $134.01 | Consumer Grade | 80.13% | P250 \| Bone Mask | $1.84 | Steam Community Market |
+| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $134.01 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $1.93 | Steam Community Market |
+| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $134.01 | Consumer Grade | 80.13% | AUG \| Colony | $1.80 | Steam Community Market |
+| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $134.01 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.90 | Steam Community Market |
+| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $134.01 | Consumer Grade | 80.13% | P90 \| Scorched | $1.90 | Steam Community Market |
+| ESL One Katowice 2015 Mirage Souvenir Package | Souvenir Package | — | $134.01 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $1.85 | Steam Community Market |
+| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $172.31 | Restricted | 0.641% | P250 \| Nuclear Threat | $119.75 | Steam Community Market |
+| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $172.31 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $90.53 | Steam Community Market |
+| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $172.31 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.49 | Steam Community Market |
+| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $172.31 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $8.99 | Steam Community Market |
+| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $172.31 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $5.58 | Steam Community Market |
+| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $172.31 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $7.49 | Steam Community Market |
+| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $172.31 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.20 | Steam Community Market |
+| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $172.31 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.03 | Steam Community Market |
+| ESL One Katowice 2015 Nuke Souvenir Package | Souvenir Package | — | $172.31 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $1.66 | Steam Community Market |
+| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $210.91 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $210.91 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $210.91 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $210.91 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $210.91 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $210.91 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $210.91 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $210.91 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $210.91 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $210.91 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $210.91 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $210.91 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $210.91 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $210.91 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| ESL One Katowice 2015 Overpass Souvenir Package | Souvenir Package | — | $210.91 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 3.2262% | FAMAS \| Styx | $14.62 | Steam Community Market |
+| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 3.2262% | Galil AR \| Cerberus | $51.24 | Steam Community Market |
+| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $17.75 | Steam Community Market |
+| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $14.95 | Steam Community Market |
+| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.37 | Steam Community Market |
+| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $16.62 | Steam Community Market |
+| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $12.38 | Steam Community Market |
+| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $1.91 | Steam Community Market |
+| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 80.644% | P250 \| Contamination | $2.01 | Steam Community Market |
+| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $1.93 | Steam Community Market |
+| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $1.92 | Steam Community Market |
+| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.48 | Steam Community Market |
+| FACEIT London 2018 Cache Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $1.96 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $14.18 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Restricted | 0.6402% | P2000 \| Amber Fade | $6.85 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $4.14 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $4.62 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.62 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.64 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $2.22 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $0.89 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $0.74 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $1.62 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.28 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $0.98 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.20 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.30 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.27 | Steam Community Market |
+| FACEIT London 2018 Dust II Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | Nova \| Predator | $0.19 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $15.26 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Classified | 0.1279% | SG 553 \| Integrale | $46.02 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Restricted | 0.6402% | P250 \| Vino Primo | $5.08 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Restricted | 0.6402% | MP7 \| Fade | $25.58 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Restricted | 0.6402% | AK-47 \| Safety Net | $14.31 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.34 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Mil-Spec | 3.2009% | M4A4 \| Converter | $2.15 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $1.30 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $0.64 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.36 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.18 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.09 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $0.81 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.04 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.04 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.05 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.04 | Steam Community Market |
+| FACEIT London 2018 Inferno 2018 Souvenir Package | Souvenir Package | — | $15.00 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.05 | Steam Community Market |
+| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Restricted | 0.641% | MAG-7 \| Bulldozer | $16.88 | Steam Community Market |
+| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $214.86 | Steam Community Market |
+| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $29.00 | Steam Community Market |
+| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $10.50 | Steam Community Market |
+| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $13.72 | Steam Community Market |
+| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $13.80 | Steam Community Market |
+| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $13.92 | Steam Community Market |
+| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 16.024% | Negev \| CaliCamo | $13.88 | Steam Community Market |
+| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $14.15 | Steam Community Market |
+| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | P250 \| Bone Mask | $1.84 | Steam Community Market |
+| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $1.93 | Steam Community Market |
+| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | AUG \| Colony | $1.80 | Steam Community Market |
+| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.90 | Steam Community Market |
+| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | P90 \| Scorched | $1.90 | Steam Community Market |
+| FACEIT London 2018 Mirage Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $1.85 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Classified | 0.1279% | Tec-9 \| Remote Control | $23.64 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Classified | 0.1279% | M4A1-S \| Control Panel | $41.36 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6402% | AUG \| Random Access | $1.65 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6402% | MAG-7 \| Core Breach | $1.88 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $15.00 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.32 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $0.40 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.34 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2009% | AWP \| Acheron | $2.90 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.30 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.14 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.34 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.35 | Steam Community Market |
 | FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | PP-Bizon \| Facility Sketch | $0.09 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.07 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.07 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.10 | Steam Community Market |
-| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.07 | Steam Community Market |
-| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Restricted | 0.641% | Tec-9 \| Red Quartz | $13.68 | Steam Community Market |
-| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $8.33 | Steam Community Market |
-| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $1.49 | Steam Community Market |
-| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.98 | Steam Community Market |
-| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $4.00 | Steam Community Market |
-| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $2.31 | Steam Community Market |
-| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $4.50 | Steam Community Market |
-| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $2.28 | Steam Community Market |
-| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.024% | P90 \| Ash Wood | $1.68 | Steam Community Market |
-| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.44 | Steam Community Market |
-| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.59 | Steam Community Market |
-| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.71 | Steam Community Market |
-| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.68 | Steam Community Market |
-| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.43 | Steam Community Market |
-| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.41 | Steam Community Market |
-| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Restricted | 3.2262% | FAMAS \| Styx | $20.65 | Steam Community Market |
-| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Restricted | 3.2262% | Galil AR \| Cerberus | $56.85 | Steam Community Market |
-| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $27.85 | Steam Community Market |
-| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $16.44 | Steam Community Market |
-| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.92 | Steam Community Market |
-| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $15.36 | Steam Community Market |
-| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $16.96 | Steam Community Market |
-| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $3.00 | Steam Community Market |
-| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 80.644% | P250 \| Contamination | $2.49 | Steam Community Market |
-| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $2.67 | Steam Community Market |
-| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $2.90 | Steam Community Market |
-| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.91 | Steam Community Market |
-| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $2.41 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $24.42 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Restricted | 0.6402% | P2000 \| Amber Fade | $20.94 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $6.75 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $10.08 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.48 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.97 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $3.10 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $1.34 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $1.24 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $2.08 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.37 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $1.08 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.34 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.36 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.35 | Steam Community Market |
-| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | Nova \| Predator | $0.30 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $25.76 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Classified | 0.1279% | SG 553 \| Integrale | $47.41 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Restricted | 0.6402% | P250 \| Vino Primo | $8.86 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Restricted | 0.6402% | MP7 \| Fade | $28.83 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Restricted | 0.6402% | AK-47 \| Safety Net | $18.41 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.75 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Mil-Spec | 3.2009% | M4A4 \| Converter | $3.56 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $4.10 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $1.25 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.48 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.23 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.14 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $1.35 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.07 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.07 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.06 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.07 | Steam Community Market |
-| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.07 | Steam Community Market |
-| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Restricted | 0.641% | MAG-7 \| Bulldozer | $22.62 | Steam Community Market |
-| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $258.14 | Steam Community Market |
-| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $38.69 | Steam Community Market |
-| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $20.20 | Steam Community Market |
-| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $16.38 | Steam Community Market |
-| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $15.42 | Steam Community Market |
-| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $17.09 | Steam Community Market |
-| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.024% | Negev \| CaliCamo | $15.55 | Steam Community Market |
-| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $16.22 | Steam Community Market |
-| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.13% | P250 \| Bone Mask | $2.13 | Steam Community Market |
-| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $2.24 | Steam Community Market |
-| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.13% | AUG \| Colony | $2.09 | Steam Community Market |
-| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.98 | Steam Community Market |
-| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.13% | P90 \| Scorched | $2.16 | Steam Community Market |
-| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $2.20 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Classified | 0.1279% | Tec-9 \| Remote Control | $24.52 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Classified | 0.1279% | M4A1-S \| Control Panel | $45.41 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Restricted | 0.6402% | AUG \| Random Access | $3.15 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Restricted | 0.6402% | MAG-7 \| Core Breach | $4.27 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $18.84 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.44 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $1.88 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.46 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Mil-Spec | 3.2009% | AWP \| Acheron | $4.66 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.46 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.19 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.38 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.45 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.04 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.04 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.05 | Steam Community Market |
+| FACEIT London 2018 Nuke 2018 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.05 | Steam Community Market |
+| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| FACEIT London 2018 Overpass Souvenir Package | Souvenir Package | — | $16.00 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Restricted | 0.641% | Tec-9 \| Red Quartz | $5.47 | Steam Community Market |
+| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $4.51 | Steam Community Market |
+| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $0.78 | Steam Community Market |
+| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.39 | Steam Community Market |
+| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $3.63 | Steam Community Market |
+| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $1.23 | Steam Community Market |
+| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $2.41 | Steam Community Market |
+| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $1.50 | Steam Community Market |
+| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.024% | P90 \| Ash Wood | $0.96 | Steam Community Market |
+| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.31 | Steam Community Market |
+| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.37 | Steam Community Market |
+| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.51 | Steam Community Market |
+| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.49 | Steam Community Market |
+| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.32 | Steam Community Market |
+| FACEIT London 2018 Train Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.26 | Steam Community Market |
+| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Restricted | 3.2262% | FAMAS \| Styx | $14.62 | Steam Community Market |
+| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Restricted | 3.2262% | Galil AR \| Cerberus | $51.24 | Steam Community Market |
+| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $17.75 | Steam Community Market |
+| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $14.95 | Steam Community Market |
+| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.37 | Steam Community Market |
+| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $16.62 | Steam Community Market |
+| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $12.38 | Steam Community Market |
+| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $1.91 | Steam Community Market |
+| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 80.644% | P250 \| Contamination | $2.01 | Steam Community Market |
+| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $1.93 | Steam Community Market |
+| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $1.92 | Steam Community Market |
+| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.48 | Steam Community Market |
+| IEM Katowice 2019 Cache Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $1.96 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $14.18 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Restricted | 0.6402% | P2000 \| Amber Fade | $6.85 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $4.14 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $4.62 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.62 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.64 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $2.22 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $0.89 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $0.74 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $1.62 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.28 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $0.98 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.20 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.30 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.27 | Steam Community Market |
+| IEM Katowice 2019 Dust II Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | Nova \| Predator | $0.19 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $15.26 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Classified | 0.1279% | SG 553 \| Integrale | $46.02 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Restricted | 0.6402% | P250 \| Vino Primo | $5.08 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Restricted | 0.6402% | MP7 \| Fade | $25.58 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Restricted | 0.6402% | AK-47 \| Safety Net | $14.31 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.34 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Mil-Spec | 3.2009% | M4A4 \| Converter | $2.15 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $1.30 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $0.64 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.36 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.18 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.09 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $0.81 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.04 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.04 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.05 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.04 | Steam Community Market |
+| IEM Katowice 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $13.50 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.05 | Steam Community Market |
+| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Restricted | 0.641% | MAG-7 \| Bulldozer | $16.88 | Steam Community Market |
+| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $214.86 | Steam Community Market |
+| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $29.00 | Steam Community Market |
+| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $10.50 | Steam Community Market |
+| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $13.72 | Steam Community Market |
+| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $13.80 | Steam Community Market |
+| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $13.92 | Steam Community Market |
+| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.024% | Negev \| CaliCamo | $13.88 | Steam Community Market |
+| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $14.15 | Steam Community Market |
+| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.13% | P250 \| Bone Mask | $1.84 | Steam Community Market |
+| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $1.93 | Steam Community Market |
+| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.13% | AUG \| Colony | $1.80 | Steam Community Market |
+| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.90 | Steam Community Market |
+| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.13% | P90 \| Scorched | $1.90 | Steam Community Market |
+| IEM Katowice 2019 Mirage Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $1.85 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Classified | 0.1279% | Tec-9 \| Remote Control | $23.64 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Classified | 0.1279% | M4A1-S \| Control Panel | $41.36 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Restricted | 0.6402% | AUG \| Random Access | $1.65 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Restricted | 0.6402% | MAG-7 \| Core Breach | $1.88 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $15.00 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.32 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $0.40 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.34 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Mil-Spec | 3.2009% | AWP \| Acheron | $2.90 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.30 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.14 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.34 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.35 | Steam Community Market |
 | IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | PP-Bizon \| Facility Sketch | $0.09 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.07 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.07 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.10 | Steam Community Market |
-| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.07 | Steam Community Market |
-| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Restricted | 0.641% | Tec-9 \| Red Quartz | $13.68 | Steam Community Market |
-| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $8.33 | Steam Community Market |
-| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $1.49 | Steam Community Market |
-| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.98 | Steam Community Market |
-| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $4.00 | Steam Community Market |
-| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $2.31 | Steam Community Market |
-| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $4.50 | Steam Community Market |
-| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $2.28 | Steam Community Market |
-| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | P90 \| Ash Wood | $1.68 | Steam Community Market |
-| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.44 | Steam Community Market |
-| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.59 | Steam Community Market |
-| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.71 | Steam Community Market |
-| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.68 | Steam Community Market |
-| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.43 | Steam Community Market |
-| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.41 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $788.98 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Classified | 0.1278% | P90 \| Run and Hide | $139.70 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Classified | 0.1278% | AK-47 \| Panthera onca | $209.11 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $24.63 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $27.65 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Restricted | 0.6401% | USP-S \| Ancient Visions | $24.21 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $4.77 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $5.57 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $5.55 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $4.22 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $2.61 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.55 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $2.59 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $2.42 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.04 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.04 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.05 | Steam Community Market |
+| IEM Katowice 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.05 | Steam Community Market |
+| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| IEM Katowice 2019 Overpass Souvenir Package | Souvenir Package | — | $14.50 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Restricted | 0.641% | Tec-9 \| Red Quartz | $5.47 | Steam Community Market |
+| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $4.51 | Steam Community Market |
+| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $0.78 | Steam Community Market |
+| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.39 | Steam Community Market |
+| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $3.63 | Steam Community Market |
+| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $1.23 | Steam Community Market |
+| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $2.41 | Steam Community Market |
+| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $1.50 | Steam Community Market |
+| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | P90 \| Ash Wood | $0.96 | Steam Community Market |
+| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.31 | Steam Community Market |
+| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.37 | Steam Community Market |
+| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.51 | Steam Community Market |
+| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.49 | Steam Community Market |
+| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.32 | Steam Community Market |
+| IEM Katowice 2019 Train Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.26 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $749.62 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Classified | 0.1278% | P90 \| Run and Hide | $117.62 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Classified | 0.1278% | AK-47 \| Panthera onca | $117.73 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $17.06 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $16.93 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Restricted | 0.6401% | USP-S \| Ancient Visions | $16.93 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $3.49 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $4.48 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $4.76 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $3.00 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $3.10 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.89 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $3.10 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $3.01 | Steam Community Market |
 | IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.0071% | P90 \| Ancient Earth | $0.30 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.33 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.30 | Steam Community Market |
 | IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.0071% | Nova \| Army Sheen | $0.30 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.30 | Steam Community Market |
-| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.27 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Covert | 0.0255% | AK-47 \| Gold Arabesque | $1149.49 | CSMarketCap |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Classified | 0.1278% | UMP-45 \| Fade | $219.93 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Classified | 0.1278% | SSG 08 \| Death Strike | $237.85 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Restricted | 0.6401% | USP-S \| Orange Anolis | $28.24 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Restricted | 0.6401% | M4A4 \| Red DDPAT | $28.48 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Restricted | 0.6401% | MAC-10 \| Case Hardened | $32.57 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 3.2001% | P250 \| Black & Tan | $9.51 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 3.2001% | Nova \| Quick Sand | $9.43 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 3.2001% | G3SG1 \| New Roots | $10.16 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 3.2001% | Galil AR \| Amber Fade | $9.28 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 15.9994% | AUG \| Spalted Wood | $1.14 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 15.9994% | MP9 \| Old Roots | $1.16 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 15.9994% | Five-SeveN \| Withered Vine | $1.16 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 15.9994% | M249 \| Midnight Palm | $1.12 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Consumer Grade | 80.0071% | R8 Revolver \| Desert Brush | $0.14 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Consumer Grade | 80.0071% | P90 \| Desert DDPAT | $0.14 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Consumer Grade | 80.0071% | SG 553 \| Bleached | $0.14 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Consumer Grade | 80.0071% | MP7 \| Prey | $0.14 | Steam Community Market |
-| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Consumer Grade | 80.0071% | Sawed-Off \| Parched | $0.14 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $25.76 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Classified | 0.1279% | SG 553 \| Integrale | $47.41 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 0.6402% | P250 \| Vino Primo | $8.86 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 0.6402% | MP7 \| Fade | $28.83 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 0.6402% | AK-47 \| Safety Net | $18.41 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.75 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | M4A4 \| Converter | $3.56 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $4.10 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $1.25 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.48 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.23 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.14 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $1.35 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.07 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.07 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.06 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.07 | Steam Community Market |
-| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.07 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Covert | 0.0255% | AWP \| Desert Hydra | $1600.39 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $176.57 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $218.15 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $27.03 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $26.69 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6401% | AUG \| Sand Storm | $25.50 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $3.55 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2001% | MP9 \| Music Box | $3.03 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2001% | M249 \| Humidor | $3.09 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $3.39 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.53 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.50 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.42 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.44 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0071% | P250 \| Drought | $0.09 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.11 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.11 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.09 | Steam Community Market |
-| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.09 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Classified | 0.1279% | Tec-9 \| Remote Control | $24.52 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Classified | 0.1279% | M4A1-S \| Control Panel | $45.41 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Restricted | 0.6402% | AUG \| Random Access | $3.15 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Restricted | 0.6402% | MAG-7 \| Core Breach | $4.27 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $18.84 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.44 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $1.88 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.46 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2009% | AWP \| Acheron | $4.66 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.46 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.19 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.38 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.45 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.29 | Steam Community Market |
+| IEM Rio 2022 Ancient Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.30 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Covert | 0.0255% | AK-47 \| Gold Arabesque | $1535.13 | CSMarketCap |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Classified | 0.1278% | UMP-45 \| Fade | $208.72 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Classified | 0.1278% | SSG 08 \| Death Strike | $160.54 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Restricted | 0.6401% | USP-S \| Orange Anolis | $19.49 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Restricted | 0.6401% | M4A4 \| Red DDPAT | $20.50 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Restricted | 0.6401% | MAC-10 \| Case Hardened | $24.62 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 3.2001% | P250 \| Black & Tan | $4.64 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 3.2001% | Nova \| Quick Sand | $4.87 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 3.2001% | G3SG1 \| New Roots | $5.07 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Mil-Spec | 3.2001% | Galil AR \| Amber Fade | $3.93 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 15.9994% | AUG \| Spalted Wood | $0.59 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 15.9994% | MP9 \| Old Roots | $0.59 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 15.9994% | Five-SeveN \| Withered Vine | $0.60 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Industrial Grade | 15.9994% | M249 \| Midnight Palm | $0.57 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Consumer Grade | 80.0071% | R8 Revolver \| Desert Brush | $0.09 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Consumer Grade | 80.0071% | P90 \| Desert DDPAT | $0.09 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Consumer Grade | 80.0071% | SG 553 \| Bleached | $0.09 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Consumer Grade | 80.0071% | MP7 \| Prey | $0.09 | Steam Community Market |
+| IEM Rio 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $16.50 | Consumer Grade | 80.0071% | Sawed-Off \| Parched | $0.09 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $15.26 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Classified | 0.1279% | SG 553 \| Integrale | $46.02 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 0.6402% | P250 \| Vino Primo | $5.08 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 0.6402% | MP7 \| Fade | $25.58 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 0.6402% | AK-47 \| Safety Net | $14.31 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.34 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | M4A4 \| Converter | $2.15 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $1.30 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $0.64 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.36 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.18 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.09 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $0.81 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.04 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.04 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.05 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.04 | Steam Community Market |
+| IEM Rio 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.05 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Covert | 0.0255% | AWP \| Desert Hydra | $1227.67 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $150.43 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $158.13 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $16.87 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $17.13 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6401% | AUG \| Sand Storm | $18.48 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $2.30 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2001% | MP9 \| Music Box | $2.33 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2001% | M249 \| Humidor | $2.38 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $2.32 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.26 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.25 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.27 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.26 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0071% | P250 \| Drought | $0.06 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.05 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.05 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.05 | Steam Community Market |
+| IEM Rio 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.05 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Classified | 0.1279% | Tec-9 \| Remote Control | $23.64 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Classified | 0.1279% | M4A1-S \| Control Panel | $41.36 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Restricted | 0.6402% | AUG \| Random Access | $1.65 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Restricted | 0.6402% | MAG-7 \| Core Breach | $1.88 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $15.00 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.32 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $0.40 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.34 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Mil-Spec | 3.2009% | AWP \| Acheron | $2.90 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.30 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.14 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.34 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.35 | Steam Community Market |
 | IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0275% | PP-Bizon \| Facility Sketch | $0.09 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.07 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.07 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.10 | Steam Community Market |
-| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.07 | Steam Community Market |
-| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Covert | 0.0255% | M4A1-S \| Imminent Danger | $1021.00 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Classified | 0.1278% | Five-SeveN \| Fall Hazard | $133.04 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Classified | 0.1278% | SG 553 \| Hazard Pay | $118.70 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6401% | Galil AR \| CAUTION! | $31.13 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6401% | MAG-7 \| Prism Terrace | $24.48 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6401% | P250 \| Digital Architect | $20.97 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | AK-47 \| Green Laminate | $18.84 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | P90 \| Schematic | $5.00 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | Nova \| Interlock | $4.72 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | Negev \| Infrastructure | $5.70 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | Glock-18 \| Red Tire | $1.71 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | UMP-45 \| Mechanism | $1.90 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | SSG 08 \| Carbon Fiber | $2.49 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | PP-Bizon \| Breaker Box | $1.91 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | MAC-10 \| Strats | $0.44 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | FAMAS \| Faulty Wiring | $0.48 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | XM1014 \| Blue Tire | $0.46 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | CZ75-Auto \| Framework | $0.58 | Steam Community Market |
-| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | Dual Berettas \| Oil Change | $0.45 | Steam Community Market |
-| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $86.98 | Restricted | 3.2262% | FAMAS \| Styx | $20.65 | Steam Community Market |
-| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $86.98 | Restricted | 3.2262% | Galil AR \| Cerberus | $56.85 | Steam Community Market |
-| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $86.98 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $27.85 | Steam Community Market |
-| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $86.98 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $16.44 | Steam Community Market |
-| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $86.98 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.92 | Steam Community Market |
-| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $86.98 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $15.36 | Steam Community Market |
-| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $86.98 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $16.96 | Steam Community Market |
-| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $86.98 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $3.00 | Steam Community Market |
-| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $86.98 | Industrial Grade | 80.644% | P250 \| Contamination | $2.49 | Steam Community Market |
-| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $86.98 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $2.67 | Steam Community Market |
-| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $86.98 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $2.90 | Steam Community Market |
-| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $86.98 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.91 | Steam Community Market |
-| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $86.98 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $2.41 | Steam Community Market |
-| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $1333.60 | Covert | 0.0255% | AWP \| Dragon Lore | $6095.51 | CSMarketCap |
-| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $1333.60 | Classified | 0.1278% | M4A1-S \| Knight | $2385.92 | CSMarketCap |
-| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $1333.60 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $469.95 | Steam Community Market |
-| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $1333.60 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $461.53 | Steam Community Market |
-| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $68.26 | Steam Community Market |
-| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $1333.60 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $67.86 | Steam Community Market |
-| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $19.17 | Steam Community Market |
-| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.90 | Steam Community Market |
-| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $11.02 | Steam Community Market |
-| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $1333.60 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $13.09 | Steam Community Market |
-| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0071% | P90 \| Storm | $2.24 | Steam Community Market |
-| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $2.44 | Steam Community Market |
-| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.87 | Steam Community Market |
-| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $2.41 | Steam Community Market |
-| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $1333.60 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $2.34 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $24.42 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Restricted | 0.6402% | P2000 \| Amber Fade | $20.94 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $6.75 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $10.08 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.48 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.97 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $3.10 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $1.34 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $1.24 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $2.08 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.37 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $1.08 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.34 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.36 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.35 | Steam Community Market |
-| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $185.55 | Consumer Grade | 80.0275% | Nova \| Predator | $0.30 | Steam Community Market |
-| MLG Columbus 2016 Inferno Souvenir Package | Souvenir Package | — | $69.60 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $17.48 | Steam Community Market |
-| MLG Columbus 2016 Inferno Souvenir Package | Souvenir Package | — | $69.60 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $20.47 | Steam Community Market |
-| MLG Columbus 2016 Inferno Souvenir Package | Souvenir Package | — | $69.60 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.54 | Steam Community Market |
-| MLG Columbus 2016 Inferno Souvenir Package | Souvenir Package | — | $69.60 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $15.07 | Steam Community Market |
-| MLG Columbus 2016 Inferno Souvenir Package | Souvenir Package | — | $69.60 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $1.91 | Steam Community Market |
-| MLG Columbus 2016 Inferno Souvenir Package | Souvenir Package | — | $69.60 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.88 | Steam Community Market |
-| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $77.68 | Restricted | 0.641% | MAG-7 \| Bulldozer | $22.62 | Steam Community Market |
-| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $77.68 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $258.14 | Steam Community Market |
-| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $77.68 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $38.69 | Steam Community Market |
-| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $77.68 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $20.20 | Steam Community Market |
-| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $77.68 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $16.38 | Steam Community Market |
-| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $77.68 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $15.42 | Steam Community Market |
-| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $77.68 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $17.09 | Steam Community Market |
-| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $77.68 | Industrial Grade | 16.024% | Negev \| CaliCamo | $15.55 | Steam Community Market |
-| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $77.68 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $16.22 | Steam Community Market |
-| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $77.68 | Consumer Grade | 80.13% | P250 \| Bone Mask | $2.13 | Steam Community Market |
-| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $77.68 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $2.24 | Steam Community Market |
-| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $77.68 | Consumer Grade | 80.13% | AUG \| Colony | $2.09 | Steam Community Market |
-| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $77.68 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.98 | Steam Community Market |
-| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $77.68 | Consumer Grade | 80.13% | P90 \| Scorched | $2.16 | Steam Community Market |
-| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $77.68 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $2.20 | Steam Community Market |
-| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $405.80 | Restricted | 0.641% | P250 \| Nuclear Threat | $93.15 | Steam Community Market |
-| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $405.80 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $249.07 | Steam Community Market |
-| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $405.80 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.05 | Steam Community Market |
-| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $405.80 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $14.14 | Steam Community Market |
-| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $405.80 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $12.90 | Steam Community Market |
-| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $405.80 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $13.51 | Steam Community Market |
-| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $405.80 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.90 | Steam Community Market |
-| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $405.80 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.88 | Steam Community Market |
-| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $405.80 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $2.99 | Steam Community Market |
-| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $127.57 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $127.57 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $127.57 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $127.57 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $127.57 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $127.57 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $127.57 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $127.57 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $127.57 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $127.57 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $127.57 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $127.57 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $127.57 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $127.57 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $127.57 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $308.37 | Restricted | 0.641% | Tec-9 \| Red Quartz | $13.68 | Steam Community Market |
-| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $308.37 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $8.33 | Steam Community Market |
-| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $308.37 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $1.49 | Steam Community Market |
-| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $308.37 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.98 | Steam Community Market |
-| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $308.37 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $4.00 | Steam Community Market |
-| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $308.37 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $2.31 | Steam Community Market |
-| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $308.37 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $4.50 | Steam Community Market |
-| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $308.37 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $2.28 | Steam Community Market |
-| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $308.37 | Industrial Grade | 16.024% | P90 \| Ash Wood | $1.68 | Steam Community Market |
-| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $308.37 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.44 | Steam Community Market |
-| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $308.37 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.59 | Steam Community Market |
-| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $308.37 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.71 | Steam Community Market |
-| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $308.37 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.68 | Steam Community Market |
-| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $308.37 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.43 | Steam Community Market |
-| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $308.37 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.41 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $788.98 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1278% | P90 \| Run and Hide | $139.70 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1278% | AK-47 \| Panthera onca | $209.11 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $24.63 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $27.65 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6401% | USP-S \| Ancient Visions | $24.21 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $4.77 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $5.57 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $5.55 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $4.22 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $2.61 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.55 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $2.59 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $2.42 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.04 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.04 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.05 | Steam Community Market |
+| IEM Rio 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $5.50 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.05 | Steam Community Market |
+| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| IEM Rio 2022 Overpass Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Covert | 0.0255% | M4A1-S \| Imminent Danger | $963.26 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Classified | 0.1278% | Five-SeveN \| Fall Hazard | $104.34 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Classified | 0.1278% | SG 553 \| Hazard Pay | $101.68 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6401% | Galil AR \| CAUTION! | $29.98 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6401% | MAG-7 \| Prism Terrace | $17.42 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6401% | P250 \| Digital Architect | $17.10 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | AK-47 \| Green Laminate | $11.74 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | P90 \| Schematic | $4.88 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | Nova \| Interlock | $4.78 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2001% | Negev \| Infrastructure | $4.37 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | Glock-18 \| Red Tire | $1.54 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | UMP-45 \| Mechanism | $1.20 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | SSG 08 \| Carbon Fiber | $2.33 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 15.9994% | PP-Bizon \| Breaker Box | $1.23 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | MAC-10 \| Strats | $0.36 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | FAMAS \| Faulty Wiring | $0.40 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | XM1014 \| Blue Tire | $0.37 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | CZ75-Auto \| Framework | $0.42 | Steam Community Market |
+| IEM Rio 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0071% | Dual Berettas \| Oil Change | $0.36 | Steam Community Market |
+| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $52.06 | Restricted | 3.2262% | FAMAS \| Styx | $14.62 | Steam Community Market |
+| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $52.06 | Restricted | 3.2262% | Galil AR \| Cerberus | $51.24 | Steam Community Market |
+| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $52.06 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $17.75 | Steam Community Market |
+| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $52.06 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $14.95 | Steam Community Market |
+| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $52.06 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.37 | Steam Community Market |
+| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $52.06 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $16.62 | Steam Community Market |
+| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $52.06 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $12.38 | Steam Community Market |
+| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $52.06 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $1.91 | Steam Community Market |
+| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $52.06 | Industrial Grade | 80.644% | P250 \| Contamination | $2.01 | Steam Community Market |
+| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $52.06 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $1.93 | Steam Community Market |
+| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $52.06 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $1.92 | Steam Community Market |
+| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $52.06 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.48 | Steam Community Market |
+| MLG Columbus 2016 Cache Souvenir Package | Souvenir Package | — | $52.06 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $1.96 | Steam Community Market |
+| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $700.00 | Covert | 0.0255% | AWP \| Dragon Lore | $6095.51 | CSMarketCap |
+| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $700.00 | Classified | 0.1278% | M4A1-S \| Knight | $2385.92 | CSMarketCap |
+| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $700.00 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $362.67 | Steam Community Market |
+| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $700.00 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $435.41 | Steam Community Market |
+| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $700.00 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $73.04 | Steam Community Market |
+| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $700.00 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $62.44 | Steam Community Market |
+| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $700.00 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $11.01 | Steam Community Market |
+| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $700.00 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.48 | Steam Community Market |
+| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $700.00 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $8.46 | Steam Community Market |
+| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $700.00 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $9.90 | Steam Community Market |
+| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $700.00 | Consumer Grade | 80.0071% | P90 \| Storm | $1.78 | Steam Community Market |
+| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $700.00 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $1.91 | Steam Community Market |
+| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $700.00 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.07 | Steam Community Market |
+| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $700.00 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $1.98 | Steam Community Market |
+| MLG Columbus 2016 Cobblestone Souvenir Package | Souvenir Package | — | $700.00 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $1.70 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $14.18 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Restricted | 0.6402% | P2000 \| Amber Fade | $6.85 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $4.14 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $4.62 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.62 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.64 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $2.22 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $0.89 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $0.74 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $1.62 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.28 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $0.98 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.20 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.30 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.27 | Steam Community Market |
+| MLG Columbus 2016 Dust II Souvenir Package | Souvenir Package | — | $280.00 | Consumer Grade | 80.0275% | Nova \| Predator | $0.19 | Steam Community Market |
+| MLG Columbus 2016 Inferno Souvenir Package | Souvenir Package | — | $92.08 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $12.26 | Steam Community Market |
+| MLG Columbus 2016 Inferno Souvenir Package | Souvenir Package | — | $92.08 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $16.52 | Steam Community Market |
+| MLG Columbus 2016 Inferno Souvenir Package | Souvenir Package | — | $92.08 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.49 | Steam Community Market |
+| MLG Columbus 2016 Inferno Souvenir Package | Souvenir Package | — | $92.08 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $9.82 | Steam Community Market |
+| MLG Columbus 2016 Inferno Souvenir Package | Souvenir Package | — | $92.08 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $0.98 | Steam Community Market |
+| MLG Columbus 2016 Inferno Souvenir Package | Souvenir Package | — | $92.08 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.22 | Steam Community Market |
+| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $63.74 | Restricted | 0.641% | MAG-7 \| Bulldozer | $16.88 | Steam Community Market |
+| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $63.74 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $214.86 | Steam Community Market |
+| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $63.74 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $29.00 | Steam Community Market |
+| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $63.74 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $10.50 | Steam Community Market |
+| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $63.74 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $13.72 | Steam Community Market |
+| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $63.74 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $13.80 | Steam Community Market |
+| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $63.74 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $13.92 | Steam Community Market |
+| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $63.74 | Industrial Grade | 16.024% | Negev \| CaliCamo | $13.88 | Steam Community Market |
+| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $63.74 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $14.15 | Steam Community Market |
+| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $63.74 | Consumer Grade | 80.13% | P250 \| Bone Mask | $1.84 | Steam Community Market |
+| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $63.74 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $1.93 | Steam Community Market |
+| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $63.74 | Consumer Grade | 80.13% | AUG \| Colony | $1.80 | Steam Community Market |
+| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $63.74 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.90 | Steam Community Market |
+| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $63.74 | Consumer Grade | 80.13% | P90 \| Scorched | $1.90 | Steam Community Market |
+| MLG Columbus 2016 Mirage Souvenir Package | Souvenir Package | — | $63.74 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $1.85 | Steam Community Market |
+| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $310.40 | Restricted | 0.641% | P250 \| Nuclear Threat | $119.75 | Steam Community Market |
+| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $310.40 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $90.53 | Steam Community Market |
+| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $310.40 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.49 | Steam Community Market |
+| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $310.40 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $8.99 | Steam Community Market |
+| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $310.40 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $5.58 | Steam Community Market |
+| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $310.40 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $7.49 | Steam Community Market |
+| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $310.40 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.20 | Steam Community Market |
+| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $310.40 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.03 | Steam Community Market |
+| MLG Columbus 2016 Nuke Souvenir Package | Souvenir Package | — | $310.40 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $1.66 | Steam Community Market |
+| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $92.36 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $92.36 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $92.36 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $92.36 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $92.36 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $92.36 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $92.36 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $92.36 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $92.36 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $92.36 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $92.36 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $92.36 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $92.36 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $92.36 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| MLG Columbus 2016 Overpass Souvenir Package | Souvenir Package | — | $92.36 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $208.75 | Restricted | 0.641% | Tec-9 \| Red Quartz | $5.47 | Steam Community Market |
+| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $208.75 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $4.51 | Steam Community Market |
+| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $208.75 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $0.78 | Steam Community Market |
+| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $208.75 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.39 | Steam Community Market |
+| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $208.75 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $3.63 | Steam Community Market |
+| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $208.75 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $1.23 | Steam Community Market |
+| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $208.75 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $2.41 | Steam Community Market |
+| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $208.75 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $1.50 | Steam Community Market |
+| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $208.75 | Industrial Grade | 16.024% | P90 \| Ash Wood | $0.96 | Steam Community Market |
+| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $208.75 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.31 | Steam Community Market |
+| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $208.75 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.37 | Steam Community Market |
+| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $208.75 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.51 | Steam Community Market |
+| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $208.75 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.49 | Steam Community Market |
+| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $208.75 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.32 | Steam Community Market |
+| MLG Columbus 2016 Train Souvenir Package | Souvenir Package | — | $208.75 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.26 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $749.62 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1278% | P90 \| Run and Hide | $117.62 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1278% | AK-47 \| Panthera onca | $117.73 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $17.06 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $16.93 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6401% | USP-S \| Ancient Visions | $16.93 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $3.49 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $4.48 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $4.76 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $3.00 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $3.10 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.89 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $3.10 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $3.01 | Steam Community Market |
 | Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | P90 \| Ancient Earth | $0.30 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.33 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.30 | Steam Community Market |
 | Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | Nova \| Army Sheen | $0.30 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.30 | Steam Community Market |
-| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.27 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Covert | 0.0255% | M4A4 \| Eye of Horus | $443.86 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Classified | 0.1278% | FAMAS \| Waters of Nephthys | $61.20 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Classified | 0.1278% | P250 \| Apep's Curse | $76.63 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6401% | Glock-18 \| Ramese's Reach | $16.05 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6401% | Nova \| Sobek's Bite | $9.33 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6401% | P90 \| ScaraB Rush | $9.84 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2001% | Tec-9 \| Mummy's Rot | $1.82 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2001% | AK-47 \| Steel Delta | $3.37 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2001% | AWP \| Black Nile | $6.87 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2001% | MAG-7 \| Copper Coated | $1.68 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 15.9994% | M4A1-S \| Mud-Spec | $0.81 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 15.9994% | SSG 08 \| Azure Glyph | $0.35 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 15.9994% | USP-S \| Desert Tactical | $0.35 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 15.9994% | MAC-10 \| Echoing Sands | $0.27 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0071% | R8 Revolver \| Inlay | $0.10 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0071% | M249 \| Submerged | $0.07 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0071% | XM1014 \| Hieroglyph | $0.07 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0071% | MP7 \| Sunbaked | $0.09 | Steam Community Market |
-| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0071% | AUG \| Snake Pit | $0.10 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $25.76 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1279% | SG 553 \| Integrale | $47.41 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6402% | P250 \| Vino Primo | $8.86 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6402% | MP7 \| Fade | $28.83 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6402% | AK-47 \| Safety Net | $18.41 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.75 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | M4A4 \| Converter | $3.56 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $4.10 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $1.25 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.48 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.23 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.14 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $1.35 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.07 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.07 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.06 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.07 | Steam Community Market |
-| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.07 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Covert | 0.0255% | AWP \| Desert Hydra | $1600.39 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $176.57 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $218.15 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $27.03 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $26.69 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Restricted | 0.6401% | AUG \| Sand Storm | $25.50 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $3.55 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2001% | MP9 \| Music Box | $3.03 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2001% | M249 \| Humidor | $3.09 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $3.39 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.53 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.50 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.42 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.44 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0071% | P250 \| Drought | $0.09 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.11 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.11 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.09 | Steam Community Market |
-| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.09 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Classified | 0.1279% | Tec-9 \| Remote Control | $24.52 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Classified | 0.1279% | M4A1-S \| Control Panel | $45.41 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Restricted | 0.6402% | AUG \| Random Access | $3.15 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Restricted | 0.6402% | MAG-7 \| Core Breach | $4.27 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $18.84 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.44 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $1.88 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.46 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | AWP \| Acheron | $4.66 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.46 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.19 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.38 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.45 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.29 | Steam Community Market |
+| Perfect World Shanghai 2024 Ancient Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.30 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Covert | 0.0255% | M4A4 \| Eye of Horus | $288.97 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Classified | 0.1278% | FAMAS \| Waters of Nephthys | $41.63 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Classified | 0.1278% | P250 \| Apep's Curse | $54.14 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6401% | Glock-18 \| Ramese's Reach | $14.51 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6401% | Nova \| Sobek's Bite | $5.60 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6401% | P90 \| ScaraB Rush | $7.72 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2001% | Tec-9 \| Mummy's Rot | $1.07 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2001% | AK-47 \| Steel Delta | $2.15 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2001% | AWP \| Black Nile | $3.60 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2001% | MAG-7 \| Copper Coated | $0.84 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 15.9994% | M4A1-S \| Mud-Spec | $0.51 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 15.9994% | SSG 08 \| Azure Glyph | $0.20 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 15.9994% | USP-S \| Desert Tactical | $0.24 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 15.9994% | MAC-10 \| Echoing Sands | $0.18 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0071% | R8 Revolver \| Inlay | $0.07 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0071% | M249 \| Submerged | $0.04 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0071% | XM1014 \| Hieroglyph | $0.05 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0071% | MP7 \| Sunbaked | $0.07 | Steam Community Market |
+| Perfect World Shanghai 2024 Anubis Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0071% | AUG \| Snake Pit | $0.07 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $15.26 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1279% | SG 553 \| Integrale | $46.02 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6402% | P250 \| Vino Primo | $5.08 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6402% | MP7 \| Fade | $25.58 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6402% | AK-47 \| Safety Net | $14.31 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.34 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | M4A4 \| Converter | $2.15 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $1.30 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $0.64 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.36 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.18 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.09 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $0.81 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.04 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.04 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.05 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.04 | Steam Community Market |
+| Perfect World Shanghai 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.05 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Covert | 0.0255% | AWP \| Desert Hydra | $1227.67 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $150.43 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $158.13 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $16.87 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $17.13 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Restricted | 0.6401% | AUG \| Sand Storm | $18.48 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $2.30 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2001% | MP9 \| Music Box | $2.33 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2001% | M249 \| Humidor | $2.38 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $2.32 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.26 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.25 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.27 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.26 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0071% | P250 \| Drought | $0.06 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.05 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.05 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.05 | Steam Community Market |
+| Perfect World Shanghai 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.00 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.05 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Classified | 0.1279% | Tec-9 \| Remote Control | $23.64 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Classified | 0.1279% | M4A1-S \| Control Panel | $41.36 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Restricted | 0.6402% | AUG \| Random Access | $1.65 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Restricted | 0.6402% | MAG-7 \| Core Breach | $1.88 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $15.00 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.32 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $0.40 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.34 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Mil-Spec | 3.2009% | AWP \| Acheron | $2.90 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.30 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.14 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.34 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.35 | Steam Community Market |
 | Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | PP-Bizon \| Facility Sketch | $0.09 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.07 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.07 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.10 | Steam Community Market |
-| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.07 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Covert | 0.0255% | M4A1-S \| Imminent Danger | $1021.00 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Classified | 0.1278% | Five-SeveN \| Fall Hazard | $133.04 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Classified | 0.1278% | SG 553 \| Hazard Pay | $118.70 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Restricted | 0.6401% | Galil AR \| CAUTION! | $31.13 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Restricted | 0.6401% | MAG-7 \| Prism Terrace | $24.48 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Restricted | 0.6401% | P250 \| Digital Architect | $20.97 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Mil-Spec | 3.2001% | AK-47 \| Green Laminate | $18.84 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Mil-Spec | 3.2001% | P90 \| Schematic | $5.00 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Mil-Spec | 3.2001% | Nova \| Interlock | $4.72 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Mil-Spec | 3.2001% | Negev \| Infrastructure | $5.70 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Industrial Grade | 15.9994% | Glock-18 \| Red Tire | $1.71 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Industrial Grade | 15.9994% | UMP-45 \| Mechanism | $1.90 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Industrial Grade | 15.9994% | SSG 08 \| Carbon Fiber | $2.49 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Industrial Grade | 15.9994% | PP-Bizon \| Breaker Box | $1.91 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Consumer Grade | 80.0071% | MAC-10 \| Strats | $0.44 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Consumer Grade | 80.0071% | FAMAS \| Faulty Wiring | $0.48 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Consumer Grade | 80.0071% | XM1014 \| Blue Tire | $0.46 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Consumer Grade | 80.0071% | CZ75-Auto \| Framework | $0.58 | Steam Community Market |
-| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Consumer Grade | 80.0071% | Dual Berettas \| Oil Change | $0.45 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $788.98 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Classified | 0.1278% | P90 \| Run and Hide | $139.70 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Classified | 0.1278% | AK-47 \| Panthera onca | $209.11 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $24.63 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $27.65 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Restricted | 0.6401% | USP-S \| Ancient Visions | $24.21 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $4.77 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $5.57 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $5.55 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $4.22 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $2.61 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.55 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $2.59 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $2.42 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.04 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.04 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.05 | Steam Community Market |
+| Perfect World Shanghai 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.20 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.05 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Covert | 0.0255% | M4A1-S \| Imminent Danger | $963.26 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Classified | 0.1278% | Five-SeveN \| Fall Hazard | $104.34 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Classified | 0.1278% | SG 553 \| Hazard Pay | $101.68 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Restricted | 0.6401% | Galil AR \| CAUTION! | $29.98 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Restricted | 0.6401% | MAG-7 \| Prism Terrace | $17.42 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Restricted | 0.6401% | P250 \| Digital Architect | $17.10 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Mil-Spec | 3.2001% | AK-47 \| Green Laminate | $11.74 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Mil-Spec | 3.2001% | P90 \| Schematic | $4.88 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Mil-Spec | 3.2001% | Nova \| Interlock | $4.78 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Mil-Spec | 3.2001% | Negev \| Infrastructure | $4.37 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Industrial Grade | 15.9994% | Glock-18 \| Red Tire | $1.54 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Industrial Grade | 15.9994% | UMP-45 \| Mechanism | $1.20 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Industrial Grade | 15.9994% | SSG 08 \| Carbon Fiber | $2.33 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Industrial Grade | 15.9994% | PP-Bizon \| Breaker Box | $1.23 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Consumer Grade | 80.0071% | MAC-10 \| Strats | $0.36 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Consumer Grade | 80.0071% | FAMAS \| Faulty Wiring | $0.40 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Consumer Grade | 80.0071% | XM1014 \| Blue Tire | $0.37 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Consumer Grade | 80.0071% | CZ75-Auto \| Framework | $0.42 | Steam Community Market |
+| Perfect World Shanghai 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.00 | Consumer Grade | 80.0071% | Dual Berettas \| Oil Change | $0.36 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $749.62 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Classified | 0.1278% | P90 \| Run and Hide | $117.62 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Classified | 0.1278% | AK-47 \| Panthera onca | $117.73 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $17.06 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $16.93 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Restricted | 0.6401% | USP-S \| Ancient Visions | $16.93 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $3.49 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $4.48 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $4.76 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $3.00 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $3.10 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.89 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $3.10 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $3.01 | Steam Community Market |
 | PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0071% | P90 \| Ancient Earth | $0.30 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.33 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.30 | Steam Community Market |
 | PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0071% | Nova \| Army Sheen | $0.30 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.30 | Steam Community Market |
-| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.27 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Covert | 0.0255% | AK-47 \| Gold Arabesque | $1149.49 | CSMarketCap |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Classified | 0.1278% | UMP-45 \| Fade | $219.93 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Classified | 0.1278% | SSG 08 \| Death Strike | $237.85 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 0.6401% | USP-S \| Orange Anolis | $28.24 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 0.6401% | M4A4 \| Red DDPAT | $28.48 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 0.6401% | MAC-10 \| Case Hardened | $32.57 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | P250 \| Black & Tan | $9.51 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | Nova \| Quick Sand | $9.43 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | G3SG1 \| New Roots | $10.16 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | Galil AR \| Amber Fade | $9.28 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | AUG \| Spalted Wood | $1.14 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | MP9 \| Old Roots | $1.16 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | Five-SeveN \| Withered Vine | $1.16 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | M249 \| Midnight Palm | $1.12 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | R8 Revolver \| Desert Brush | $0.14 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | P90 \| Desert DDPAT | $0.14 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | SG 553 \| Bleached | $0.14 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | MP7 \| Prey | $0.14 | Steam Community Market |
-| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | Sawed-Off \| Parched | $0.14 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $25.76 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Classified | 0.1279% | SG 553 \| Integrale | $47.41 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6402% | P250 \| Vino Primo | $8.86 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6402% | MP7 \| Fade | $28.83 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6402% | AK-47 \| Safety Net | $18.41 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.75 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2009% | M4A4 \| Converter | $3.56 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $4.10 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $1.25 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.48 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.23 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.14 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $1.35 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.07 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.07 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.06 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.07 | Steam Community Market |
-| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.07 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Covert | 0.0255% | AWP \| Desert Hydra | $1600.39 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $176.57 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $218.15 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $27.03 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $26.69 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Restricted | 0.6401% | AUG \| Sand Storm | $25.50 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $3.55 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.2001% | MP9 \| Music Box | $3.03 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.2001% | M249 \| Humidor | $3.09 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $3.39 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.53 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.50 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.42 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.44 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.0071% | P250 \| Drought | $0.09 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.11 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.11 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.09 | Steam Community Market |
-| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.09 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Classified | 0.1279% | Tec-9 \| Remote Control | $24.52 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Classified | 0.1279% | M4A1-S \| Control Panel | $45.41 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 0.6402% | AUG \| Random Access | $3.15 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 0.6402% | MAG-7 \| Core Breach | $4.27 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $18.84 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.44 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $1.88 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.46 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | AWP \| Acheron | $4.66 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.46 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.19 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.38 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.45 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.29 | Steam Community Market |
+| PGL Antwerp 2022 Ancient Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.30 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Covert | 0.0255% | AK-47 \| Gold Arabesque | $1535.13 | CSMarketCap |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Classified | 0.1278% | UMP-45 \| Fade | $208.72 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Classified | 0.1278% | SSG 08 \| Death Strike | $160.54 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 0.6401% | USP-S \| Orange Anolis | $19.49 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 0.6401% | M4A4 \| Red DDPAT | $20.50 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 0.6401% | MAC-10 \| Case Hardened | $24.62 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | P250 \| Black & Tan | $4.64 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | Nova \| Quick Sand | $4.87 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | G3SG1 \| New Roots | $5.07 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | Galil AR \| Amber Fade | $3.93 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | AUG \| Spalted Wood | $0.59 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | MP9 \| Old Roots | $0.59 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | Five-SeveN \| Withered Vine | $0.60 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | M249 \| Midnight Palm | $0.57 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | R8 Revolver \| Desert Brush | $0.09 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | P90 \| Desert DDPAT | $0.09 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | SG 553 \| Bleached | $0.09 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | MP7 \| Prey | $0.09 | Steam Community Market |
+| PGL Antwerp 2022 Dust II 2021 Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | Sawed-Off \| Parched | $0.09 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $15.26 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Classified | 0.1279% | SG 553 \| Integrale | $46.02 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6402% | P250 \| Vino Primo | $5.08 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6402% | MP7 \| Fade | $25.58 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Restricted | 0.6402% | AK-47 \| Safety Net | $14.31 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.34 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2009% | M4A4 \| Converter | $2.15 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $1.30 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $0.64 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.36 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.18 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.09 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $0.81 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.04 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.04 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.05 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.04 | Steam Community Market |
+| PGL Antwerp 2022 Inferno 2018 Souvenir Package | Souvenir Package | — | $6.50 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.05 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Covert | 0.0255% | AWP \| Desert Hydra | $1227.67 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $150.43 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $158.13 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $16.87 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $17.13 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Restricted | 0.6401% | AUG \| Sand Storm | $18.48 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $2.30 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.2001% | MP9 \| Music Box | $2.33 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.2001% | M249 \| Humidor | $2.38 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $2.32 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.26 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.25 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.27 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.26 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.0071% | P250 \| Drought | $0.06 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.05 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.05 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.05 | Steam Community Market |
+| PGL Antwerp 2022 Mirage 2021 Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.05 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Classified | 0.1279% | Tec-9 \| Remote Control | $23.64 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Classified | 0.1279% | M4A1-S \| Control Panel | $41.36 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 0.6402% | AUG \| Random Access | $1.65 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 0.6402% | MAG-7 \| Core Breach | $1.88 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $15.00 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.32 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $0.40 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.34 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Mil-Spec | 3.2009% | AWP \| Acheron | $2.90 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.30 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.14 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.34 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.35 | Steam Community Market |
 | PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | PP-Bizon \| Facility Sketch | $0.09 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.07 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.07 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.10 | Steam Community Market |
-| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.07 | Steam Community Market |
-| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Covert | 0.0255% | M4A1-S \| Imminent Danger | $1021.00 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Classified | 0.1278% | Five-SeveN \| Fall Hazard | $133.04 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Classified | 0.1278% | SG 553 \| Hazard Pay | $118.70 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Restricted | 0.6401% | Galil AR \| CAUTION! | $31.13 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Restricted | 0.6401% | MAG-7 \| Prism Terrace | $24.48 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Restricted | 0.6401% | P250 \| Digital Architect | $20.97 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Mil-Spec | 3.2001% | AK-47 \| Green Laminate | $18.84 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Mil-Spec | 3.2001% | P90 \| Schematic | $5.00 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Mil-Spec | 3.2001% | Nova \| Interlock | $4.72 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Mil-Spec | 3.2001% | Negev \| Infrastructure | $5.70 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 15.9994% | Glock-18 \| Red Tire | $1.71 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 15.9994% | UMP-45 \| Mechanism | $1.90 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 15.9994% | SSG 08 \| Carbon Fiber | $2.49 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 15.9994% | PP-Bizon \| Breaker Box | $1.91 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0071% | MAC-10 \| Strats | $0.44 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0071% | FAMAS \| Faulty Wiring | $0.48 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0071% | XM1014 \| Blue Tire | $0.46 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0071% | CZ75-Auto \| Framework | $0.58 | Steam Community Market |
-| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0071% | Dual Berettas \| Oil Change | $0.45 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $788.98 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Classified | 0.1278% | P90 \| Run and Hide | $139.70 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Classified | 0.1278% | AK-47 \| Panthera onca | $209.11 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $24.63 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $27.65 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | USP-S \| Ancient Visions | $24.21 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $4.77 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $5.57 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $5.55 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $4.22 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $2.61 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.55 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $2.59 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $2.42 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.04 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.04 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.05 | Steam Community Market |
+| PGL Antwerp 2022 Nuke 2018 Souvenir Package | Souvenir Package | — | $6.00 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.05 | Steam Community Market |
+| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| PGL Antwerp 2022 Overpass Souvenir Package | Souvenir Package | — | $7.50 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Covert | 0.0255% | M4A1-S \| Imminent Danger | $963.26 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Classified | 0.1278% | Five-SeveN \| Fall Hazard | $104.34 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Classified | 0.1278% | SG 553 \| Hazard Pay | $101.68 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Restricted | 0.6401% | Galil AR \| CAUTION! | $29.98 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Restricted | 0.6401% | MAG-7 \| Prism Terrace | $17.42 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Restricted | 0.6401% | P250 \| Digital Architect | $17.10 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Mil-Spec | 3.2001% | AK-47 \| Green Laminate | $11.74 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Mil-Spec | 3.2001% | P90 \| Schematic | $4.88 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Mil-Spec | 3.2001% | Nova \| Interlock | $4.78 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Mil-Spec | 3.2001% | Negev \| Infrastructure | $4.37 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 15.9994% | Glock-18 \| Red Tire | $1.54 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 15.9994% | UMP-45 \| Mechanism | $1.20 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 15.9994% | SSG 08 \| Carbon Fiber | $2.33 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Industrial Grade | 15.9994% | PP-Bizon \| Breaker Box | $1.23 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0071% | MAC-10 \| Strats | $0.36 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0071% | FAMAS \| Faulty Wiring | $0.40 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0071% | XM1014 \| Blue Tire | $0.37 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0071% | CZ75-Auto \| Framework | $0.42 | Steam Community Market |
+| PGL Antwerp 2022 Vertigo 2021 Souvenir Package | Souvenir Package | — | $7.00 | Consumer Grade | 80.0071% | Dual Berettas \| Oil Change | $0.36 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $749.62 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Classified | 0.1278% | P90 \| Run and Hide | $117.62 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Classified | 0.1278% | AK-47 \| Panthera onca | $117.73 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $17.06 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $16.93 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Restricted | 0.6401% | USP-S \| Ancient Visions | $16.93 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $3.49 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $4.48 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $4.76 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $3.00 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $3.10 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.89 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $3.10 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $3.01 | Steam Community Market |
 | PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | P90 \| Ancient Earth | $0.30 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.33 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.30 | Steam Community Market |
 | PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | Nova \| Army Sheen | $0.30 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.30 | Steam Community Market |
-| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.27 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Covert | 0.0255% | M4A4 \| Eye of Horus | $443.86 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Classified | 0.1278% | FAMAS \| Waters of Nephthys | $61.20 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Classified | 0.1278% | P250 \| Apep's Curse | $76.63 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Restricted | 0.6401% | Glock-18 \| Ramese's Reach | $16.05 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Restricted | 0.6401% | Nova \| Sobek's Bite | $9.33 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Restricted | 0.6401% | P90 \| ScaraB Rush | $9.84 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Mil-Spec | 3.2001% | Tec-9 \| Mummy's Rot | $1.82 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Mil-Spec | 3.2001% | AK-47 \| Steel Delta | $3.37 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Mil-Spec | 3.2001% | AWP \| Black Nile | $6.87 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Mil-Spec | 3.2001% | MAG-7 \| Copper Coated | $1.68 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Industrial Grade | 15.9994% | M4A1-S \| Mud-Spec | $0.81 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Industrial Grade | 15.9994% | SSG 08 \| Azure Glyph | $0.35 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Industrial Grade | 15.9994% | USP-S \| Desert Tactical | $0.35 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Industrial Grade | 15.9994% | MAC-10 \| Echoing Sands | $0.27 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Consumer Grade | 80.0071% | R8 Revolver \| Inlay | $0.10 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Consumer Grade | 80.0071% | M249 \| Submerged | $0.07 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Consumer Grade | 80.0071% | XM1014 \| Hieroglyph | $0.07 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Consumer Grade | 80.0071% | MP7 \| Sunbaked | $0.09 | Steam Community Market |
-| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Consumer Grade | 80.0071% | AUG \| Snake Pit | $0.10 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $25.76 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Classified | 0.1279% | SG 553 \| Integrale | $47.41 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6402% | P250 \| Vino Primo | $8.86 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6402% | MP7 \| Fade | $28.83 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6402% | AK-47 \| Safety Net | $18.41 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.75 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2009% | M4A4 \| Converter | $3.56 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $4.10 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $1.25 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.48 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.23 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.14 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $1.35 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.07 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.07 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.06 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.07 | Steam Community Market |
-| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.07 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Covert | 0.0255% | AWP \| Desert Hydra | $1600.39 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $176.57 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $218.15 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $27.03 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $26.69 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6401% | AUG \| Sand Storm | $25.50 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $3.55 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2001% | MP9 \| Music Box | $3.03 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2001% | M249 \| Humidor | $3.09 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $3.39 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.53 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.50 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.42 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.44 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0071% | P250 \| Drought | $0.09 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.11 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.11 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.09 | Steam Community Market |
-| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.09 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1279% | Tec-9 \| Remote Control | $24.52 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1279% | M4A1-S \| Control Panel | $45.41 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6402% | AUG \| Random Access | $3.15 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6402% | MAG-7 \| Core Breach | $4.27 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $18.84 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.44 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $1.88 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.46 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | AWP \| Acheron | $4.66 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.46 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.19 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.38 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.45 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.29 | Steam Community Market |
+| PGL Copenhagen 2024 Ancient Souvenir Package | Souvenir Package | — | $4.20 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.30 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Covert | 0.0255% | M4A4 \| Eye of Horus | $288.97 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Classified | 0.1278% | FAMAS \| Waters of Nephthys | $41.63 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Classified | 0.1278% | P250 \| Apep's Curse | $54.14 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Restricted | 0.6401% | Glock-18 \| Ramese's Reach | $14.51 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Restricted | 0.6401% | Nova \| Sobek's Bite | $5.60 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Restricted | 0.6401% | P90 \| ScaraB Rush | $7.72 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Mil-Spec | 3.2001% | Tec-9 \| Mummy's Rot | $1.07 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Mil-Spec | 3.2001% | AK-47 \| Steel Delta | $2.15 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Mil-Spec | 3.2001% | AWP \| Black Nile | $3.60 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Mil-Spec | 3.2001% | MAG-7 \| Copper Coated | $0.84 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Industrial Grade | 15.9994% | M4A1-S \| Mud-Spec | $0.51 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Industrial Grade | 15.9994% | SSG 08 \| Azure Glyph | $0.20 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Industrial Grade | 15.9994% | USP-S \| Desert Tactical | $0.24 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Industrial Grade | 15.9994% | MAC-10 \| Echoing Sands | $0.18 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Consumer Grade | 80.0071% | R8 Revolver \| Inlay | $0.07 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Consumer Grade | 80.0071% | M249 \| Submerged | $0.04 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Consumer Grade | 80.0071% | XM1014 \| Hieroglyph | $0.05 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Consumer Grade | 80.0071% | MP7 \| Sunbaked | $0.07 | Steam Community Market |
+| PGL Copenhagen 2024 Anubis Souvenir Package | Souvenir Package | — | $5.20 | Consumer Grade | 80.0071% | AUG \| Snake Pit | $0.07 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $15.26 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Classified | 0.1279% | SG 553 \| Integrale | $46.02 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6402% | P250 \| Vino Primo | $5.08 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6402% | MP7 \| Fade | $25.58 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6402% | AK-47 \| Safety Net | $14.31 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.34 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2009% | M4A4 \| Converter | $2.15 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $1.30 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $0.64 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.36 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.18 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.09 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $0.81 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.04 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.04 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.05 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.04 | Steam Community Market |
+| PGL Copenhagen 2024 Inferno 2023 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.05 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Covert | 0.0255% | AWP \| Desert Hydra | $1227.67 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $150.43 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $158.13 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $16.87 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $17.13 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Restricted | 0.6401% | AUG \| Sand Storm | $18.48 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $2.30 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2001% | MP9 \| Music Box | $2.33 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2001% | M249 \| Humidor | $2.38 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $2.32 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.26 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.25 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.27 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.26 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0071% | P250 \| Drought | $0.06 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.05 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.05 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.05 | Steam Community Market |
+| PGL Copenhagen 2024 Mirage 2021 Souvenir Package | Souvenir Package | — | $4.80 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.05 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1279% | Tec-9 \| Remote Control | $23.64 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Classified | 0.1279% | M4A1-S \| Control Panel | $41.36 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6402% | AUG \| Random Access | $1.65 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6402% | MAG-7 \| Core Breach | $1.88 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $15.00 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.32 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $0.40 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.34 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Mil-Spec | 3.2009% | AWP \| Acheron | $2.90 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.30 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.14 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.34 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.35 | Steam Community Market |
 | PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | PP-Bizon \| Facility Sketch | $0.09 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.07 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.07 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.10 | Steam Community Market |
-| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.07 | Steam Community Market |
-| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Covert | 0.0255% | M4A1-S \| Imminent Danger | $1021.00 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Classified | 0.1278% | Five-SeveN \| Fall Hazard | $133.04 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Classified | 0.1278% | SG 553 \| Hazard Pay | $118.70 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6401% | Galil AR \| CAUTION! | $31.13 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6401% | MAG-7 \| Prism Terrace | $24.48 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6401% | P250 \| Digital Architect | $20.97 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2001% | AK-47 \| Green Laminate | $18.84 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2001% | P90 \| Schematic | $5.00 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2001% | Nova \| Interlock | $4.72 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2001% | Negev \| Infrastructure | $5.70 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 15.9994% | Glock-18 \| Red Tire | $1.71 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 15.9994% | UMP-45 \| Mechanism | $1.90 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 15.9994% | SSG 08 \| Carbon Fiber | $2.49 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 15.9994% | PP-Bizon \| Breaker Box | $1.91 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0071% | MAC-10 \| Strats | $0.44 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0071% | FAMAS \| Faulty Wiring | $0.48 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0071% | XM1014 \| Blue Tire | $0.46 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0071% | CZ75-Auto \| Framework | $0.58 | Steam Community Market |
-| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0071% | Dual Berettas \| Oil Change | $0.45 | Steam Community Market |
-| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Restricted | 3.2262% | FAMAS \| Styx | $20.65 | Steam Community Market |
-| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Restricted | 3.2262% | Galil AR \| Cerberus | $56.85 | Steam Community Market |
-| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $27.85 | Steam Community Market |
-| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $16.44 | Steam Community Market |
-| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.92 | Steam Community Market |
-| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $15.36 | Steam Community Market |
-| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $16.96 | Steam Community Market |
-| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $3.00 | Steam Community Market |
-| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 80.644% | P250 \| Contamination | $2.49 | Steam Community Market |
-| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $2.67 | Steam Community Market |
-| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $2.90 | Steam Community Market |
-| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.91 | Steam Community Market |
-| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $2.41 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.04 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.04 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.05 | Steam Community Market |
+| PGL Copenhagen 2024 Nuke 2018 Souvenir Package | Souvenir Package | — | $3.80 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.05 | Steam Community Market |
+| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| PGL Copenhagen 2024 Overpass Souvenir Package | Souvenir Package | — | $4.50 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Covert | 0.0255% | M4A1-S \| Imminent Danger | $963.26 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Classified | 0.1278% | Five-SeveN \| Fall Hazard | $104.34 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Classified | 0.1278% | SG 553 \| Hazard Pay | $101.68 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6401% | Galil AR \| CAUTION! | $29.98 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6401% | MAG-7 \| Prism Terrace | $17.42 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Restricted | 0.6401% | P250 \| Digital Architect | $17.10 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2001% | AK-47 \| Green Laminate | $11.74 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2001% | P90 \| Schematic | $4.88 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2001% | Nova \| Interlock | $4.78 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Mil-Spec | 3.2001% | Negev \| Infrastructure | $4.37 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 15.9994% | Glock-18 \| Red Tire | $1.54 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 15.9994% | UMP-45 \| Mechanism | $1.20 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 15.9994% | SSG 08 \| Carbon Fiber | $2.33 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Industrial Grade | 15.9994% | PP-Bizon \| Breaker Box | $1.23 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0071% | MAC-10 \| Strats | $0.36 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0071% | FAMAS \| Faulty Wiring | $0.40 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0071% | XM1014 \| Blue Tire | $0.37 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0071% | CZ75-Auto \| Framework | $0.42 | Steam Community Market |
+| PGL Copenhagen 2024 Vertigo 2021 Souvenir Package | Souvenir Package | — | $3.50 | Consumer Grade | 80.0071% | Dual Berettas \| Oil Change | $0.36 | Steam Community Market |
+| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Restricted | 3.2262% | FAMAS \| Styx | $14.62 | Steam Community Market |
+| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Restricted | 3.2262% | Galil AR \| Cerberus | $51.24 | Steam Community Market |
+| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 16.1298% | Glock-18 \| Reactor | $17.75 | Steam Community Market |
+| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 16.1298% | MP9 \| Setting Sun | $14.95 | Steam Community Market |
+| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 16.1298% | XM1014 \| Bone Machine | $13.37 | Steam Community Market |
+| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 16.1298% | MAC-10 \| Nuclear Garden | $16.62 | Steam Community Market |
+| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Mil-Spec | 16.1298% | Tec-9 \| Toxic | $12.38 | Steam Community Market |
+| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 80.644% | Negev \| Nuclear Waste | $1.91 | Steam Community Market |
+| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 80.644% | P250 \| Contamination | $2.01 | Steam Community Market |
+| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 80.644% | AUG \| Radiation Hazard | $1.93 | Steam Community Market |
+| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 80.644% | PP-Bizon \| Chemical Green | $1.92 | Steam Community Market |
+| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 80.644% | Five-SeveN \| Hot Shot | $5.48 | Steam Community Market |
+| PGL Krakow 2017 Cache Souvenir Package | Souvenir Package | — | $55.00 | Industrial Grade | 80.644% | SG 553 \| Fallout Warning | $1.96 | Steam Community Market |
 | PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Covert | 0.0255% | AWP \| Dragon Lore | $6095.51 | CSMarketCap |
 | PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Classified | 0.1278% | M4A1-S \| Knight | $2385.92 | CSMarketCap |
-| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $469.95 | Steam Community Market |
-| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $461.53 | Steam Community Market |
-| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $68.26 | Steam Community Market |
-| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $67.86 | Steam Community Market |
-| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $19.17 | Steam Community Market |
-| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.90 | Steam Community Market |
-| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $11.02 | Steam Community Market |
-| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $13.09 | Steam Community Market |
-| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Consumer Grade | 80.0071% | P90 \| Storm | $2.24 | Steam Community Market |
-| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $2.44 | Steam Community Market |
-| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.87 | Steam Community Market |
-| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $2.41 | Steam Community Market |
-| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $2.34 | Steam Community Market |
-| PGL Krakow 2017 Inferno Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $17.48 | Steam Community Market |
-| PGL Krakow 2017 Inferno Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $20.47 | Steam Community Market |
-| PGL Krakow 2017 Inferno Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.54 | Steam Community Market |
-| PGL Krakow 2017 Inferno Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $15.07 | Steam Community Market |
-| PGL Krakow 2017 Inferno Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $1.91 | Steam Community Market |
-| PGL Krakow 2017 Inferno Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.88 | Steam Community Market |
-| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Restricted | 0.641% | MAG-7 \| Bulldozer | $22.62 | Steam Community Market |
-| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $258.14 | Steam Community Market |
-| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $38.69 | Steam Community Market |
-| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $20.20 | Steam Community Market |
-| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $16.38 | Steam Community Market |
-| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $15.42 | Steam Community Market |
-| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $17.09 | Steam Community Market |
-| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 16.024% | Negev \| CaliCamo | $15.55 | Steam Community Market |
-| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $16.22 | Steam Community Market |
-| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Consumer Grade | 80.13% | P250 \| Bone Mask | $2.13 | Steam Community Market |
-| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $2.24 | Steam Community Market |
-| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Consumer Grade | 80.13% | AUG \| Colony | $2.09 | Steam Community Market |
-| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.98 | Steam Community Market |
-| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Consumer Grade | 80.13% | P90 \| Scorched | $2.16 | Steam Community Market |
-| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $2.20 | Steam Community Market |
-| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Restricted | 0.641% | P250 \| Nuclear Threat | $93.15 | Steam Community Market |
-| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $249.07 | Steam Community Market |
-| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.05 | Steam Community Market |
-| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $14.14 | Steam Community Market |
-| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $12.90 | Steam Community Market |
-| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $13.51 | Steam Community Market |
-| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.90 | Steam Community Market |
-| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.88 | Steam Community Market |
-| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $2.99 | Steam Community Market |
-| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Restricted | 0.641% | Tec-9 \| Red Quartz | $13.68 | Steam Community Market |
-| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $8.33 | Steam Community Market |
-| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $1.49 | Steam Community Market |
-| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.98 | Steam Community Market |
-| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $4.00 | Steam Community Market |
-| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $2.31 | Steam Community Market |
-| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $4.50 | Steam Community Market |
-| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $2.28 | Steam Community Market |
-| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | P90 \| Ash Wood | $1.68 | Steam Community Market |
-| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.44 | Steam Community Market |
-| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.59 | Steam Community Market |
-| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.71 | Steam Community Market |
-| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.68 | Steam Community Market |
-| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.43 | Steam Community Market |
-| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.41 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $788.98 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Classified | 0.1278% | P90 \| Run and Hide | $139.70 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Classified | 0.1278% | AK-47 \| Panthera onca | $209.11 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $24.63 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $27.65 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 0.6401% | USP-S \| Ancient Visions | $24.21 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $4.77 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $5.57 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $5.55 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $4.22 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $2.61 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.55 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $2.59 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $2.42 | Steam Community Market |
+| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Restricted | 0.6401% | CZ75-Auto \| Chalice | $362.67 | Steam Community Market |
+| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Restricted | 0.6401% | Desert Eagle \| Hand Cannon | $435.41 | Steam Community Market |
+| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Mil-Spec | 3.2001% | P2000 \| Chainmail | $73.04 | Steam Community Market |
+| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Mil-Spec | 3.2001% | MP9 \| Dark Age | $62.44 | Steam Community Market |
+| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Industrial Grade | 15.9994% | MAG-7 \| Silver | $11.01 | Steam Community Market |
+| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Industrial Grade | 15.9994% | Nova \| Green Apple | $8.48 | Steam Community Market |
+| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Industrial Grade | 15.9994% | Sawed-Off \| Rust Coat | $8.46 | Steam Community Market |
+| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Industrial Grade | 15.9994% | USP-S \| Royal Blue | $9.90 | Steam Community Market |
+| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Consumer Grade | 80.0071% | P90 \| Storm | $1.78 | Steam Community Market |
+| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Consumer Grade | 80.0071% | SCAR-20 \| Storm | $1.91 | Steam Community Market |
+| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Consumer Grade | 80.0071% | Dual Berettas \| Briar | $2.07 | Steam Community Market |
+| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Consumer Grade | 80.0071% | MAC-10 \| Indigo | $1.98 | Steam Community Market |
+| PGL Krakow 2017 Cobblestone Souvenir Package | Souvenir Package | — | $800.00 | Consumer Grade | 80.0071% | UMP-45 \| Indigo | $1.70 | Steam Community Market |
+| PGL Krakow 2017 Inferno Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.2257% | Dual Berettas \| Anodized Navy | $12.26 | Steam Community Market |
+| PGL Krakow 2017 Inferno Souvenir Package | Souvenir Package | — | $50.00 | Mil-Spec | 3.2257% | Tec-9 \| Brass | $16.52 | Steam Community Market |
+| PGL Krakow 2017 Inferno Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.1274% | P250 \| Gunsmoke | $2.49 | Steam Community Market |
+| PGL Krakow 2017 Inferno Souvenir Package | Souvenir Package | — | $50.00 | Industrial Grade | 16.1274% | M4A4 \| Tornado | $9.82 | Steam Community Market |
+| PGL Krakow 2017 Inferno Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.6469% | MAG-7 \| Sand Dune | $0.98 | Steam Community Market |
+| PGL Krakow 2017 Inferno Souvenir Package | Souvenir Package | — | $50.00 | Consumer Grade | 80.6469% | Nova \| Walnut | $1.22 | Steam Community Market |
+| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Restricted | 0.641% | MAG-7 \| Bulldozer | $16.88 | Steam Community Market |
+| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $214.86 | Steam Community Market |
+| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $29.00 | Steam Community Market |
+| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $10.50 | Steam Community Market |
+| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $13.72 | Steam Community Market |
+| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $13.80 | Steam Community Market |
+| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $13.92 | Steam Community Market |
+| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 16.024% | Negev \| CaliCamo | $13.88 | Steam Community Market |
+| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $14.15 | Steam Community Market |
+| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Consumer Grade | 80.13% | P250 \| Bone Mask | $1.84 | Steam Community Market |
+| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $1.93 | Steam Community Market |
+| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Consumer Grade | 80.13% | AUG \| Colony | $1.80 | Steam Community Market |
+| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.90 | Steam Community Market |
+| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Consumer Grade | 80.13% | P90 \| Scorched | $1.90 | Steam Community Market |
+| PGL Krakow 2017 Mirage Souvenir Package | Souvenir Package | — | $45.00 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $1.85 | Steam Community Market |
+| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Restricted | 0.641% | P250 \| Nuclear Threat | $119.75 | Steam Community Market |
+| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Restricted | 0.641% | Tec-9 \| Nuclear Threat | $90.53 | Steam Community Market |
+| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Mil-Spec | 3.205% | M4A4 \| Radiation Hazard | $51.49 | Steam Community Market |
+| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 16.024% | P90 \| Fallout Warning | $8.99 | Steam Community Market |
+| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 16.024% | UMP-45 \| Fallout Warning | $5.58 | Steam Community Market |
+| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Industrial Grade | 16.024% | XM1014 \| Fallout Warning | $7.49 | Steam Community Market |
+| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Consumer Grade | 80.13% | PP-Bizon \| Irradiated Alert | $2.20 | Steam Community Market |
+| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Consumer Grade | 80.13% | MAG-7 \| Irradiated Alert | $2.03 | Steam Community Market |
+| PGL Krakow 2017 Nuke Souvenir Package | Souvenir Package | — | $60.00 | Consumer Grade | 80.13% | Sawed-Off \| Irradiated Alert | $1.66 | Steam Community Market |
+| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| PGL Krakow 2017 Overpass Souvenir Package | Souvenir Package | — | $58.00 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Restricted | 0.641% | Tec-9 \| Red Quartz | $5.47 | Steam Community Market |
+| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $4.51 | Steam Community Market |
+| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $0.78 | Steam Community Market |
+| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.39 | Steam Community Market |
+| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $3.63 | Steam Community Market |
+| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $1.23 | Steam Community Market |
+| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $2.41 | Steam Community Market |
+| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $1.50 | Steam Community Market |
+| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Industrial Grade | 16.024% | P90 \| Ash Wood | $0.96 | Steam Community Market |
+| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.31 | Steam Community Market |
+| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.37 | Steam Community Market |
+| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.51 | Steam Community Market |
+| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.49 | Steam Community Market |
+| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.32 | Steam Community Market |
+| PGL Krakow 2017 Train Souvenir Package | Souvenir Package | — | $38.00 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.26 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Covert | 0.0255% | M4A1-S \| Welcome to the Jungle | $749.62 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Classified | 0.1278% | P90 \| Run and Hide | $117.62 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Classified | 0.1278% | AK-47 \| Panthera onca | $117.73 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 0.6401% | XM1014 \| Ancient Lore | $17.06 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 0.6401% | MAC-10 \| Gold Brick | $16.93 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Restricted | 0.6401% | USP-S \| Ancient Visions | $16.93 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | Tec-9 \| Blast From the Past | $3.49 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | AUG \| Carved Jade | $4.48 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | Galil AR \| Dusk Ruins | $4.76 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Mil-Spec | 3.2001% | FAMAS \| Dark Water | $3.00 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | P2000 \| Panther Camo | $3.10 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | MP7 \| Tall Grass | $2.89 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | G3SG1 \| Ancient Ritual | $3.10 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Industrial Grade | 15.9994% | CZ75-Auto \| Silver | $3.01 | Steam Community Market |
 | PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | P90 \| Ancient Earth | $0.30 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.33 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | SG 553 \| Lush Ruins | $0.30 | Steam Community Market |
 | PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | Nova \| Army Sheen | $0.30 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.30 | Steam Community Market |
-| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.27 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Covert | 0.0255% | AK-47 \| Gold Arabesque | $1149.49 | CSMarketCap |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Classified | 0.1278% | UMP-45 \| Fade | $219.93 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Classified | 0.1278% | SSG 08 \| Death Strike | $237.85 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Restricted | 0.6401% | USP-S \| Orange Anolis | $28.24 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Restricted | 0.6401% | M4A4 \| Red DDPAT | $28.48 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Restricted | 0.6401% | MAC-10 \| Case Hardened | $32.57 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.2001% | P250 \| Black & Tan | $9.51 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.2001% | Nova \| Quick Sand | $9.43 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.2001% | G3SG1 \| New Roots | $10.16 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.2001% | Galil AR \| Amber Fade | $9.28 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 15.9994% | AUG \| Spalted Wood | $1.14 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 15.9994% | MP9 \| Old Roots | $1.16 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 15.9994% | Five-SeveN \| Withered Vine | $1.16 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 15.9994% | M249 \| Midnight Palm | $1.12 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0071% | R8 Revolver \| Desert Brush | $0.14 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0071% | P90 \| Desert DDPAT | $0.14 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0071% | SG 553 \| Bleached | $0.14 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0071% | MP7 \| Prey | $0.14 | Steam Community Market |
-| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0071% | Sawed-Off \| Parched | $0.14 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $25.76 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Classified | 0.1279% | SG 553 \| Integrale | $47.41 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Restricted | 0.6402% | P250 \| Vino Primo | $8.86 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Restricted | 0.6402% | MP7 \| Fade | $28.83 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Restricted | 0.6402% | AK-47 \| Safety Net | $18.41 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.75 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Mil-Spec | 3.2009% | M4A4 \| Converter | $3.56 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $4.10 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $1.25 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.48 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.23 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.14 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $1.35 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.07 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.07 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.06 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.07 | Steam Community Market |
-| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.07 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Covert | 0.0255% | AWP \| Desert Hydra | $1600.39 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $176.57 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $218.15 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $27.03 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $26.69 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Restricted | 0.6401% | AUG \| Sand Storm | $25.50 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $3.55 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Mil-Spec | 3.2001% | MP9 \| Music Box | $3.03 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Mil-Spec | 3.2001% | M249 \| Humidor | $3.09 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $3.39 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.53 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.50 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.42 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.44 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Consumer Grade | 80.0071% | P250 \| Drought | $0.09 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.11 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.11 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.09 | Steam Community Market |
-| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.09 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Classified | 0.1279% | Tec-9 \| Remote Control | $24.52 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Classified | 0.1279% | M4A1-S \| Control Panel | $45.41 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Restricted | 0.6402% | AUG \| Random Access | $3.15 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Restricted | 0.6402% | MAG-7 \| Core Breach | $4.27 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $18.84 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.44 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $1.88 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.46 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Mil-Spec | 3.2009% | AWP \| Acheron | $4.66 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.46 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.19 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.38 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.45 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | SSG 08 \| Jungle Dashed | $0.29 | Steam Community Market |
+| PGL Stockholm 2021 Ancient Souvenir Package | Souvenir Package | — | $18.00 | Consumer Grade | 80.0071% | R8 Revolver \| Night | $0.30 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Covert | 0.0255% | AK-47 \| Gold Arabesque | $1535.13 | CSMarketCap |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Classified | 0.1278% | UMP-45 \| Fade | $208.72 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Classified | 0.1278% | SSG 08 \| Death Strike | $160.54 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Restricted | 0.6401% | USP-S \| Orange Anolis | $19.49 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Restricted | 0.6401% | M4A4 \| Red DDPAT | $20.50 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Restricted | 0.6401% | MAC-10 \| Case Hardened | $24.62 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.2001% | P250 \| Black & Tan | $4.64 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.2001% | Nova \| Quick Sand | $4.87 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.2001% | G3SG1 \| New Roots | $5.07 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Mil-Spec | 3.2001% | Galil AR \| Amber Fade | $3.93 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 15.9994% | AUG \| Spalted Wood | $0.59 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 15.9994% | MP9 \| Old Roots | $0.59 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 15.9994% | Five-SeveN \| Withered Vine | $0.60 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Industrial Grade | 15.9994% | M249 \| Midnight Palm | $0.57 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0071% | R8 Revolver \| Desert Brush | $0.09 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0071% | P90 \| Desert DDPAT | $0.09 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0071% | SG 553 \| Bleached | $0.09 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0071% | MP7 \| Prey | $0.09 | Steam Community Market |
+| PGL Stockholm 2021 Dust II 2021 Souvenir Package | Souvenir Package | — | $32.00 | Consumer Grade | 80.0071% | Sawed-Off \| Parched | $0.09 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $15.26 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Classified | 0.1279% | SG 553 \| Integrale | $46.02 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Restricted | 0.6402% | P250 \| Vino Primo | $5.08 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Restricted | 0.6402% | MP7 \| Fade | $25.58 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Restricted | 0.6402% | AK-47 \| Safety Net | $14.31 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.34 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Mil-Spec | 3.2009% | M4A4 \| Converter | $2.15 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $1.30 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $0.64 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.36 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.18 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.09 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $0.81 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.04 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.04 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.05 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.04 | Steam Community Market |
+| PGL Stockholm 2021 Inferno 2018 Souvenir Package | Souvenir Package | — | $9.50 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.05 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Covert | 0.0255% | AWP \| Desert Hydra | $1227.67 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Classified | 0.1278% | MP5-SD \| Oxide Oasis | $150.43 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Classified | 0.1278% | Desert Eagle \| Fennec Fox | $158.13 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Restricted | 0.6401% | XM1014 \| Elegant Vines | $16.87 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Restricted | 0.6401% | Glock-18 \| Pink DDPAT | $17.13 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Restricted | 0.6401% | AUG \| Sand Storm | $18.48 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Mil-Spec | 3.2001% | USP-S \| Purple DDPAT | $2.30 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Mil-Spec | 3.2001% | MP9 \| Music Box | $2.33 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Mil-Spec | 3.2001% | M249 \| Humidor | $2.38 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Mil-Spec | 3.2001% | SG 553 \| Desert Blossom | $2.32 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Industrial Grade | 15.9994% | Dual Berettas \| Drift Wood | $0.26 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Industrial Grade | 15.9994% | FAMAS \| CaliCamo | $0.25 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Industrial Grade | 15.9994% | CZ75-Auto \| Midnight Palm | $0.27 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Industrial Grade | 15.9994% | P90 \| Verdant Growth | $0.26 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Consumer Grade | 80.0071% | P250 \| Drought | $0.06 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Consumer Grade | 80.0071% | PP-Bizon \| Anolis | $0.05 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Consumer Grade | 80.0071% | MAG-7 \| Navy Sheen | $0.05 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Consumer Grade | 80.0071% | MAC-10 \| Sienna Damask | $0.05 | Steam Community Market |
+| PGL Stockholm 2021 Mirage 2021 Souvenir Package | Souvenir Package | — | $24.00 | Consumer Grade | 80.0071% | SSG 08 \| Prey | $0.05 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Classified | 0.1279% | Tec-9 \| Remote Control | $23.64 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Classified | 0.1279% | M4A1-S \| Control Panel | $41.36 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Restricted | 0.6402% | AUG \| Random Access | $1.65 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Restricted | 0.6402% | MAG-7 \| Core Breach | $1.88 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $15.00 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.32 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $0.40 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.34 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Mil-Spec | 3.2009% | AWP \| Acheron | $2.90 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.30 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.14 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.34 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.35 | Steam Community Market |
 | PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Consumer Grade | 80.0275% | PP-Bizon \| Facility Sketch | $0.09 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.07 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.07 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.10 | Steam Community Market |
-| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.07 | Steam Community Market |
-| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Covert | 0.0255% | M4A1-S \| Imminent Danger | $1021.00 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Classified | 0.1278% | Five-SeveN \| Fall Hazard | $133.04 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Classified | 0.1278% | SG 553 \| Hazard Pay | $118.70 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Restricted | 0.6401% | Galil AR \| CAUTION! | $31.13 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Restricted | 0.6401% | MAG-7 \| Prism Terrace | $24.48 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Restricted | 0.6401% | P250 \| Digital Architect | $20.97 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.2001% | AK-47 \| Green Laminate | $18.84 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.2001% | P90 \| Schematic | $5.00 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.2001% | Nova \| Interlock | $4.72 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.2001% | Negev \| Infrastructure | $5.70 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 15.9994% | Glock-18 \| Red Tire | $1.71 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 15.9994% | UMP-45 \| Mechanism | $1.90 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 15.9994% | SSG 08 \| Carbon Fiber | $2.49 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 15.9994% | PP-Bizon \| Breaker Box | $1.91 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0071% | MAC-10 \| Strats | $0.44 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0071% | FAMAS \| Faulty Wiring | $0.48 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0071% | XM1014 \| Blue Tire | $0.46 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0071% | CZ75-Auto \| Framework | $0.58 | Steam Community Market |
-| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0071% | Dual Berettas \| Oil Change | $0.45 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Covert | 0.0255% | AK-47 \| Gold Arabesque | $1149.49 | CSMarketCap |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Classified | 0.1278% | UMP-45 \| Fade | $219.93 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Classified | 0.1278% | SSG 08 \| Death Strike | $237.85 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Restricted | 0.6401% | USP-S \| Orange Anolis | $28.24 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Restricted | 0.6401% | M4A4 \| Red DDPAT | $28.48 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Restricted | 0.6401% | MAC-10 \| Case Hardened | $32.57 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Mil-Spec | 3.2001% | P250 \| Black & Tan | $9.51 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Mil-Spec | 3.2001% | Nova \| Quick Sand | $9.43 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Mil-Spec | 3.2001% | G3SG1 \| New Roots | $10.16 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Mil-Spec | 3.2001% | Galil AR \| Amber Fade | $9.28 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Industrial Grade | 15.9994% | AUG \| Spalted Wood | $1.14 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Industrial Grade | 15.9994% | MP9 \| Old Roots | $1.16 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Industrial Grade | 15.9994% | Five-SeveN \| Withered Vine | $1.16 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Industrial Grade | 15.9994% | M249 \| Midnight Palm | $1.12 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Consumer Grade | 80.0071% | R8 Revolver \| Desert Brush | $0.14 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Consumer Grade | 80.0071% | P90 \| Desert DDPAT | $0.14 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Consumer Grade | 80.0071% | SG 553 \| Bleached | $0.14 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Consumer Grade | 80.0071% | MP7 \| Prey | $0.14 | Steam Community Market |
-| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $4.73 | Consumer Grade | 80.0071% | Sawed-Off \| Parched | $0.14 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $24.42 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Restricted | 0.6402% | P2000 \| Amber Fade | $20.94 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $6.75 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $10.08 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.48 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.97 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $3.10 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $1.34 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $1.24 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $2.08 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.37 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $1.08 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.34 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.36 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.35 | Steam Community Market |
-| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0275% | Nova \| Predator | $0.30 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $25.76 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Classified | 0.1279% | SG 553 \| Integrale | $47.41 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Restricted | 0.6402% | P250 \| Vino Primo | $8.86 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Restricted | 0.6402% | MP7 \| Fade | $28.83 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Restricted | 0.6402% | AK-47 \| Safety Net | $18.41 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.75 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Mil-Spec | 3.2009% | M4A4 \| Converter | $3.56 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $4.10 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $1.25 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.48 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.23 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.14 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $1.35 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.07 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.07 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.06 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.07 | Steam Community Market |
-| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.07 | Steam Community Market |
-| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Restricted | 0.641% | MAG-7 \| Bulldozer | $22.62 | Steam Community Market |
-| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $258.14 | Steam Community Market |
-| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $38.69 | Steam Community Market |
-| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $20.20 | Steam Community Market |
-| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $16.38 | Steam Community Market |
-| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $15.42 | Steam Community Market |
-| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $17.09 | Steam Community Market |
-| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | Negev \| CaliCamo | $15.55 | Steam Community Market |
-| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $16.22 | Steam Community Market |
-| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | P250 \| Bone Mask | $2.13 | Steam Community Market |
-| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $2.24 | Steam Community Market |
-| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | AUG \| Colony | $2.09 | Steam Community Market |
-| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.98 | Steam Community Market |
-| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | P90 \| Scorched | $2.16 | Steam Community Market |
-| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $2.20 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Classified | 0.1279% | Tec-9 \| Remote Control | $24.52 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Classified | 0.1279% | M4A1-S \| Control Panel | $45.41 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Restricted | 0.6402% | AUG \| Random Access | $3.15 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Restricted | 0.6402% | MAG-7 \| Core Breach | $4.27 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $18.84 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.44 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $1.88 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.46 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2009% | AWP \| Acheron | $4.66 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.46 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.19 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.38 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.45 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.04 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.04 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.05 | Steam Community Market |
+| PGL Stockholm 2021 Nuke 2018 Souvenir Package | Souvenir Package | — | $9.00 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.05 | Steam Community Market |
+| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| PGL Stockholm 2021 Overpass Souvenir Package | Souvenir Package | — | $11.50 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Covert | 0.0255% | M4A1-S \| Imminent Danger | $963.26 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Classified | 0.1278% | Five-SeveN \| Fall Hazard | $104.34 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Classified | 0.1278% | SG 553 \| Hazard Pay | $101.68 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Restricted | 0.6401% | Galil AR \| CAUTION! | $29.98 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Restricted | 0.6401% | MAG-7 \| Prism Terrace | $17.42 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Restricted | 0.6401% | P250 \| Digital Architect | $17.10 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.2001% | AK-47 \| Green Laminate | $11.74 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.2001% | P90 \| Schematic | $4.88 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.2001% | Nova \| Interlock | $4.78 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.2001% | Negev \| Infrastructure | $4.37 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 15.9994% | Glock-18 \| Red Tire | $1.54 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 15.9994% | UMP-45 \| Mechanism | $1.20 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 15.9994% | SSG 08 \| Carbon Fiber | $2.33 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 15.9994% | PP-Bizon \| Breaker Box | $1.23 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0071% | MAC-10 \| Strats | $0.36 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0071% | FAMAS \| Faulty Wiring | $0.40 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0071% | XM1014 \| Blue Tire | $0.37 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0071% | CZ75-Auto \| Framework | $0.42 | Steam Community Market |
+| PGL Stockholm 2021 Vertigo 2021 Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0071% | Dual Berettas \| Oil Change | $0.36 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Covert | 0.0255% | AK-47 \| Gold Arabesque | $1535.13 | CSMarketCap |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Classified | 0.1278% | UMP-45 \| Fade | $208.72 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Classified | 0.1278% | SSG 08 \| Death Strike | $160.54 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Restricted | 0.6401% | USP-S \| Orange Anolis | $19.49 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Restricted | 0.6401% | M4A4 \| Red DDPAT | $20.50 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Restricted | 0.6401% | MAC-10 \| Case Hardened | $24.62 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Mil-Spec | 3.2001% | P250 \| Black & Tan | $4.64 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Mil-Spec | 3.2001% | Nova \| Quick Sand | $4.87 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Mil-Spec | 3.2001% | G3SG1 \| New Roots | $5.07 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Mil-Spec | 3.2001% | Galil AR \| Amber Fade | $3.93 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Industrial Grade | 15.9994% | AUG \| Spalted Wood | $0.59 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Industrial Grade | 15.9994% | MP9 \| Old Roots | $0.59 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Industrial Grade | 15.9994% | Five-SeveN \| Withered Vine | $0.60 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Industrial Grade | 15.9994% | M249 \| Midnight Palm | $0.57 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Consumer Grade | 80.0071% | R8 Revolver \| Desert Brush | $0.09 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Consumer Grade | 80.0071% | P90 \| Desert DDPAT | $0.09 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Consumer Grade | 80.0071% | SG 553 \| Bleached | $0.09 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Consumer Grade | 80.0071% | MP7 \| Prey | $0.09 | Steam Community Market |
+| Shanghai 2024 Dust II Souvenir Package | Souvenir Package | — | $3.54 | Consumer Grade | 80.0071% | Sawed-Off \| Parched | $0.09 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Classified | 0.1279% | R8 Revolver \| Amber Fade | $14.18 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Restricted | 0.6402% | P2000 \| Amber Fade | $6.85 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.2009% | PP-Bizon \| Brass | $4.14 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.2009% | M4A1-S \| VariCamo | $4.62 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Mil-Spec | 3.2009% | SG 553 \| Damascus Steel | $4.62 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.0035% | Sawed-Off \| Snake Camo | $0.64 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.0035% | AK-47 \| Safari Mesh | $2.22 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.0035% | Five-SeveN \| Orange Peel | $0.89 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.0035% | MAC-10 \| Palm | $0.74 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Industrial Grade | 16.0035% | Tec-9 \| VariCamo | $1.62 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0275% | G3SG1 \| Desert Storm | $0.28 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0275% | P250 \| Sand Dune | $0.98 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0275% | SCAR-20 \| Sand Mesh | $0.20 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0275% | P90 \| Sand Spray | $0.30 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0275% | MP9 \| Sand Dashed | $0.27 | Steam Community Market |
+| StarLadder Berlin 2019 Dust II Souvenir Package | Souvenir Package | — | $12.00 | Consumer Grade | 80.0275% | Nova \| Predator | $0.19 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Classified | 0.1279% | Dual Berettas \| Twin Turbo | $15.26 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Classified | 0.1279% | SG 553 \| Integrale | $46.02 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Restricted | 0.6402% | P250 \| Vino Primo | $5.08 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Restricted | 0.6402% | MP7 \| Fade | $25.58 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Restricted | 0.6402% | AK-47 \| Safety Net | $14.31 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Mil-Spec | 3.2009% | SSG 08 \| Hand Brake | $1.34 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Mil-Spec | 3.2009% | M4A4 \| Converter | $2.15 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Mil-Spec | 3.2009% | USP-S \| Check Engine | $1.30 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Mil-Spec | 3.2009% | Sawed-Off \| Brake Light | $0.64 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.0035% | PP-Bizon \| Candy Apple | $0.36 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.0035% | MAC-10 \| Calf Skin | $0.18 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.0035% | R8 Revolver \| Nitro | $0.09 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Industrial Grade | 16.0035% | Glock-18 \| High Beam | $0.81 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.0275% | UMP-45 \| Mudder | $0.04 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.0275% | MP5-SD \| Dirt Drop | $0.04 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.0275% | MP9 \| Slide | $0.05 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.0275% | AUG \| Sweeper | $0.04 | Steam Community Market |
+| StarLadder Berlin 2019 Inferno 2018 Souvenir Package | Souvenir Package | — | $12.50 | Consumer Grade | 80.0275% | MAG-7 \| Rust Coat | $0.05 | Steam Community Market |
+| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Restricted | 0.641% | MAG-7 \| Bulldozer | $16.88 | Steam Community Market |
+| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.205% | MP9 \| Hot Rod | $214.86 | Steam Community Market |
+| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.205% | UMP-45 \| Blaze | $29.00 | Steam Community Market |
+| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Mil-Spec | 3.205% | MAC-10 \| Amber Fade | $10.50 | Steam Community Market |
+| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | Glock-18 \| Groundwater | $13.72 | Steam Community Market |
+| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | MP7 \| Orange Peel | $13.80 | Steam Community Market |
+| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | SSG 08 \| Tropical Storm | $13.92 | Steam Community Market |
+| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | Negev \| CaliCamo | $13.88 | Steam Community Market |
+| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Industrial Grade | 16.024% | SG 553 \| Gator Mesh | $14.15 | Steam Community Market |
+| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | P250 \| Bone Mask | $1.84 | Steam Community Market |
+| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | Five-SeveN \| Contractor | $1.93 | Steam Community Market |
+| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | AUG \| Colony | $1.80 | Steam Community Market |
+| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | G3SG1 \| Safari Mesh | $1.90 | Steam Community Market |
+| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | P90 \| Scorched | $1.90 | Steam Community Market |
+| StarLadder Berlin 2019 Mirage Souvenir Package | Souvenir Package | — | $11.00 | Consumer Grade | 80.13% | Galil AR \| Hunting Blind | $1.85 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Classified | 0.1279% | Tec-9 \| Remote Control | $23.64 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Classified | 0.1279% | M4A1-S \| Control Panel | $41.36 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Restricted | 0.6402% | AUG \| Random Access | $1.65 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Restricted | 0.6402% | MAG-7 \| Core Breach | $1.88 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Restricted | 0.6402% | Glock-18 \| Nuclear Garden | $15.00 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2009% | P90 \| Facility Negative | $0.32 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2009% | MP5-SD \| Co-Processor | $0.40 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2009% | P250 \| Exchanger | $0.34 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Mil-Spec | 3.2009% | AWP \| Acheron | $2.90 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 16.0035% | M4A4 \| Mainframe | $0.30 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 16.0035% | MP7 \| Motherboard | $0.14 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 16.0035% | Negev \| Bulkhead | $0.34 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Industrial Grade | 16.0035% | Galil AR \| Cold Fusion | $0.35 | Steam Community Market |
 | StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0275% | PP-Bizon \| Facility Sketch | $0.09 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.07 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.07 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.10 | Steam Community Market |
-| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.07 | Steam Community Market |
-| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Classified | 0.1279% | M4A1-S \| Master Piece | $201.25 | Steam Community Market |
-| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6402% | AWP \| Pink DDPAT | $28.26 | Steam Community Market |
-| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6402% | USP-S \| Road Rash | $37.03 | Steam Community Market |
-| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $4.32 | Steam Community Market |
-| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $7.15 | Steam Community Market |
-| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $6.76 | Steam Community Market |
-| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.62 | Steam Community Market |
-| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.64 | Steam Community Market |
-| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.67 | Steam Community Market |
-| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.71 | Steam Community Market |
-| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.28 | Steam Community Market |
-| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.29 | Steam Community Market |
-| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.50 | Steam Community Market |
-| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.29 | Steam Community Market |
-| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.29 | Steam Community Market |
-| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Restricted | 0.641% | Tec-9 \| Red Quartz | $13.68 | Steam Community Market |
-| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $8.33 | Steam Community Market |
-| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $1.49 | Steam Community Market |
-| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.98 | Steam Community Market |
-| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $4.00 | Steam Community Market |
-| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $2.31 | Steam Community Market |
-| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $4.50 | Steam Community Market |
-| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $2.28 | Steam Community Market |
-| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Industrial Grade | 16.024% | P90 \| Ash Wood | $1.68 | Steam Community Market |
-| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.44 | Steam Community Market |
-| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.59 | Steam Community Market |
-| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.71 | Steam Community Market |
-| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.68 | Steam Community Market |
-| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.43 | Steam Community Market |
-| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.41 | Steam Community Market |
-| StarLadder Berlin 2019 Vertigo Souvenir Package | Souvenir Package | — | $14.00 | Restricted | 0.641% | Dual Berettas \| Demolition | $24.68 | Steam Community Market |
-| StarLadder Berlin 2019 Vertigo Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.205% | P90 \| Glacier Mesh | $3.20 | Steam Community Market |
-| StarLadder Berlin 2019 Vertigo Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.205% | AK-47 \| Black Laminate | $46.57 | Steam Community Market |
-| StarLadder Berlin 2019 Vertigo Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 16.024% | PP-Bizon \| Carbon Fiber | $4.24 | Steam Community Market |
-| StarLadder Berlin 2019 Vertigo Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | MAC-10 \| Urban DDPAT | $0.80 | Steam Community Market |
-| StarLadder Berlin 2019 Vertigo Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | XM1014 \| Urban Perforated | $0.84 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0275% | P250 \| Facility Draft | $0.04 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0275% | UMP-45 \| Facility Dark | $0.04 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0275% | Five-SeveN \| Coolant | $0.05 | Steam Community Market |
+| StarLadder Berlin 2019 Nuke 2018 Souvenir Package | Souvenir Package | — | $10.50 | Consumer Grade | 80.0275% | Nova \| Mandrel | $0.05 | Steam Community Market |
+| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Classified | 0.1279% | M4A1-S \| Master Piece | $120.75 | Steam Community Market |
+| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6402% | AWP \| Pink DDPAT | $22.48 | Steam Community Market |
+| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Restricted | 0.6402% | USP-S \| Road Rash | $30.76 | Steam Community Market |
+| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2009% | XM1014 \| VariCamo Blue | $3.53 | Steam Community Market |
+| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2009% | SSG 08 \| Detour | $6.99 | Steam Community Market |
+| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Mil-Spec | 3.2009% | CZ75-Auto \| Nitro | $4.80 | Steam Community Market |
+| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | MP7 \| Gunsmoke | $1.77 | Steam Community Market |
+| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | Desert Eagle \| Urban DDPAT | $1.98 | Steam Community Market |
+| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | Glock-18 \| Night | $1.88 | Steam Community Market |
+| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Industrial Grade | 16.0035% | P2000 \| Grassland | $1.93 | Steam Community Market |
+| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | M249 \| Contrast Spray | $0.20 | Steam Community Market |
+| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | MAG-7 \| Storm | $0.21 | Steam Community Market |
+| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | MP9 \| Storm | $0.38 | Steam Community Market |
+| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | Sawed-Off \| Sage Spray | $0.21 | Steam Community Market |
+| StarLadder Berlin 2019 Overpass Souvenir Package | Souvenir Package | — | $13.00 | Consumer Grade | 80.0275% | UMP-45 \| Scorched | $0.20 | Steam Community Market |
+| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Restricted | 0.641% | Tec-9 \| Red Quartz | $5.47 | Steam Community Market |
+| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Mil-Spec | 3.205% | Desert Eagle \| Urban Rubble | $4.51 | Steam Community Market |
+| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Mil-Spec | 3.205% | Sawed-Off \| Amber Fade | $0.78 | Steam Community Market |
+| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Industrial Grade | 16.024% | MAC-10 \| Candy Apple | $2.39 | Steam Community Market |
+| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Industrial Grade | 16.024% | M4A4 \| Urban DDPAT | $3.63 | Steam Community Market |
+| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Industrial Grade | 16.024% | MAG-7 \| Metallic DDPAT | $1.23 | Steam Community Market |
+| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Industrial Grade | 16.024% | P250 \| Metallic DDPAT | $2.41 | Steam Community Market |
+| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Industrial Grade | 16.024% | SCAR-20 \| Carbon Fiber | $1.50 | Steam Community Market |
+| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Industrial Grade | 16.024% | P90 \| Ash Wood | $0.96 | Steam Community Market |
+| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Consumer Grade | 80.13% | UMP-45 \| Urban DDPAT | $0.31 | Steam Community Market |
+| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Consumer Grade | 80.13% | Dual Berettas \| Colony | $0.37 | Steam Community Market |
+| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Consumer Grade | 80.13% | G3SG1 \| Polar Camo | $0.51 | Steam Community Market |
+| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Consumer Grade | 80.13% | Five-SeveN \| Forest Night | $0.49 | Steam Community Market |
+| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Consumer Grade | 80.13% | Nova \| Polar Mesh | $0.32 | Steam Community Market |
+| StarLadder Berlin 2019 Train Souvenir Package | Souvenir Package | — | $10.00 | Consumer Grade | 80.13% | PP-Bizon \| Urban Dashed | $0.26 | Steam Community Market |
+| StarLadder Berlin 2019 Vertigo Souvenir Package | Souvenir Package | — | $14.00 | Restricted | 0.641% | Dual Berettas \| Demolition | $18.25 | Steam Community Market |
+| StarLadder Berlin 2019 Vertigo Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.205% | P90 \| Glacier Mesh | $2.07 | Steam Community Market |
+| StarLadder Berlin 2019 Vertigo Souvenir Package | Souvenir Package | — | $14.00 | Mil-Spec | 3.205% | AK-47 \| Black Laminate | $32.70 | Steam Community Market |
+| StarLadder Berlin 2019 Vertigo Souvenir Package | Souvenir Package | — | $14.00 | Industrial Grade | 16.024% | PP-Bizon \| Carbon Fiber | $2.88 | Steam Community Market |
+| StarLadder Berlin 2019 Vertigo Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | MAC-10 \| Urban DDPAT | $0.58 | Steam Community Market |
+| StarLadder Berlin 2019 Vertigo Souvenir Package | Souvenir Package | — | $14.00 | Consumer Grade | 80.13% | XM1014 \| Urban Perforated | $0.59 | Steam Community Market |

@@ -59,7 +59,8 @@ describe('Standalone market catalogue', () => {
     expect(items.every(item => item.id && item.image_url && item.rarity)).toBe(true);
     expect(items.every(item => item.market_price > 0)).toBe(true);
     expect(musicKits.every(item => item.market_price > 0)).toBe(true);
-    expect(data.catalog.estimated_items).toBe(35);
+    expect(data.catalog.estimated_items)
+      .toBe(items.filter(item => item.price_basis === 'Steam comparable').length);
   });
 
   it('uses only supported sticker rarities', () => {

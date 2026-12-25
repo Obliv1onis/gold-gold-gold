@@ -22,8 +22,8 @@
     "data:fetch:cologne-2026": "node tools/catalog/fetch-cologne-2026-reference.mjs",
     "data:fetch:singapore-2026": "node tools/catalog/fetch-singapore-2026-reference.mjs",
     "data:fetch:music-kits": "node tools/catalog/fetch-music-kit-reference.mjs",
-    "data:fetch:steam-prices": "node tools/catalog/fetch-steam-price-reference.mjs",
-    "data:sync:steam-prices": "node tools/catalog/sync-steam-price-reference.mjs --write",
+    "data:fetch:steam-prices": "node tools/catalog/fetch-steam-market-snapshot.mjs",
+    "data:sync:steam-prices": "node tools/catalog/apply-steam-market-snapshot.mjs --write && node tools/catalog/sync-steam-price-reference.mjs --write",
     "data:sync:market": "node tools/catalog/sync-market-reference.mjs"
   },
   "devDependencies": {

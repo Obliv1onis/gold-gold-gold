@@ -2,8 +2,8 @@
 
 > Canonical input for the simulator's standalone Singapore 2026 market catalogue.
 > Sticker metadata: [ByMykel/CSGO-API](https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/en/stickers.json).
-> Prices: fixed in-game Major Shop prices in USD at $0.99 per 100 tokens, including the sale that started on 2026-12-16. The app refreshes visible items from the Steam Community Market.
-> Verified at: 2026-12-25T01:11:00.060Z.
+> Prices: fixed in-game Major Shop prices in USD at $0.99 per 100 tokens, including the sale that started on 2026-12-16, or the Steam Community Market listing when that is lower. The app refreshes visible items from the Steam Community Market.
+> Verified at: 2026-12-25T19:57:26.798Z.
 
 | Finish | Tokens | Discount | Sale price (USD) |
 | --- | ---: | ---: | ---: |
@@ -32,10 +32,10 @@ Items: 792.
 | sticker-12262 | Sticker \| adamb (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12261 | Sticker \| adamb (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12259 | Sticker \| adamb \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12220 | Sticker \| Aleksib (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12220 | Sticker \| Aleksib (Foil) \| Singapore 2026 | remarkable | 0.51 | — | Steam listing |
 | sticker-12222 | Sticker \| Aleksib (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12221 | Sticker \| Aleksib (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12219 | Sticker \| Aleksib \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12219 | Sticker \| Aleksib \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
 | sticker-12560 | Sticker \| aliStair (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12562 | Sticker \| aliStair (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12561 | Sticker \| aliStair (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -44,50 +44,50 @@ Items: 792.
 | sticker-12142 | Sticker \| arT (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12141 | Sticker \| arT (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12139 | Sticker \| arT \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12200 | Sticker \| ArtFr0st (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12200 | Sticker \| ArtFr0st (Foil) \| Singapore 2026 | remarkable | 0.35 | — | Steam listing |
 | sticker-12202 | Sticker \| ArtFr0st (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12201 | Sticker \| ArtFr0st (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12199 | Sticker \| ArtFr0st \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
 | sticker-12540 | Sticker \| asap (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12542 | Sticker \| asap (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12541 | Sticker \| asap (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12539 | Sticker \| asap \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12539 | Sticker \| asap \| Singapore 2026 | high_grade | 0.15 | — | Steam listing |
 | sticker-11867 | Sticker \| Astralis (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-11869 | Sticker \| Astralis (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11868 | Sticker \| Astralis (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-11866 | Sticker \| Astralis \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11827 | Sticker \| Aurora (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11827 | Sticker \| Aurora (Foil) \| Singapore 2026 | remarkable | 0.38 | — | Steam listing |
 | sticker-11829 | Sticker \| Aurora (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11828 | Sticker \| Aurora (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-11826 | Sticker \| Aurora \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12204 | Sticker \| Ax1Le (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12204 | Sticker \| Ax1Le (Foil) \| Singapore 2026 | remarkable | 0.48 | — | Steam listing |
 | sticker-12206 | Sticker \| Ax1Le (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12205 | Sticker \| Ax1Le (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12203 | Sticker \| Ax1Le \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12224 | Sticker \| b1t (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12203 | Sticker \| Ax1Le \| Singapore 2026 | high_grade | 0.15 | — | Steam listing |
+| sticker-12224 | Sticker \| b1t (Foil) \| Singapore 2026 | remarkable | 0.26 | — | Steam listing |
 | sticker-12226 | Sticker \| b1t (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12225 | Sticker \| b1t (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12223 | Sticker \| b1t \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11835 | Sticker \| BB Team (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12223 | Sticker \| b1t \| Singapore 2026 | high_grade | 0.11 | — | Steam listing |
+| sticker-11835 | Sticker \| BB Team (Foil) \| Singapore 2026 | remarkable | 0.50 | — | Steam listing |
 | sticker-11837 | Sticker \| BB Team (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11836 | Sticker \| BB Team (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-11834 | Sticker \| BB Team \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-11834 | Sticker \| BB Team \| Singapore 2026 | high_grade | 0.13 | — | Steam listing |
 | sticker-12208 | Sticker \| BELCHONOKK (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12210 | Sticker \| BELCHONOKK (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12209 | Sticker \| BELCHONOKK (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12207 | Sticker \| BELCHONOKK \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12284 | Sticker \| bLitz (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12284 | Sticker \| bLitz (Foil) \| Singapore 2026 | remarkable | 0.50 | — | Steam listing |
 | sticker-12286 | Sticker \| bLitz (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12285 | Sticker \| bLitz (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12283 | Sticker \| bLitz \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12080 | Sticker \| Boombl4 (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12080 | Sticker \| Boombl4 (Foil) \| Singapore 2026 | remarkable | 0.37 | — | Steam listing |
 | sticker-12082 | Sticker \| Boombl4 (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12081 | Sticker \| Boombl4 (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12079 | Sticker \| Boombl4 \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12079 | Sticker \| Boombl4 \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
 | sticker-12320 | Sticker \| Brollan (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12322 | Sticker \| Brollan (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12321 | Sticker \| Brollan (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12319 | Sticker \| Brollan \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12319 | Sticker \| Brollan \| Singapore 2026 | high_grade | 0.09 | — | Steam listing |
 | sticker-12600 | Sticker \| C4LLM3SU3 (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12602 | Sticker \| C4LLM3SU3 (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12601 | Sticker \| C4LLM3SU3 (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -96,7 +96,7 @@ Items: 792.
 | sticker-12502 | Sticker \| chelo (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12501 | Sticker \| chelo (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12499 | Sticker \| chelo \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11935 | Sticker \| Chinggis Warriors (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11935 | Sticker \| Chinggis Warriors (Foil) \| Singapore 2026 | remarkable | 0.55 | — | Steam listing |
 | sticker-11937 | Sticker \| Chinggis Warriors (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11936 | Sticker \| Chinggis Warriors (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-11934 | Sticker \| Chinggis Warriors \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
@@ -107,7 +107,7 @@ Items: 792.
 | sticker-12120 | Sticker \| cmtry (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12122 | Sticker \| cmtry (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12121 | Sticker \| cmtry (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12119 | Sticker \| cmtry \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12119 | Sticker \| cmtry \| Singapore 2026 | high_grade | 0.12 | — | Steam listing |
 | sticker-12288 | Sticker \| cobra (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12290 | Sticker \| cobra (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12289 | Sticker \| cobra (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -136,7 +136,7 @@ Items: 792.
 | sticker-11917 | Sticker \| DENDELE (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11916 | Sticker \| DENDELE (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-11914 | Sticker \| DENDELE \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12420 | Sticker \| device (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12420 | Sticker \| device (Foil) \| Singapore 2026 | remarkable | 0.50 | — | Steam listing |
 | sticker-12422 | Sticker \| device (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12421 | Sticker \| device (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12419 | Sticker \| device \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
@@ -148,10 +148,10 @@ Items: 792.
 | sticker-12482 | Sticker \| doc (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12481 | Sticker \| doc (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12479 | Sticker \| doc \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12060 | Sticker \| donk (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
-| sticker-12062 | Sticker \| donk (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
-| sticker-12061 | Sticker \| donk (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12059 | Sticker \| donk \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12060 | Sticker \| donk (Foil) \| Singapore 2026 | remarkable | 0.29 | — | Steam listing |
+| sticker-12062 | Sticker \| donk (Gold) \| Singapore 2026 | extraordinary | 7.19 | — | Steam listing |
+| sticker-12061 | Sticker \| donk (Holo) \| Singapore 2026 | exotic | 1.84 | — | Steam listing |
+| sticker-12059 | Sticker \| donk \| Singapore 2026 | high_grade | 0.12 | — | Steam listing |
 | sticker-12144 | Sticker \| dumau (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12146 | Sticker \| dumau (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12145 | Sticker \| dumau (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -164,7 +164,7 @@ Items: 792.
 | sticker-12382 | Sticker \| EliGE (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12381 | Sticker \| EliGE (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12379 | Sticker \| EliGE \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12604 | Sticker \| EmiliaQAQ (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12604 | Sticker \| EmiliaQAQ (Foil) \| Singapore 2026 | remarkable | 0.43 | — | Steam listing |
 | sticker-12606 | Sticker \| EmiliaQAQ (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12605 | Sticker \| EmiliaQAQ (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12603 | Sticker \| EmiliaQAQ \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
@@ -172,34 +172,34 @@ Items: 792.
 | sticker-11901 | Sticker \| Eternal Fire (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11900 | Sticker \| Eternal Fire (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-11898 | Sticker \| Eternal Fire \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11839 | Sticker \| Falcons (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11839 | Sticker \| Falcons (Foil) \| Singapore 2026 | remarkable | 0.50 | — | Steam listing |
 | sticker-11841 | Sticker \| Falcons (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11840 | Sticker \| Falcons (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-11838 | Sticker \| Falcons \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
 | sticker-12711 | Sticker \| FalleN (Champion) \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
 | sticker-12712 | Sticker \| FalleN (Foil, Champion) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
-| sticker-12020 | Sticker \| FalleN (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12020 | Sticker \| FalleN (Foil) \| Singapore 2026 | remarkable | 0.29 | — | Steam listing |
 | sticker-12714 | Sticker \| FalleN (Gold, Champion) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
-| sticker-12022 | Sticker \| FalleN (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
-| sticker-12713 | Sticker \| FalleN (Holo, Champion) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12021 | Sticker \| FalleN (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
+| sticker-12022 | Sticker \| FalleN (Gold) \| Singapore 2026 | extraordinary | 6.72 | — | Steam listing |
+| sticker-12713 | Sticker \| FalleN (Holo, Champion) \| Singapore 2026 | exotic | 1.66 | — | Steam listing |
+| sticker-12021 | Sticker \| FalleN (Holo) \| Singapore 2026 | exotic | 1.69 | — | Steam listing |
 | sticker-12019 | Sticker \| FalleN \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12212 | Sticker \| fame (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12212 | Sticker \| fame (Foil) \| Singapore 2026 | remarkable | 0.48 | — | Steam listing |
 | sticker-12214 | Sticker \| fame (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12213 | Sticker \| fame (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12211 | Sticker \| fame \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12211 | Sticker \| fame \| Singapore 2026 | high_grade | 0.11 | — | Steam listing |
 | sticker-11891 | Sticker \| FaZe Clan (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-11893 | Sticker \| FaZe Clan (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11892 | Sticker \| FaZe Clan (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-11890 | Sticker \| FaZe Clan \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12300 | Sticker \| FL1T (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12300 | Sticker \| FL1T (Foil) \| Singapore 2026 | remarkable | 0.54 | — | Steam listing |
 | sticker-12302 | Sticker \| FL1T (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12301 | Sticker \| FL1T (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12299 | Sticker \| FL1T \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12000 | Sticker \| FlameZ (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12000 | Sticker \| FlameZ (Foil) \| Singapore 2026 | remarkable | 0.57 | — | Steam listing |
 | sticker-12002 | Sticker \| FlameZ (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12001 | Sticker \| FlameZ (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-11999 | Sticker \| FlameZ \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-11999 | Sticker \| FlameZ \| Singapore 2026 | high_grade | 0.10 | — | Steam listing |
 | sticker-11931 | Sticker \| FlyQuest (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-11933 | Sticker \| FlyQuest (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11932 | Sticker \| FlyQuest (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -212,22 +212,22 @@ Items: 792.
 | sticker-12362 | Sticker \| frozen (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12361 | Sticker \| frozen (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12359 | Sticker \| frozen \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11823 | Sticker \| FURIA (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
-| sticker-11825 | Sticker \| FURIA (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
-| sticker-11824 | Sticker \| FURIA (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-11822 | Sticker \| FURIA \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-11823 | Sticker \| FURIA (Foil) \| Singapore 2026 | remarkable | 0.20 | — | Steam listing |
+| sticker-11825 | Sticker \| FURIA (Gold) \| Singapore 2026 | extraordinary | 7.19 | — | Steam listing |
+| sticker-11824 | Sticker \| FURIA (Holo) \| Singapore 2026 | exotic | 1.80 | — | Steam listing |
+| sticker-11822 | Sticker \| FURIA \| Singapore 2026 | high_grade | 0.08 | — | Steam listing |
 | sticker-12584 | Sticker \| fury5k (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12586 | Sticker \| fury5k (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12585 | Sticker \| fury5k (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12583 | Sticker \| fury5k \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11843 | Sticker \| FUT (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11843 | Sticker \| FUT (Foil) \| Singapore 2026 | remarkable | 0.32 | — | Steam listing |
 | sticker-11845 | Sticker \| FUT (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11844 | Sticker \| FUT (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-11842 | Sticker \| FUT \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11855 | Sticker \| G2 esports (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11855 | Sticker \| G2 esports (Foil) \| Singapore 2026 | remarkable | 0.34 | — | Steam listing |
 | sticker-11857 | Sticker \| G2 esports (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11856 | Sticker \| G2 esports (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-11854 | Sticker \| G2 esports \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-11854 | Sticker \| G2 esports \| Singapore 2026 | high_grade | 0.13 | — | Steam listing |
 | sticker-12484 | Sticker \| gafolo (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12486 | Sticker \| gafolo (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12485 | Sticker \| gafolo (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -263,11 +263,11 @@ Items: 792.
 | sticker-12184 | Sticker \| huNter- (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12186 | Sticker \| huNter- (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12185 | Sticker \| huNter- (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12183 | Sticker \| huNter- \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12183 | Sticker \| huNter- \| Singapore 2026 | high_grade | 0.13 | — | Steam listing |
 | sticker-12228 | Sticker \| iM (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12230 | Sticker \| iM (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12229 | Sticker \| iM (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12227 | Sticker \| iM \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12227 | Sticker \| iM \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
 | sticker-11919 | Sticker \| Imperial Esports (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-11921 | Sticker \| Imperial Esports (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11920 | Sticker \| Imperial Esports (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -296,14 +296,14 @@ Items: 792.
 | sticker-12366 | Sticker \| JBOEN (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12365 | Sticker \| JBOEN (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12363 | Sticker \| JBOEN \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12368 | Sticker \| jcobbb (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12368 | Sticker \| jcobbb (Foil) \| Singapore 2026 | remarkable | 0.49 | — | Steam listing |
 | sticker-12370 | Sticker \| jcobbb (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12369 | Sticker \| jcobbb (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12367 | Sticker \| jcobbb \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12040 | Sticker \| Jimpphat (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12040 | Sticker \| Jimpphat (Foil) \| Singapore 2026 | remarkable | 0.49 | — | Steam listing |
 | sticker-12042 | Sticker \| Jimpphat (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12041 | Sticker \| Jimpphat (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12039 | Sticker \| Jimpphat \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12039 | Sticker \| Jimpphat \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
 | sticker-12568 | Sticker \| jks (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12570 | Sticker \| jks (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12569 | Sticker \| jks (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -324,11 +324,11 @@ Items: 792.
 | sticker-12390 | Sticker \| JT (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12389 | Sticker \| JT (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12387 | Sticker \| JT \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12160 | Sticker \| KaiR0N- (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12160 | Sticker \| KaiR0N- (Foil) \| Singapore 2026 | remarkable | 0.43 | — | Steam listing |
 | sticker-12162 | Sticker \| KaiR0N- (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12161 | Sticker \| KaiR0N- (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12159 | Sticker \| KaiR0N- \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12100 | Sticker \| karrigan (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12100 | Sticker \| karrigan (Foil) \| Singapore 2026 | remarkable | 0.47 | — | Steam listing |
 | sticker-12102 | Sticker \| karrigan (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12101 | Sticker \| karrigan (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12099 | Sticker \| karrigan \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
@@ -340,34 +340,34 @@ Items: 792.
 | sticker-12490 | Sticker \| koala (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12489 | Sticker \| koala (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12487 | Sticker \| koala \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12132 | Sticker \| Krabeni (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12132 | Sticker \| Krabeni (Foil) \| Singapore 2026 | remarkable | 0.54 | — | Steam listing |
 | sticker-12134 | Sticker \| Krabeni (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12133 | Sticker \| Krabeni (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12131 | Sticker \| Krabeni \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12131 | Sticker \| Krabeni \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
 | sticker-12264 | Sticker \| Krimbo (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12266 | Sticker \| Krimbo (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12265 | Sticker \| Krimbo (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12263 | Sticker \| Krimbo \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
 | sticker-12715 | Sticker \| KSCERATO (Champion) \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
 | sticker-12716 | Sticker \| KSCERATO (Foil, Champion) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
-| sticker-12024 | Sticker \| KSCERATO (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12024 | Sticker \| KSCERATO (Foil) \| Singapore 2026 | remarkable | 0.24 | — | Steam listing |
 | sticker-12718 | Sticker \| KSCERATO (Gold, Champion) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12026 | Sticker \| KSCERATO (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
-| sticker-12717 | Sticker \| KSCERATO (Holo, Champion) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
+| sticker-12717 | Sticker \| KSCERATO (Holo, Champion) \| Singapore 2026 | exotic | 1.69 | — | Steam listing |
 | sticker-12025 | Sticker \| KSCERATO (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12023 | Sticker \| KSCERATO \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12023 | Sticker \| KSCERATO \| Singapore 2026 | high_grade | 0.11 | — | Steam listing |
 | sticker-12404 | Sticker \| Kvem (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12406 | Sticker \| Kvem (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12405 | Sticker \| Kvem (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12403 | Sticker \| Kvem \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12104 | Sticker \| kyousuke (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12403 | Sticker \| Kvem \| Singapore 2026 | high_grade | 0.15 | — | Steam listing |
+| sticker-12104 | Sticker \| kyousuke (Foil) \| Singapore 2026 | remarkable | 0.36 | — | Steam listing |
 | sticker-12106 | Sticker \| kyousuke (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12105 | Sticker \| kyousuke (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12103 | Sticker \| kyousuke \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
 | sticker-12044 | Sticker \| kyxsan (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12046 | Sticker \| kyxsan (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12045 | Sticker \| kyxsan (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12043 | Sticker \| kyxsan \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12043 | Sticker \| kyxsan \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
 | sticker-12464 | Sticker \| Lake (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12466 | Sticker \| Lake (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12465 | Sticker \| Lake (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -379,7 +379,7 @@ Items: 792.
 | sticker-11847 | Sticker \| Legacy (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-11849 | Sticker \| Legacy (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11848 | Sticker \| Legacy (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-11846 | Sticker \| Legacy \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-11846 | Sticker \| Legacy \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
 | sticker-12344 | Sticker \| LNZ (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12346 | Sticker \| LNZ (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12345 | Sticker \| LNZ (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -388,31 +388,31 @@ Items: 792.
 | sticker-12450 | Sticker \| luchov (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12449 | Sticker \| luchov (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12447 | Sticker \| luchov \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11939 | Sticker \| Lynn Vision (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11939 | Sticker \| Lynn Vision (Foil) \| Singapore 2026 | remarkable | 0.51 | — | Steam listing |
 | sticker-11941 | Sticker \| Lynn Vision (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11940 | Sticker \| Lynn Vision (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-11938 | Sticker \| Lynn Vision \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12108 | Sticker \| m0NESY (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11938 | Sticker \| Lynn Vision \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
+| sticker-12108 | Sticker \| m0NESY (Foil) \| Singapore 2026 | remarkable | 0.34 | — | Steam listing |
 | sticker-12110 | Sticker \| m0NESY (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12109 | Sticker \| m0NESY (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12107 | Sticker \| m0NESY \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12107 | Sticker \| m0NESY \| Singapore 2026 | high_grade | 0.15 | — | Steam listing |
 | sticker-11911 | Sticker \| M80 (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-11913 | Sticker \| M80 (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11912 | Sticker \| M80 (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-11910 | Sticker \| M80 \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12544 | Sticker \| Magisk (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12544 | Sticker \| Magisk (Foil) \| Singapore 2026 | remarkable | 0.54 | — | Steam listing |
 | sticker-12546 | Sticker \| Magisk (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12545 | Sticker \| Magisk (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12543 | Sticker \| Magisk \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12064 | Sticker \| magixx (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12543 | Sticker \| Magisk \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
+| sticker-12064 | Sticker \| magixx (Foil) \| Singapore 2026 | remarkable | 0.34 | — | Steam listing |
 | sticker-12066 | Sticker \| magixx (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12065 | Sticker \| magixx (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12063 | Sticker \| magixx \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12063 | Sticker \| magixx \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
 | sticker-12088 | Sticker \| Magnojez (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12090 | Sticker \| Magnojez (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12089 | Sticker \| Magnojez (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12087 | Sticker \| Magnojez \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12232 | Sticker \| makazze (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12087 | Sticker \| Magnojez \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
+| sticker-12232 | Sticker \| makazze (Foil) \| Singapore 2026 | remarkable | 0.29 | — | Steam listing |
 | sticker-12234 | Sticker \| makazze (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12233 | Sticker \| makazze (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12231 | Sticker \| makazze \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
@@ -436,14 +436,14 @@ Items: 792.
 | sticker-12494 | Sticker \| maxxkor (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12493 | Sticker \| maxxkor (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12491 | Sticker \| maxxkor \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12456 | Sticker \| meyern (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12456 | Sticker \| meyern (Foil) \| Singapore 2026 | remarkable | 0.43 | — | Steam listing |
 | sticker-12458 | Sticker \| meyern (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12457 | Sticker \| meyern (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12455 | Sticker \| meyern \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12008 | Sticker \| mezii (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12008 | Sticker \| mezii (Foil) \| Singapore 2026 | remarkable | 0.32 | — | Steam listing |
 | sticker-12010 | Sticker \| mezii (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12009 | Sticker \| mezii (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12007 | Sticker \| mezii \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12007 | Sticker \| mezii \| Singapore 2026 | high_grade | 0.10 | — | Steam listing |
 | sticker-11887 | Sticker \| MIBR (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-11889 | Sticker \| MIBR (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11888 | Sticker \| MIBR (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -453,21 +453,21 @@ Items: 792.
 | sticker-12409 | Sticker \| MisteM (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12407 | Sticker \| MisteM \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
 | sticker-12719 | Sticker \| molodoy (Champion) \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12720 | Sticker \| molodoy (Foil, Champion) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
-| sticker-12028 | Sticker \| molodoy (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12720 | Sticker \| molodoy (Foil, Champion) \| Singapore 2026 | remarkable | 0.58 | — | Steam listing |
+| sticker-12028 | Sticker \| molodoy (Foil) \| Singapore 2026 | remarkable | 0.17 | — | Steam listing |
 | sticker-12722 | Sticker \| molodoy (Gold, Champion) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
-| sticker-12030 | Sticker \| molodoy (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
-| sticker-12721 | Sticker \| molodoy (Holo, Champion) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12029 | Sticker \| molodoy (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12027 | Sticker \| molodoy \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11815 | Sticker \| MOUZ (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12030 | Sticker \| molodoy (Gold) \| Singapore 2026 | extraordinary | 5.80 | — | Steam listing |
+| sticker-12721 | Sticker \| molodoy (Holo, Champion) \| Singapore 2026 | exotic | 1.57 | — | Steam listing |
+| sticker-12029 | Sticker \| molodoy (Holo) \| Singapore 2026 | exotic | 1.63 | — | Steam listing |
+| sticker-12027 | Sticker \| molodoy \| Singapore 2026 | high_grade | 0.08 | — | Steam listing |
+| sticker-11815 | Sticker \| MOUZ (Foil) \| Singapore 2026 | remarkable | 0.40 | — | Steam listing |
 | sticker-11817 | Sticker \| MOUZ (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11816 | Sticker \| MOUZ (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-11814 | Sticker \| MOUZ \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-11814 | Sticker \| MOUZ \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
 | sticker-12548 | Sticker \| mzinho (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12550 | Sticker \| mzinho (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12549 | Sticker \| mzinho (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12547 | Sticker \| mzinho \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12547 | Sticker \| mzinho \| Singapore 2026 | high_grade | 0.13 | — | Steam listing |
 | sticker-12152 | Sticker \| n1ssim (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12154 | Sticker \| n1ssim (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12153 | Sticker \| n1ssim (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -476,13 +476,13 @@ Items: 792.
 | sticker-12398 | Sticker \| NAF (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12397 | Sticker \| NAF (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12395 | Sticker \| NAF \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12216 | Sticker \| nafany (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12216 | Sticker \| nafany (Foil) \| Singapore 2026 | remarkable | 0.43 | — | Steam listing |
 | sticker-12218 | Sticker \| nafany (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12217 | Sticker \| nafany (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12215 | Sticker \| nafany \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11863 | Sticker \| Natus Vincere (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11863 | Sticker \| Natus Vincere (Foil) \| Singapore 2026 | remarkable | 0.31 | — | Steam listing |
 | sticker-11865 | Sticker \| Natus Vincere (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
-| sticker-11864 | Sticker \| Natus Vincere (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
+| sticker-11864 | Sticker \| Natus Vincere (Holo) \| Singapore 2026 | exotic | 1.86 | — | Steam listing |
 | sticker-11862 | Sticker \| Natus Vincere \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
 | sticker-12372 | Sticker \| Neityu (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12374 | Sticker \| Neityu (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
@@ -504,10 +504,10 @@ Items: 792.
 | sticker-12574 | Sticker \| nettik (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12573 | Sticker \| nettik (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12571 | Sticker \| nettik \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12112 | Sticker \| NiKo (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12112 | Sticker \| NiKo (Foil) \| Singapore 2026 | remarkable | 0.37 | — | Steam listing |
 | sticker-12114 | Sticker \| NiKo (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12113 | Sticker \| NiKo (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12111 | Sticker \| NiKo \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12111 | Sticker \| NiKo \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
 | sticker-12332 | Sticker \| nilo (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12334 | Sticker \| nilo (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12333 | Sticker \| nilo (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -516,10 +516,10 @@ Items: 792.
 | sticker-12294 | Sticker \| nin9 (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12293 | Sticker \| nin9 (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12291 | Sticker \| nin9 \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11871 | Sticker \| Ninjas in Pyjamas (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11871 | Sticker \| Ninjas in Pyjamas (Foil) \| Singapore 2026 | remarkable | 0.42 | — | Steam listing |
 | sticker-11873 | Sticker \| Ninjas in Pyjamas (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11872 | Sticker \| Ninjas in Pyjamas (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-11870 | Sticker \| Ninjas in Pyjamas \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-11870 | Sticker \| Ninjas in Pyjamas \| Singapore 2026 | high_grade | 0.15 | — | Steam listing |
 | sticker-12508 | Sticker \| noway (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12510 | Sticker \| noway (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12509 | Sticker \| noway (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -528,10 +528,10 @@ Items: 792.
 | sticker-12350 | Sticker \| NQZ (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12349 | Sticker \| NQZ (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12347 | Sticker \| NQZ \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11943 | Sticker \| PGL (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11943 | Sticker \| PGL (Foil) \| Singapore 2026 | remarkable | 0.30 | — | Steam listing |
 | sticker-11945 | Sticker \| PGL (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11944 | Sticker \| PGL (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-11942 | Sticker \| PGL \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-11942 | Sticker \| PGL \| Singapore 2026 | high_grade | 0.13 | — | Steam listing |
 | sticker-12244 | Sticker \| phzy (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12246 | Sticker \| phzy (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12245 | Sticker \| phzy (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -568,11 +568,11 @@ Items: 792.
 | sticker-12414 | Sticker \| regali (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12413 | Sticker \| regali (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12411 | Sticker \| regali \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12168 | Sticker \| robo (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12168 | Sticker \| robo (Foil) \| Singapore 2026 | remarkable | 0.54 | — | Steam listing |
 | sticker-12170 | Sticker \| robo (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12169 | Sticker \| robo (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12167 | Sticker \| robo \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12012 | Sticker \| ropz (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12012 | Sticker \| ropz (Foil) \| Singapore 2026 | remarkable | 0.48 | — | Steam listing |
 | sticker-12014 | Sticker \| ropz (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12013 | Sticker \| ropz (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12011 | Sticker \| ropz \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
@@ -584,15 +584,15 @@ Items: 792.
 | sticker-12250 | Sticker \| ryu (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12249 | Sticker \| ryu (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12247 | Sticker \| ryu \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12552 | Sticker \| s1mple (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12552 | Sticker \| s1mple (Foil) \| Singapore 2026 | remarkable | 0.40 | — | Steam listing |
 | sticker-12554 | Sticker \| s1mple (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
-| sticker-12553 | Sticker \| s1mple (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
+| sticker-12553 | Sticker \| s1mple (Holo) \| Singapore 2026 | exotic | 1.89 | — | Steam listing |
 | sticker-12551 | Sticker \| s1mple \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
 | sticker-12468 | Sticker \| s1n (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12470 | Sticker \| s1n (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12469 | Sticker \| s1n (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12467 | Sticker \| s1n \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12092 | Sticker \| S1ren (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12092 | Sticker \| S1ren (Foil) \| Singapore 2026 | remarkable | 0.32 | — | Steam listing |
 | sticker-12094 | Sticker \| S1ren (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12093 | Sticker \| S1ren (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12091 | Sticker \| S1ren \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
@@ -603,8 +603,8 @@ Items: 792.
 | sticker-12556 | Sticker \| Senzu (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12558 | Sticker \| Senzu (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12557 | Sticker \| Senzu (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12555 | Sticker \| Senzu \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12068 | Sticker \| sh1ro (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12555 | Sticker \| Senzu \| Singapore 2026 | high_grade | 0.13 | — | Steam listing |
+| sticker-12068 | Sticker \| sh1ro (Foil) \| Singapore 2026 | remarkable | 0.40 | — | Steam listing |
 | sticker-12070 | Sticker \| sh1ro (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12069 | Sticker \| sh1ro (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12067 | Sticker \| sh1ro \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
@@ -632,7 +632,7 @@ Items: 792.
 | sticker-12418 | Sticker \| soulfly (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12417 | Sticker \| soulfly (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12415 | Sticker \| soulfly \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11984 | Sticker \| Spinx (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11984 | Sticker \| Spinx (Foil) \| Singapore 2026 | remarkable | 0.54 | — | Steam listing |
 | sticker-11986 | Sticker \| Spinx (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11985 | Sticker \| Spinx (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-11983 | Sticker \| Spinx \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
@@ -660,14 +660,14 @@ Items: 792.
 | sticker-12174 | Sticker \| syph0 (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12173 | Sticker \| syph0 (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12171 | Sticker \| syph0 \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11895 | Sticker \| Team Liquid (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11895 | Sticker \| Team Liquid (Foil) \| Singapore 2026 | remarkable | 0.50 | — | Steam listing |
 | sticker-11897 | Sticker \| Team Liquid (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11896 | Sticker \| Team Liquid (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-11894 | Sticker \| Team Liquid \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11831 | Sticker \| Team Spirit (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11894 | Sticker \| Team Liquid \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
+| sticker-11831 | Sticker \| Team Spirit (Foil) \| Singapore 2026 | remarkable | 0.35 | — | Steam listing |
 | sticker-11833 | Sticker \| Team Spirit (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11832 | Sticker \| Team Spirit (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-11830 | Sticker \| Team Spirit \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-11830 | Sticker \| Team Spirit \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
 | sticker-12296 | Sticker \| Techno4K (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12298 | Sticker \| Techno4K (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12297 | Sticker \| Techno4K (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -688,7 +688,7 @@ Items: 792.
 | sticker-12598 | Sticker \| tikuak (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12597 | Sticker \| tikuak (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12595 | Sticker \| tikuak \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12072 | Sticker \| tN1R (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12072 | Sticker \| tN1R (Foil) \| Singapore 2026 | remarkable | 0.58 | — | Steam listing |
 | sticker-12074 | Sticker \| tN1R (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12073 | Sticker \| tN1R (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12071 | Sticker \| tN1R \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
@@ -696,10 +696,10 @@ Items: 792.
 | sticker-12354 | Sticker \| tomaszin (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12353 | Sticker \| tomaszin (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12351 | Sticker \| tomaszin \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11988 | Sticker \| torzsi (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11988 | Sticker \| torzsi (Foil) \| Singapore 2026 | remarkable | 0.54 | — | Steam listing |
 | sticker-11990 | Sticker \| torzsi (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11989 | Sticker \| torzsi (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-11987 | Sticker \| torzsi \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-11987 | Sticker \| torzsi \| Singapore 2026 | high_grade | 0.11 | — | Steam listing |
 | sticker-12156 | Sticker \| TRY (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12158 | Sticker \| TRY (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12157 | Sticker \| TRY (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -720,19 +720,19 @@ Items: 792.
 | sticker-12518 | Sticker \| VINI (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12517 | Sticker \| VINI (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12515 | Sticker \| VINI \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-11819 | Sticker \| Vitality (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11819 | Sticker \| Vitality (Foil) \| Singapore 2026 | remarkable | 0.36 | — | Steam listing |
 | sticker-11821 | Sticker \| Vitality (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11820 | Sticker \| Vitality (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-11818 | Sticker \| Vitality \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12236 | Sticker \| w0nderful (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12236 | Sticker \| w0nderful (Foil) \| Singapore 2026 | remarkable | 0.26 | — | Steam listing |
 | sticker-12238 | Sticker \| w0nderful (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12237 | Sticker \| w0nderful (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12235 | Sticker \| w0nderful \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12235 | Sticker \| w0nderful \| Singapore 2026 | high_grade | 0.11 | — | Steam listing |
 | sticker-12612 | Sticker \| westmelon (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12614 | Sticker \| westmelon (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12613 | Sticker \| westmelon (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12611 | Sticker \| westmelon \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12048 | Sticker \| Wicadia (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12048 | Sticker \| Wicadia (Foil) \| Singapore 2026 | remarkable | 0.28 | — | Steam listing |
 | sticker-12050 | Sticker \| Wicadia (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12049 | Sticker \| Wicadia (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12047 | Sticker \| Wicadia \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
@@ -740,17 +740,17 @@ Items: 792.
 | sticker-11925 | Sticker \| Wildcard (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11924 | Sticker \| Wildcard (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-11922 | Sticker \| Wildcard \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12052 | Sticker \| woxic (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12052 | Sticker \| woxic (Foil) \| Singapore 2026 | remarkable | 0.50 | — | Steam listing |
 | sticker-12054 | Sticker \| woxic (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12053 | Sticker \| woxic (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12051 | Sticker \| woxic \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12176 | Sticker \| Xant3r (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12051 | Sticker \| woxic \| Singapore 2026 | high_grade | 0.11 | — | Steam listing |
+| sticker-12176 | Sticker \| Xant3r (Foil) \| Singapore 2026 | remarkable | 0.49 | — | Steam listing |
 | sticker-12178 | Sticker \| Xant3r (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12177 | Sticker \| Xant3r (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12175 | Sticker \| Xant3r \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12056 | Sticker \| XANTARES (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12056 | Sticker \| XANTARES (Foil) \| Singapore 2026 | remarkable | 0.30 | — | Steam listing |
 | sticker-12058 | Sticker \| XANTARES (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
-| sticker-12057 | Sticker \| XANTARES (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
+| sticker-12057 | Sticker \| XANTARES (Holo) \| Singapore 2026 | exotic | 1.95 | — | Steam listing |
 | sticker-12055 | Sticker \| XANTARES \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
 | sticker-11992 | Sticker \| xelex (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-11994 | Sticker \| xelex (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
@@ -759,35 +759,35 @@ Items: 792.
 | sticker-11996 | Sticker \| xertioN (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-11998 | Sticker \| xertioN (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-11997 | Sticker \| xertioN (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-11995 | Sticker \| xertioN \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12136 | Sticker \| xfl0ud (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-11995 | Sticker \| xertioN \| Singapore 2026 | high_grade | 0.12 | — | Steam listing |
+| sticker-12136 | Sticker \| xfl0ud (Foil) \| Singapore 2026 | remarkable | 0.26 | — | Steam listing |
 | sticker-12138 | Sticker \| xfl0ud (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12137 | Sticker \| xfl0ud (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12135 | Sticker \| xfl0ud \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12135 | Sticker \| xfl0ud \| Singapore 2026 | high_grade | 0.11 | — | Steam listing |
 | sticker-12312 | Sticker \| xiELO (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12314 | Sticker \| xiELO (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12313 | Sticker \| xiELO (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12311 | Sticker \| xiELO \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12276 | Sticker \| xKacpersky (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12276 | Sticker \| xKacpersky (Foil) \| Singapore 2026 | remarkable | 0.43 | — | Steam listing |
 | sticker-12278 | Sticker \| xKacpersky (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12277 | Sticker \| xKacpersky (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12275 | Sticker \| xKacpersky \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
 | sticker-12723 | Sticker \| YEKINDAR (Champion) \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
 | sticker-12724 | Sticker \| YEKINDAR (Foil, Champion) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
-| sticker-12032 | Sticker \| YEKINDAR (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12032 | Sticker \| YEKINDAR (Foil) \| Singapore 2026 | remarkable | 0.28 | — | Steam listing |
 | sticker-12726 | Sticker \| YEKINDAR (Gold, Champion) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12034 | Sticker \| YEKINDAR (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12725 | Sticker \| YEKINDAR (Holo, Champion) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12033 | Sticker \| YEKINDAR (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12031 | Sticker \| YEKINDAR \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12031 | Sticker \| YEKINDAR \| Singapore 2026 | high_grade | 0.14 | — | Steam listing |
 | sticker-12727 | Sticker \| yuurih (Champion) \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
 | sticker-12728 | Sticker \| yuurih (Foil, Champion) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
-| sticker-12036 | Sticker \| yuurih (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12036 | Sticker \| yuurih (Foil) \| Singapore 2026 | remarkable | 0.47 | — | Steam listing |
 | sticker-12730 | Sticker \| yuurih (Gold, Champion) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12038 | Sticker \| yuurih (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12729 | Sticker \| yuurih (Holo, Champion) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12037 | Sticker \| yuurih (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12035 | Sticker \| yuurih \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12035 | Sticker \| yuurih \| Singapore 2026 | high_grade | 0.11 | — | Steam listing |
 | sticker-12616 | Sticker \| z4KR (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
 | sticker-12618 | Sticker \| z4KR (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12617 | Sticker \| z4KR (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
@@ -804,7 +804,7 @@ Items: 792.
 | sticker-12318 | Sticker \| zweih (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
 | sticker-12317 | Sticker \| zweih (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
 | sticker-12315 | Sticker \| zweih \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
-| sticker-12016 | Sticker \| ZywOo (Foil) \| Singapore 2026 | remarkable | 0.59 | — | CS2 Store listing |
+| sticker-12016 | Sticker \| ZywOo (Foil) \| Singapore 2026 | remarkable | 0.29 | — | Steam listing |
 | sticker-12018 | Sticker \| ZywOo (Gold) \| Singapore 2026 | extraordinary | 7.42 | — | CS2 Store listing |
-| sticker-12017 | Sticker \| ZywOo (Holo) \| Singapore 2026 | exotic | 1.98 | — | CS2 Store listing |
-| sticker-12015 | Sticker \| ZywOo \| Singapore 2026 | high_grade | 0.15 | — | CS2 Store listing |
+| sticker-12017 | Sticker \| ZywOo (Holo) \| Singapore 2026 | exotic | 1.96 | — | Steam listing |
+| sticker-12015 | Sticker \| ZywOo \| Singapore 2026 | high_grade | 0.12 | — | Steam listing |

@@ -39,7 +39,7 @@ const lines = [
   '',
   `> Canonical input for the simulator's standalone ${EVENT} market catalogue.`,
   `> Sticker metadata: [ByMykel/CSGO-API](${STICKERS_URL}).`,
-  '> Prices: fixed in-game Major Shop prices in USD at $0.99 per 100 tokens, including the sale that started on 2026-12-16. The app refreshes visible items from the Steam Community Market.',
+  '> Prices: fixed in-game Major Shop prices in USD at $0.99 per 100 tokens, including the sale that started on 2026-12-16, or the Steam Community Market listing when that is lower. The app refreshes visible items from the Steam Community Market.',
   `> Verified at: ${new Date().toISOString()}.`,
   '',
   '| Finish | Tokens | Discount | Sale price (USD) |',
