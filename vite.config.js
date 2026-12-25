@@ -1,6 +1,27 @@
+import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { join, resolve } from 'node:path';
 import { defineConfig } from 'vite';
 
+/** Strip the indentation from the copied catalogues; the sources stay diffable. */
+function minifyData() {
+  let dataDir;
+  return {
+    name: 'minify-data',
+    apply: 'build',
+    configResolved(config) { dataDir = resolve(config.root, config.build.outDir, 'data'); },
+    async closeBundle() {
+      const files = (await readdir(dataDir)).filter(file => file.endsWith('.json'));
+      await Promise.all(files.map(async file => {
+        const path = join(dataDir, file);
+        await writeFile(path, JSON.stringify(JSON.parse(await readFile(path, 'utf8'))));
+      }));
+    },
+  };
+}
+
 export default defineConfig({
+  plugins: [minifyData()],
+
   // ─── Dev Server ────────────────────────────────────────────────────────────
   server: {
     proxy: {
@@ -25,6 +46,12 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     sourcemap: true,
+    rollupOptions: {
+      output: {
+        // Translations change less often than app code, so cache them separately.
+        manualChunks: id => (id.includes('/src/foundation/languages/') ? 'languages' : undefined),
+      },
+    },
   },
 
   // ─── Test (Vitest) ─────────────────────────────────────────────────────────

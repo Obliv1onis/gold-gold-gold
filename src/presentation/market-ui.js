@@ -67,6 +67,7 @@ let _sort = 'name';
 let _wear = DEFAULT_MARKET_WEAR;
 let _statTrak = false;
 let _currentPage = 1;
+let _visible = false;
 let _visibleSourceItems = [];
 const _displayNameCache = new WeakMap();
 const _searchTextCache = new WeakMap();
@@ -160,7 +161,8 @@ export const MarketUI = {
     });
 
     document.addEventListener('locale-changed', () => {
-      if (_allItems) this._refreshView(false);
+      // show() refreshes the view, so a hidden market has nothing to redraw.
+      if (_visible) this._refreshView(false);
     });
 
     document.addEventListener(Events.PRICE_UPDATED, event => {
@@ -182,12 +184,13 @@ export const MarketUI = {
 
   show() {
     if (!_container) return;
+    _visible = true;
     if (!_allItems) this._buildPool();
     if (!_recommended.length) _recommended = this._pickRecommended();
     this._refreshView(false);
   },
 
-  hide() {},
+  hide() { _visible = false; },
 
   _buildPool() {
     const skins = new Map();

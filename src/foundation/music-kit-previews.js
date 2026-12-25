@@ -1,4 +1,12 @@
 const MUSIC_KIT_PREVIEWS = new Map([
+  ['ALLEYCVT & LEVEL UP, BELIEVE', '4fvFVkchy_I'],
+  ['Arcando & Pirapus, Ultrasound', 'yv0e7Nn8veE'],
+  ['DJ DIESEL & Hairitage, BANG YOUR HEAD', 'jY_OT1xEOZk'],
+  ['F.O.O.L, Criminals', 'UNpslpxDh18'],
+  ['Noisestorm, Crab Rave', 'OmqEN8DKnBk'],
+  ['Pegboard Nerds, Disconnected', 'kAy6TOB9ES4'],
+  ['Tristam & Braken, Flight', 'jBJisOxWcFY'],
+  ['Vicetone & Cozi Zuehlsdorff, Nevada', 'loLhwuq5u6c'],
   ['ALRT, DOPAMINE HIT', 'fehhzTMUvQ0'],
   ['Altare, Change My Mind', 'rsahmfIoFYg'],
   ['Amon Tobin, All for Dust', 'BbQjH8Kt_V8'],

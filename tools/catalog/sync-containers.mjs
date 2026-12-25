@@ -4,14 +4,15 @@
  * Synchronise sticker capsules, souvenir packages, patch/pin capsules, and
  * music-kit boxes with ByMykel's crates catalogue.
  *
- * Cologne 2026 is intentionally excluded: Valve replaced capsules and
- * traditional souvenir packages with direct sticker purchases and crafted
- * souvenirs for that Major.
+ * Majors in DIRECT_STICKER_EVENTS are intentionally excluded: Valve replaced
+ * capsules and traditional souvenir packages with direct sticker purchases and
+ * crafted souvenirs for those events.
  */
 
 import { readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { getMusicKitPreviewId } from '../../src/foundation/music-kit-previews.js';
+import { DIRECT_STICKER_EVENTS } from './shared.mjs';
 
 const API_URL = 'https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/en/crates.json';
 const PATHS = {
@@ -288,7 +289,7 @@ async function main() {
 
   const existingSouvenirs = new Map(souvenirData.cases.map(entry => [souvenirKey(entry.name), entry]));
   souvenirData.cases = upstream
-    .filter(entry => entry.type === 'Souvenir' && !/Cologne 2026/i.test(entry.name))
+    .filter(entry => entry.type === 'Souvenir' && !DIRECT_STICKER_EVENTS.some(event => entry.name.includes(event.name)))
     .map(crate => syncSouvenir(crate, existingSouvenirs.get(crate.name)));
   souvenirData.catalog = {
     source: API_URL,

@@ -27,9 +27,14 @@ containers such as Gallery Case and Dead Hand Terminal.
 `tools/catalog/sync-containers.mjs` refreshes sticker contents, rebuilds the
 souvenir catalogue, and synchronizes music boxes, patch collections, and pin
 capsules. Local prices, stable IDs, and bundled music-kit preview IDs are
-retained when a source container can be matched. Cologne 2026 is deliberately
-excluded because Valve replaced traditional capsules/packages with direct
-sticker purchases and crafted souvenirs for that event.
+retained when a source container can be matched. Cologne 2026 and Singapore 2026
+are deliberately excluded because Valve replaced traditional capsules/packages
+with direct sticker purchases and crafted souvenirs for those events.
+
+Directly purchased items live in `public/data/market-items.json`. To add another
+Major, create its reference document, register it in `DIRECT_STICKER_EVENTS` in
+`tools/catalog/shared.mjs`, then run `npm run data:sync:market -- --write` and
+`npm run data:sync:translations`.
 
 ## Legacy scripts
 

@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
+import { fetchJson } from './shared.mjs';
 
 const args = Object.fromEntries(process.argv.slice(2).map((arg, index, all) => {
   if (!arg.startsWith('--')) return [arg, true];
@@ -12,12 +13,7 @@ const args = Object.fromEntries(process.argv.slice(2).map((arg, index, all) => {
 
 const readJson = file => JSON.parse(fs.readFileSync(path.resolve(file), 'utf8'));
 const API_ROOT = 'https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api';
-async function readSource(source) {
-  if (!/^https?:\/\//.test(source)) return readJson(source);
-  const response = await fetch(source);
-  if (!response.ok) throw new Error(`Could not fetch ${source}: HTTP ${response.status}`);
-  return response.json();
-}
+const readSource = source => (/^https?:\/\//.test(source) ? fetchJson(source) : readJson(source));
 const source = (type, locale) => args[`${type}-${locale}`] ?? `${API_ROOT}/${locale === 'en' ? 'en' : 'zh-CN'}/${type}.json`;
 
 const localContainers = ['public/data/cases.json', 'public/data/souvenirs.json', 'public/data/armory.json']
@@ -95,10 +91,14 @@ const itemSources = ['stickers', 'keychains', 'patches', 'music', 'collectibles'
     return pairedMap(english, chinese);
   });
 const officialItems = new Map((await Promise.all(itemSources)).flatMap(itemMap => [...itemMap]));
-const manualItems = new Map([
-  ['Music Kit | Starjunk 95, Industrial Sunset Memories', '音乐盒 | Starjunk 95, 工业落日回忆'],
-  ['StatTrak™ Music Kit | Starjunk 95, Industrial Sunset Memories', 'StatTrak™ 音乐盒 | Starjunk 95, 工业落日回忆'],
-]);
+// Upstream still ships the Singapore champion autographs untranslated.
+const CHAMPION_FINISHES = { '': '', 'Foil, ': '闪亮，', 'Holo, ': '全息，', 'Gold, ': '金色，' };
+for (const [name, translated] of officialItems) {
+  const champion = /^Sticker \| (.+) \((Foil, |Holo, |Gold, |)Champion\) \| Singapore 2026$/.exec(name);
+  if (champion && translated.includes('Champion')) {
+    officialItems.set(name, `印花 | ${champion[1]} (${CHAMPION_FINISHES[champion[2]]}冠军) | 新加坡 2026`);
+  }
+}
 const normalizedOfficialItems = new Map(
   [...officialItems].map(([name, translated]) => [normalizedName(name), translated]),
 );
@@ -114,8 +114,8 @@ for (const capsule of localCapsules) {
 }
 for (const item of localMarketItems) runtimeItems.add(item.market_hash_name ?? item.name);
 for (const name of [...runtimeItems].sort()) {
-  const translated = manualItems.get(name) ?? officialItems.get(name) ?? normalizedOfficialItems.get(normalizedName(name));
-  if (translated) translations[`item_name.${name}`] = translated;
+  const translated = officialItems.get(name) ?? normalizedOfficialItems.get(normalizedName(name));
+  if (translated) translations[`item_name.${name}`] = translated.replace(/^StatTrak™(?=\S)/, 'StatTrak™ ');
 }
 
 const output = path.resolve(args.output || 'src/foundation/languages/zh-CN-catalog.js');

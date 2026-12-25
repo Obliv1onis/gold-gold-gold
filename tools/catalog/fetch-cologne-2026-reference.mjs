@@ -2,33 +2,13 @@
 
 import { readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import { STICKERS_URL, STICKER_RARITIES as rarityMap, delay, escapeCell, fetchJson } from './shared.mjs';
 
-const STICKERS_URL = 'https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/en/stickers.json';
 const STEAM_SEARCH_URL = 'https://steamcommunity.com/market/search/render/';
 const OUTPUT = resolve('design/reference/cologne-2026-stickers.md');
 const CACHE = '/private/tmp/cs2-cologne-2026-steam-pages.json';
 const PAGE_SIZE = 10;
-const rarityMap = {
-  rarity_rare: 'high_grade',
-  rarity_mythical: 'remarkable',
-  rarity_legendary: 'exotic',
-  rarity_ancient: 'extraordinary',
-};
-
-function delay(ms) {
-  return new Promise(resolveDelay => setTimeout(resolveDelay, ms));
-}
-
-async function fetchJson(url, attempts = 12) {
-  for (let attempt = 1; attempt <= attempts; attempt++) {
-    const response = await fetch(url, { headers: { 'user-agent': 'cs2-case-sim catalog sync' } });
-    if (response.ok) return response.json();
-    if (attempt === attempts || ![429, 500, 502, 503].includes(response.status)) {
-      throw new Error(`${url} returned HTTP ${response.status}`);
-    }
-    await delay(Math.min(30000, attempt * 5000));
-  }
-}
+const STEAM_RETRY = { attempts: 12, backoff: 5000 };
 
 function steamPageUrl(start) {
   const params = new URLSearchParams({
@@ -47,11 +27,7 @@ function steamPageUrl(start) {
   return `${STEAM_SEARCH_URL}?${params}`;
 }
 
-function escapeCell(value) {
-  return String(value ?? '').replaceAll('\\', '\\\\').replaceAll('|', '\\|').replaceAll('\n', ' ');
-}
-
-const stickers = (await fetchJson(STICKERS_URL))
+const stickers = (await fetchJson(STICKERS_URL, STEAM_RETRY))
   .filter(item => item.name?.startsWith('Sticker | ') && item.name.endsWith('| Cologne 2026'))
   .sort((a, b) => a.name.localeCompare(b.name, 'en-US'));
 const expected = new Set(stickers.map(item => item.name));
@@ -64,7 +40,7 @@ try {
 
 const loadPage = async start => {
   if (pageCache[start]) return pageCache[start];
-  const page = await fetchJson(steamPageUrl(start));
+  const page = await fetchJson(steamPageUrl(start), STEAM_RETRY);
   pageCache[start] = page;
   await writeFile(CACHE, JSON.stringify(pageCache));
   await delay(750);

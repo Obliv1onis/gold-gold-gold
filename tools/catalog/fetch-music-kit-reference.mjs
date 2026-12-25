@@ -1,42 +1,36 @@
 #!/usr/bin/env node
 
+/**
+ * Refresh prices for directly sold music kits.
+ *
+ * Usage: node tools/catalog/fetch-music-kit-reference.mjs [--new-only]
+ *   --new-only  Keep existing market prices; only query kits without one.
+ */
+
 import { readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import { MUSIC_KITS_URL, delay, escapeCell, fetchJson, parseReferenceRows } from './shared.mjs';
 
-const MUSIC_KITS_URL = 'https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/en/music_kits.json';
 const STEAM_PRICE_URL = 'https://steamcommunity.com/market/priceoverview/';
 const OTHERS = resolve('public/data/others.json');
 const OUTPUT = resolve('design/reference/music-kit-market.md');
 const CACHE = '/private/tmp/cs2-direct-music-kit-prices.json';
-const STORE_PRICE_FALLBACKS = new Map([
-  ['Music Kit | Starjunk 95, Industrial Sunset Memories', 4.99],
-  ['StatTrak™ Music Kit | Starjunk 95, Industrial Sunset Memories', 7.99],
-]);
-
-function delay(ms) {
-  return new Promise(resolveDelay => setTimeout(resolveDelay, ms));
-}
-
-async function fetchJson(url, attempts = 8) {
-  for (let attempt = 1; attempt <= attempts; attempt++) {
-    try {
-      const response = await fetch(url, {
-        headers: { 'user-agent': 'cs2-case-sim catalog sync' },
-        signal: AbortSignal.timeout(12000),
-      });
-      if (response.ok) {
-        const data = await response.json();
-        if (data.success !== false) return data;
-      }
-      if (attempt === attempts || ![429, 500, 502, 503].includes(response.status)) {
-        throw new Error(`${url} returned HTTP ${response.status}`);
-      }
-    } catch (error) {
-      if (attempt === attempts) throw error;
-    }
-    await delay(Math.min(30000, attempt * 3000));
-  }
-}
+// Kits sold directly in the CS2 Store: $4.99 normal, $7.99 StatTrak™.
+const STORE_KITS = [
+  'Starjunk 95, Industrial Sunset Memories',
+  'ALLEYCVT & LEVEL UP, BELIEVE',
+  'Arcando & Pirapus, Ultrasound',
+  'DJ DIESEL & Hairitage, BANG YOUR HEAD',
+  'F.O.O.L, Criminals',
+  'Noisestorm, Crab Rave',
+  'Pegboard Nerds, Disconnected',
+  'Tristam & Braken, Flight',
+  'Vicetone & Cozi Zuehlsdorff, Nevada',
+];
+const STORE_PRICES = new Map(STORE_KITS.flatMap(name => [
+  [`Music Kit | ${name}`, 4.99],
+  [`StatTrak™ Music Kit | ${name}`, 7.99],
+]));
 
 function steamPriceUrl(hashName) {
   const params = new URLSearchParams({
@@ -53,23 +47,40 @@ function parseUsd(value) {
   return Number.isFinite(parsed) && parsed > 0 ? parsed : null;
 }
 
-function escapeCell(value) {
-  return String(value ?? '').replaceAll('\\', '\\\\').replaceAll('|', '\\|').replaceAll('\n', ' ');
+/** Compare kits by title: upstream image URLs change between snapshots. */
+function kitKey(name) {
+  return name
+    .replace(/^StatTrak™\s*/, '')
+    .replace(/^Music Kit\s*\|\s*/, '')
+    .normalize('NFKD')
+    .toLowerCase()
+    .replace(/\band\b/g, '')
+    .replace(/[^\p{Letter}\p{Number}]+/gu, '');
 }
 
-const [musicKits, otherData] = await Promise.all([
+const [musicKits, otherData, previousMarkdown] = await Promise.all([
   fetchJson(MUSIC_KITS_URL),
   readFile(OTHERS, 'utf8').then(JSON.parse),
+  readFile(OUTPUT, 'utf8').catch(() => ''),
 ]);
-const boxedImages = new Set(
+const boxedKits = new Set(
   otherData.capsules
     .filter(entry => entry.type === 'music_kit_box')
     .flatMap(entry => Object.values(entry.tiers ?? {}).flat())
-    .map(item => item.image_url),
+    .map(item => kitKey(item.market_hash_name ?? item.name)),
 );
 const directKits = musicKits
-  .filter(item => item.market_hash_name && !boxedImages.has(item.image))
+  .filter(item => item.market_hash_name && !boxedKits.has(kitKey(item.market_hash_name)))
   .sort((a, b) => a.market_hash_name.localeCompare(b.market_hash_name, 'en-US'));
+
+const newOnly = process.argv.includes('--new-only');
+const previousById = new Map(parseReferenceRows(previousMarkdown, 'music_kit-').map(row => [row.id, row]));
+
+/** The earlier Steam quote for a kit, ignoring provisional store prices. */
+function previousQuote(item) {
+  const row = previousById.get(item.id);
+  return row?.marketPrice && row.priceBasis !== 'CS2 Store listing' ? row : null;
+}
 
 let cache = {};
 try {
@@ -78,9 +89,10 @@ try {
 
 let completed = 0;
 for (const item of directKits) {
-  if (!cache[item.market_hash_name]) {
+  if (!cache[item.market_hash_name] && !(newOnly && previousQuote(item))) {
     try {
-      const quote = await fetchJson(steamPriceUrl(item.market_hash_name));
+      const quote = await fetchJson(steamPriceUrl(item.market_hash_name), { attempts: 4 });
+      if (quote.success === false) throw new Error('Steam returned no quote');
       cache[item.market_hash_name] = {
         price: parseUsd(quote.lowest_price ?? quote.median_price),
         volume: Number.parseInt(String(quote.volume ?? '').replace(/\D/g, ''), 10) || null,
@@ -92,13 +104,29 @@ for (const item of directKits) {
     }
   }
   completed++;
-  if (completed % 10 === 0) console.log(`Steam market: ${completed} / ${directKits.length}`);
+  if (completed % 10 === 0) console.log(`Music kits: ${completed} / ${directKits.length}`);
 }
 
 const verifiedAt = new Date().toISOString();
 const uniqueKits = new Set(directKits.map(item => item.market_hash_name.replace(/^StatTrak™\s+/, ''))).size;
-const marketPriced = directKits.filter(item => cache[item.market_hash_name]?.price).length;
-const storePriced = directKits.filter(item => !cache[item.market_hash_name]?.price && STORE_PRICE_FALLBACKS.has(item.market_hash_name)).length;
+
+/** Prefer a live quote, then the previous market snapshot, then the store price. */
+function priceOf(item) {
+  const quote = cache[item.market_hash_name];
+  if (quote?.price) return { price: quote.price, volume: quote.volume, basis: 'Steam Community Market' };
+  const previous = previousQuote(item);
+  if (previous) {
+    return { price: previous.marketPrice, volume: previous.quantity, basis: 'Steam Community Market' };
+  }
+  const storePrice = STORE_PRICES.get(item.market_hash_name);
+  return storePrice
+    ? { price: storePrice, volume: null, basis: 'CS2 Store listing' }
+    : { price: null, volume: null, basis: 'Unavailable' };
+}
+
+const quotes = directKits.map(priceOf);
+const marketPriced = quotes.filter(quote => quote.basis === 'Steam Community Market').length;
+const storePriced = quotes.filter(quote => quote.basis === 'CS2 Store listing').length;
 const priced = marketPriced + storePriced;
 const lines = [
   '# Direct Music Kit Market Reference',
@@ -113,15 +141,13 @@ const lines = [
   '| API ID | Market hash name | Rarity | Price (USD) | 24h volume | Price basis |',
   '| --- | --- | --- | ---: | ---: | --- |',
 ];
-for (const item of directKits) {
-  const quote = cache[item.market_hash_name];
-  const price = quote?.price ?? STORE_PRICE_FALLBACKS.get(item.market_hash_name) ?? null;
-  const priceBasis = quote?.price ? 'Steam Community Market' : STORE_PRICE_FALLBACKS.has(item.market_hash_name) ? 'CS2 Store listing' : 'Unavailable';
+directKits.forEach((item, index) => {
+  const { price, volume, basis } = quotes[index];
   lines.push(
     `| ${escapeCell(item.id)} | ${escapeCell(item.market_hash_name)} | high_grade | `
-    + `${price?.toFixed(2) ?? '—'} | ${quote?.volume ?? '—'} | ${priceBasis} |`,
+    + `${price?.toFixed(2) ?? '—'} | ${volume ?? '—'} | ${basis} |`,
   );
-}
+});
 lines.push('');
 
 await writeFile(OUTPUT, `${lines.join('\n')}\n`);

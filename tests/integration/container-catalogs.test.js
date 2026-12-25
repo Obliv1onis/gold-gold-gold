@@ -61,8 +61,8 @@ describe('secondary container catalogues', () => {
     expect(kits.filter(item => !item.youtube_id)).toEqual([]);
   });
 
-  it('does not model Cologne 2026 as legacy random containers', () => {
-    expect(allContainers.some(entry => /Cologne 2026/i.test(entry.name))).toBe(false);
+  it('does not model direct-purchase Majors as legacy random containers', () => {
+    expect(allContainers.some(entry => /(Cologne|Singapore) 2026/i.test(entry.name))).toBe(false);
   });
 
   it('has unique ids and valid weighted pools', () => {

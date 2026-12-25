@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import { readFile } from 'node:fs/promises';
+import { DIRECT_STICKER_EVENTS } from './shared.mjs';
 
 const PATHS = {
   cases: 'public/data/cases.json',
@@ -181,20 +182,23 @@ for (const name of REQUIRED_CONTAINERS) {
   if (!containerNames.has(name)) errors.push(`Missing required container: ${name}`);
 }
 
-const forbiddenCologneContainers = [...capsules, ...souvenirs]
-  .filter(entry => /Cologne 2026/i.test(entry.name));
-if (forbiddenCologneContainers.length) {
-  errors.push('Cologne 2026 must not be modelled as a capsule or traditional souvenir package');
+for (const { name } of DIRECT_STICKER_EVENTS) {
+  if ([...capsules, ...souvenirs].some(entry => entry.name.includes(name))) {
+    errors.push(`${name} must not be modelled as a capsule or traditional souvenir package`);
+  }
 }
 
 const marketStickers = marketItems.filter(item => item.capsuleType === 'sticker_capsule');
 const marketMusicKits = marketItems.filter(item => item.capsuleType === 'music_kit_box');
-if (marketStickers.length !== 1371) errors.push(`Expected 1371 Cologne 2026 market stickers, found ${marketStickers.length}`);
-if (marketMusicKits.length !== 92) errors.push(`Expected 92 direct music-kit variants, found ${marketMusicKits.length}`);
+for (const { name, stickers } of DIRECT_STICKER_EVENTS) {
+  const found = marketStickers.filter(item => item.market_hash_name.endsWith(`| ${name}`)).length;
+  if (found !== stickers) errors.push(`Expected ${stickers} ${name} market stickers, found ${found}`);
+}
+if (marketMusicKits.length !== 108) errors.push(`Expected 108 direct music-kit variants, found ${marketMusicKits.length}`);
 const marketNames = new Set();
 for (const item of marketItems) {
   if (!item.id || !item.market_hash_name || !item.image_url) errors.push('Incomplete standalone market item');
-  if (item.capsuleType === 'sticker_capsule' && !item.market_hash_name.endsWith('| Cologne 2026')) {
+  if (item.capsuleType === 'sticker_capsule' && !DIRECT_STICKER_EVENTS.some(event => item.market_hash_name.endsWith(`| ${event.name}`))) {
     errors.push(`Unexpected standalone sticker: ${item.market_hash_name}`);
   }
   if (item.capsuleType === 'music_kit_box' && !/^(?:StatTrak™\s+)?Music Kit \|/.test(item.market_hash_name)) {
@@ -220,6 +224,8 @@ for (const name of [
   'StatTrak™ Music Kit | ALRT, DOPAMINE HIT',
   'Music Kit | Starjunk 95, Industrial Sunset Memories',
   'StatTrak™ Music Kit | Starjunk 95, Industrial Sunset Memories',
+  'Music Kit | Noisestorm, Crab Rave',
+  'StatTrak™ Music Kit | Noisestorm, Crab Rave',
 ]) {
   if (!marketNames.has(name)) errors.push(`Missing direct music kit: ${name}`);
 }
